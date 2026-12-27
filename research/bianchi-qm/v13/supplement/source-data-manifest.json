@@ -1,0 +1,62 @@
+[
+  {
+    "archive": "bianchi-research-v06.zip",
+    "path": "data/dimtabnew.1731",
+    "git_blob_sha": "46e7e20c7e0084922d25414dc4c6f3f62de208c0"
+  },
+  {
+    "archive": "bianchi-research-v06.zip",
+    "path": "data/dimtabnew.183",
+    "git_blob_sha": "99e45a53ee25b407311091fb88a2e9bdc555cb3e"
+  },
+  {
+    "archive": "bianchi-research-v06.zip",
+    "path": "data/dimtabnew.932",
+    "git_blob_sha": "2a59b345484e3ea8d7fef5e8fdfedc84717030a6"
+  },
+  {
+    "archive": "bianchi-research-v06.zip",
+    "path": "data/newforms.1731",
+    "git_blob_sha": "4948d628770308030aa2245d0cad4c6b5464d380"
+  },
+  {
+    "archive": "bianchi-research-v06.zip",
+    "path": "data/newforms.183",
+    "git_blob_sha": "8dc1233924182a35514c085d99fd8fa619f8307f"
+  },
+  {
+    "archive": "bianchi-research-v06.zip",
+    "path": "data/newforms.932",
+    "git_blob_sha": "281a5d873f42ed505f41d19cb8da7670d31228a1"
+  },
+  {
+    "archive": "bianchi-research-v08.zip",
+    "path": "v08/data/newforms.1731",
+    "git_blob_sha": "4948d628770308030aa2245d0cad4c6b5464d380"
+  },
+  {
+    "archive": "bianchi-research-v09.zip",
+    "path": "v09/data/newforms.932",
+    "git_blob_sha": "281a5d873f42ed505f41d19cb8da7670d31228a1"
+  },
+  {
+    "archive": "bianchi-research-v10.zip",
+    "path": "v10/data/newforms.183",
+    "git_blob_sha": "8dc1233924182a35514c085d99fd8fa619f8307f"
+  },
+  {
+    "archive": "bianchi-research-v10.zip",
+    "path": "v10/data/dimtabnew.183",
+    "git_blob_sha": "99e45a53ee25b407311091fb88a2e9bdc555cb3e"
+  },
+  {
+    "archive": "bianchi-research-v11.zip",
+    "path": "v11/data/newforms.1731",
+    "git_blob_sha": "4948d628770308030aa2245d0cad4c6b5464d380"
+  },
+  {
+    "archive": "bianchi-research-v11.zip",
+    "path": "v11/data/newforms.932",
+    "git_blob_sha": "281a5d873f42ed505f41d19cb8da7670d31228a1"
+  }
+]

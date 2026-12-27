@@ -1,0 +1,9 @@
+Space N 7456 chi 233 sign -1 P1 11232 after S/I 2808 rank R 1876 dim 932
+left rank verified
+prepared independent table
+trace replay 932 3 [0, 1, 0, 0]
+trace replay 932 43 [0, 7, 0, 0]
+trace replay 932 157 [-22, 0, 0, 0]
+trace replay 932 557 [6, 0, 0, 0]
+trace replay 932 967 [0, 4, 0, 0]
+932 all 47 coefficients independently re-evaluated at symbol 931

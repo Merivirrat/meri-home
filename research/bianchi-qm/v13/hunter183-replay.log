@@ -1,0 +1,9 @@
+possible D 90 polynomials 313 passed 12
+[(0, 1, -6, -244), (0, 1, 6, -244), (1, -4, 6, -244), (1, 5, 3, -244), (1, -11, 27, -244), (1, 16, -18, -244), (0, -39, 124, -244), (0, -39, -124, -244), (0, 9, -162, -244), (0, 9, 162, -244), (0, 42, 124, -244), (0, 42, -124, -244)]
+all Hunter survivors same cubic field 12
+degree 6
+degrees over K*cubic [(2, 1), (2, 1), (2, 1)]
+quadratic splits after adjoining sqrt(3)
+quadratic splits after adjoining sqrt(3)
+quadratic splits after adjoining sqrt(3)
+residual equal over K

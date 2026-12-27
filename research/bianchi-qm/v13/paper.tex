@@ -1,0 +1,762 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[margin=1.08in]{geometry}
+\usepackage{amssymb}
+\usepackage{booktabs,array,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\BC}{\operatorname{BC}}
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\Norm}{\operatorname{N}}
+\title[Explicit QM realizations over three imaginary quadratic fields]{Explicit quaternionic realizations of rational Bianchi newforms over three imaginary quadratic fields}
+\date{Research draft, 27 December 2026 (v13, independently replayed draft)}
+\begin{document}
+\begin{abstract}
+We construct genus-two curves over the imaginary quadratic fields of
+discriminants $-183$, $-1731$, and $-932$, with Jacobians having
+quaternionic multiplication of discriminants $15$, $6$, and $14$.
+Their automorphic realizations are specified through exact classical
+Hecke modules and quartic unramified twists. We give finite representation
+comparison certificates, using a cubic-subfield reduction of the
+Faltings--Serre test for the first field and Livn\'e tests over the
+residual cyclic cubic fields for the other two. The three models and
+their quadratic twists account for ten targets in the published rational
+Bianchi tables, using the stated completeness input for four of the
+labels. The construction and representation comparison do not depend
+on completeness of those four label lists. This is a computational
+proof draft with attached reproducibility data, not a priority claim.
+\end{abstract}
+\maketitle
+\tableofcontents
+
+\section{Problem and scope}
+For an imaginary quadratic field $K$, let $F$ be a cuspidal Bianchi
+newform of weight two, rational Hecke eigenvalues, and trivial central
+character. The expected geometric object is either an elliptic curve
+with $L(E,s)=L(F,s)$, or a simple abelian surface $A$ with all its
+quaternionic multiplication (QM) defined over $K$ and
+$L(A,s)=L(F,s)^2$. The latter equation cannot be interpreted as the
+square of an elliptic curve over $K$ when $\End^0_K(A)$ is a division
+quaternion algebra. See \cite{CDPSV,Schembri} for the conjectural
+framework, examples, and twisted base change.
+
+This paper treats ten previously flagged rational forms, clustered
+in three fields. Earlier reports \cite{Prior1,Prior2} study an
+obstruction to elliptic realizations of these same forms, with
+conditional identifications. We independently compute the relevant
+classical Hecke modules and seek the alternative geometric realization.
+The novelty of the particular equations and algorithms is not asserted
+against all earlier literature. The finite computations here are
+intended for independent expert audit.
+
+\section{Explicit equations and theorem}
+Set $D=\operatorname{disc} K$ and let $s^2=D$ for $D=-183,-1731$,
+and $s^2=-233$ for $D=-932$. Put $a=(1+s)/2$ in the odd-discriminant
+cases. For each row in Table~\ref{tab:input}, define
+\begin{equation}\label{eq:model}
+ C_D:\quad y^2=\lambda_D\sum_{j=0}^6 (A_j+B_js)x^j
+\end{equation}
+with coefficients (in increasing order of $j$) in Table~\ref{tab:coeff}.
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrll}
+\toprule
+$D$ & $N$ & $c$ & $m$ & $\lambda_D$ & class group generator $P$\\
+\midrule
+$-183$ &549&61&15&$61-s$&$(2,a)$\\
+$-1731$&5193&577&6&$10s$&$(5,a-4)$\\
+$-932$&7456&233&14&$55s$&$(3,s-2)$\\
+\bottomrule
+\end{tabular}
+\caption{Classical levels, Hecke fields $\Q(i,\sqrt m)$, nebentypus
+$\chi_c$, model twists, and generators.}\label{tab:input}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{r r r r r r r}
+\toprule
+&\multicolumn{2}{c}{$D=-183$}&\multicolumn{2}{c}{$D=-1731$}&\multicolumn{2}{c}{$D=-932$}\\
+$j$&$A_j$&$B_j$&$A_j$&$B_j$&$A_j$&$B_j$\\
+\midrule
+0&107360&52512&-4626963&-3150576&-427855459558&-12802409005\\
+1&-1390800&45840&-323046144&731187&-22119162990&21618447456\\
+2&-772260&-67596&50616171&7953552&247853746272&-25777802490\\
+3&224480&-24672&180342504&-919275&-243363374000&-736632656\\
+4&43005&2175&-14997384&-1325592&117117925320&5323591020\\
+5&-7320&168&-8973504&71808&-1159920600&-2708095200\\
+6&305&-3&240032&14586&-6617200000&562415000\\
+\bottomrule
+\end{tabular}
+\caption{The three sextics in (\ref{eq:model}).}\label{tab:coeff}
+\end{table}
+
+Let $g_D$ be the normalized classical weight-two newform at level $N$
+and character $\chi_c$ specified by the four-dimensional rational
+Hecke kernels in Table~\ref{tab:kernel}. Let $\theta_D$ be the
+unramified class-group character determined by $\theta_D(P)=i$.
+Choose the embedding in which $a_2(g_{-183})=-i$,
+$a_5(g_{-1731})=-2i$, and $a_3(g_{-932})=-i$.
+Define
+\[
+ F_D=\BC_{K/\Q}(g_D)\otimes\theta_D^{-1}.
+\]
+Changing the sign of $\sqrt m$ in the Hecke embedding does not
+change $F_D$. All fields and class-group choices are those in
+Table~\ref{tab:input}.
+
+\begin{theorem}[Computational theorem, proof draft]\label{thm:main}
+For these three explicitly specified forms, the calculations and
+representation comparisons below certify
+\[
+ \End_K^0(\Jac C_D)=\End_{\overline K}^0(\Jac C_D)
+ \simeq (m,D)_{\Q},\qquad
+ L(\Jac C_D,z)=L(F_D,z)^2.
+\]
+The quaternion algebra is division, of reduced discriminant $m$
+for $m=15,6,14$. The levels of the three $F_D$ are respectively
+$(3),(3),(8)$. The equations thus give three absolutely simple
+abelian surfaces with explicitly specified automorphic partners.
+\end{theorem}
+
+\begin{corollary}[Identification using published Bianchi data]\label{cor:labels}
+The base curves and twists $C_D^{(t)}$ (multiply the right hand side
+of (\ref{eq:model}) by $t$) have the corresponding partners in
+Table~\ref{tab:labels}. The six $D=-183$ labels use exact full
+newspace dimensions. Identification of the four other labels uses
+the published rational-list completeness input explained in
+Section~\ref{sec:label}. No such extra input is needed for
+Theorem~\ref{thm:main}'s classically specified partners.
+\end{corollary}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrll}
+\toprule
+$D$& QM discriminant & label (prefix $2.0.|D|.1$ omitted) & $t$\\
+\midrule
+$-183$&15&9.1-a&$1$\\
+&&9.1-b&$-3$\\
+&&16.1-a&$-3(1+a)$\\
+&&16.1-b&$1+a$\\
+&&16.5-a&$2-a$\\
+&&16.5-b&$-3(2-a)$\\
+$-1731$&6&9.1-a&$1$\\
+&&9.1-b&$-3$\\
+$-932$&14&64.1-a&$1$\\
+&&64.1-c&$-1$\\
+\bottomrule
+\end{tabular}
+\caption{Ten Bianchi labels and quadratic twists.}\label{tab:labels}
+\end{table}
+\section{Classical Hecke modules and descent}
+\subsection{Exact Hecke isolation}
+We use weight-two Manin symbols with the stated even primitive
+character, including the sign decomposition under complex
+conjugation. Rational relations and Hecke operators are constructed
+using the standard presentation \cite{Stein}. The following kernels
+are computed over $\Q$, not inferred from a numerical eigenvalue.
+\begin{table}[ht]
+\centering
+\begin{tabular}{r l r r}
+\toprule
+$N$ & Kernel equations & ambient sign-minus dim. & kernel dim.\\
+\midrule
+549&$T_5^2-15$&60&4\\
+5193&$T_5^2+4$&576&4\\
+7456&$T_3^2+1,\ T_{17}^2+56$&932&4\\
+\bottomrule
+\end{tabular}
+\caption{Exact Hecke isolation.}\label{tab:kernel}
+\end{table}
+For the first two fields the same kernels at all proper
+character-compatible levels vanish. For $N=7456$ the initial
+kernel of $T_3^2+1$ has dimension 16. At proper levels
+$233,466,932,1864,3728$, the dimensions are $0,0,2,4,8$;
+on each nonzero kernel $T_{17}^2=-36$. On the 16-dimensional
+space its characteristic polynomial is
+$(X^2+36)^6(X^2+56)^2$, giving the required four-dimensional
+new summand. None of these kernels contains an Eisenstein
+system: at an unramified prime $p$, an Eisenstein eigenvalue has
+absolute value at least $p-1$.
+
+Field generators on the kernels are respectively
+$T_2,T_5$; $T_5/2,T_{11}/2$; and $T_3,T_{19}/2$.
+Their squared values are $-1,m$ in each case, and the four
+products $1,U,V,UV$ are independent. In the third case
+$T_{17}=2UV$. Hence each kernel is a single Galois orbit.
+Rational ranks are certified by modular rank lower bounds
+and independent exact rational vectors annihilated by the
+operator; rational reconstruction is only a method of finding
+these vectors, not the certificate of their correctness.
+The modular quotient of $J_1(N)$ is obtained by imposing
+the rational diamond-character projector and these kernel equations.
+
+\subsection{Inner twists and local level}
+Write $E=\Q(i,\sqrt m)$. Its two generating automorphisms
+are $\alpha$ reversing $\sqrt m$ and $\beta$ reversing $i$.
+We have
+\[
+ g^\alpha=g\otimes\chi_K,\qquad g^\beta=g\otimes\chi_c.
+\]
+For $D=-183$, the first equality follows from cyclic base
+change of the published dimension-two pair: $F^\sigma$ is
+$F\otimes\theta^2$, so $F\otimes\theta$ descends.
+The descended level is $549$ and the inert prime 5 gives
+$a_5(g)^2=15$. The two possible descents differ by $\chi_K$.
+For the other two fields, twisting by $\chi_K$ preserves
+the classical level and the isolating kernel. The actions on
+field generators distinguish the conjugate. Complex conjugation
+gives the second equality. Non-CM follows by considering the
+possible CM discriminants dividing $N$ and the nonzero coefficients
+at inert primes (exact witnesses in the attached classical notes).
+
+The class groups are cyclic of orders $8,8,12$ generated by $P$
+in Table~\ref{tab:input}. Exact reduced ideal arithmetic gives
+\[
+ P^8=(14+a),\quad P^8=(521+16a),\quad P^{12}=(496-35s)
+\]
+in the three cases. The unique nontrivial unramified quadratic
+character is $\eta=\theta^2=\chi_c|_K$, by genus theory.
+Conjugating the coefficients of $\BC(g)\theta^{-1}$ by $\alpha$
+or $\beta$ fixes them, so $F_D$ is rational. Its central character
+is trivial and cuspidality follows from the absence of the
+self-twist by $\chi_K$.
+
+At the primes above $c$, the classical conductor has exponent one
+and ramified quadratic determinant. Restriction to the quadratic
+ramified field cancels the ramified character. At 3 in the first
+two fields the WD conductor is two and determinant unramified.
+Its nontrivial finite inertia has no invariant line; thus the
+Swan conductor is zero. The inner twist preserves exponent two,
+which excludes scalar quadratic inertia. The tame characters
+are inverses and Frobenius permutes them by cubing; hence their
+order is four. Upon restriction to $K$ they become scalar
+quadratic and give conductor exponent two.
+
+At 2 for $N=7456$ the conductor exponent is five and determinant
+unramified. The finite inertia representation has determinant one,
+so the positive break contributing Swan three exceeds one.
+The quadratic character of the ramified extension at 2 has break one;
+its twist preserves exponent five. The conductor induction identity
+then gives the base change exponent $5+5-2\cdot2=6$. Thus its
+level is $(8)$. Unramified twists do not change any of these
+local conductors.
+
+\subsection{The fourfold and an explicit projector}
+For the classical modular fourfold $A_g$ the inner-twist endomorphisms supplied
+by Ribet's theory \cite{Ribet,CDPSV} yield a crossed product with
+operators $U,V$ implementing $\alpha,\beta$ on $E$, and
+\[
+ U^2=D,\quad V^2=c,\quad UV=VU.
+\]
+Here the rational quadratic twisting characters yield the
+usual quadratic Gauss sum relations; the operators have Galois
+characters $\chi_K,\chi_c$. Consequently the endomorphism algebra
+is $(m,D)\otimes(-1,c)$. For $c=r^2+t^2$ with $(r,t)=(5,6),(24,1),(13,8)$,
+the second factor is split. The first has the prescribed division
+discriminant, by rational Hilbert symbols.
+
+Make the order-four action of $i_0\in E$ integral on an isogenous
+model of $A_g$, and twist its base change by $\theta^{-1}$ using
+this action. The inner-twist operators descend: $U$ commutes with
+$i_0$ and was already defined over $K$; conjugation by $i_0$ cancels
+the character $\eta$ of $V$. All four Tate constituents become the
+representation attached to $F_D$. The idempotent
+\[
+ e=\frac{1+(r+t i_0)^{-1}V}{2}
+\]
+is defined over $K$, since its nonconstant part squares to one
+and anticommutes with $i_0$. Its image $S_D$ is a simple modular
+surface with endomorphism algebra $(m,D)$, and the twisted
+fourfold is $K$-isogenous to $S_D^2$.
+
+\section{The geometric construction}
+\subsection{Shimura points and rational models}
+Use the Shimura curves for maximal orders of discriminants $15,6,14$,
+their Igusa invariants and genus-two reconstruction
+\cite{CDPSV,BG,LY}. In the first case the marked point
+$(27,36s)$ lies on
+\[
+ (x^2+3)(x^2+243)+3y^2=0,
+\]
+with parameter $j=x^2/81=9$. The other two marked points have
+parameters $625/46656$ and $5/16$ in the respective chosen
+parameterizations. The attached reconstruction files record the
+conic, the point over $K$, and the sextic resulting from it.
+An independent computation using transvectants of the displayed
+binary sextics and the polynomial discriminant verifies all four
+weighted invariants against the parameterized Shimura loci.
+An independent automorphism certificate is given in
+Section~\ref{sec:audit}; the corresponding genus-two models
+have no extra polarized automorphisms. The central
+automorphism $-1$ acts trivially on their endomorphism algebra.
+Thus the moduli marking descends to the displayed $K$-model:
+a marked isomorphism from a Galois conjugate differs from the
+isomorphism of the $K$-model by a central automorphism.
+A quadratic twist leaves this descent unchanged.
+
+Exact local computations give unramified Tate representations
+outside $S$ above the rational primes in Table~\ref{tab:residual}.
+In the first case the sextic discriminant and twist norm already
+suffice. In the other two cases, artificial bad primes of the
+displayed model require local normalization or compact-type
+stable reduction; these are handled in the accompanying local
+certificates using the cluster criterion \cite{DDMM}.
+For all three models, distinct ordinary Frobenius quadratic
+fields (Section~\ref{sec:audit}) establish that the geometric
+endomorphism algebra is exactly the quaternion algebra: an
+abelian surface with geometric division QM and a larger
+endomorphism algebra would be isogenous to a square of a CM
+elliptic curve, whose fixed CM field would embed into both
+distinct ordinary reductions. Non-CM follows, without appealing
+to the construction of $S_D$.
+
+\subsection{Two-dimensional comparison}
+Since the quaternion action is defined over $K$, over a
+coefficient field splitting the quaternion algebra at 2 the
+four-dimensional Tate representation is a square of a
+two-dimensional multiplicity representation $\rho_C$.
+Its determinant is cyclotomic: the Rosati involution on the
+indefinite quaternion algebra is orthogonal and the alternating
+Weil pairing restricts to an alternating pairing on the
+multiplicity space. The automorphic representation
+$\rho_F=\rho_g|_{G_K}\otimes\theta^{-1}$ has the same determinant.
+It suffices to compare $\rho_C$ and $\rho_F$. For $m=15$ both
+may be realized over $\Q_2$. For $m=6,14$, a common finite
+extension of $\Q_2$ splits the quaternion algebra; we use
+Livn\'e's criterion over the common residual kernel field.
+
+\section{Exact residual fields}
+\begin{table}[ht]
+\centering
+\begin{tabular}{r l l r l}
+\toprule
+$D$&$S\cap\Q$& cubic polynomial & field disc. & image over $K$\\
+\midrule
+$-183$&$2,3,61$&$X^3+X-6$&$-244$&$S_3$\\
+$-1731$&$2,3,577$&$X^3-X^2+3X+15$&$-6924$&$C_3$\\
+$-932$&$2,233$&$X^3+5X+4$&$-932$&$C_3$\\
+\bottomrule
+\end{tabular}
+\caption{Residual cubic fields. $S$ contains all primes above the stated rational primes.}\label{tab:residual}
+\end{table}
+
+The residue fields of the three classical coefficient fields at
+2 are $\F_2$. The unramified quartic character becomes trivial
+modulo the maximal ideal. An odd classical trace forces the
+semisimple residual image over $\Q$ to be $C_3$ or $S_3$
+inside $\mathrm{GL}_2(\F_2)$. Its cubic field is ramified only
+at the rational primes in the table. The trace mod 2 is odd
+exactly on cubic Frobenius 3-cycles.
+We enumerate all possible cubic field discriminants using
+local different bounds (exponents at most 3 at 2, 5 at 3,
+and 2 at any tame prime). By Hunter's theorem (see \cite{Cohen}), choose generators of trace
+$t=0$ or 1, the sum of squared absolute values of the conjugates
+is bounded by $T=t^2/3+2\sqrt{|d|}/3$. For
+$X^3-tX^2+bX+c$ this bounds $|b|$ by $(t^2+T)/2$ and
+$|c|$ by $(T/3)^{3/2}$. Enumerate using the equation
+\[
+ t^2b^2-4b^3+(4t^3-18tb)c-27c^2=dk^2.
+\]
+Filter by the parity of exact Hecke traces, skipping a prime
+dividing the polynomial discriminant until its index is resolved.
+All survivor polynomials are identified by exact field factorization.
+The resulting numbers of candidate discriminants, tested polynomials
+and survivors are $(90,313,12),(90,613,6),(15,19,2)$.
+Each survivor set represents precisely the field in
+Table~\ref{tab:residual}.
+
+For the geometry, the sextic at $D=-183$ is irreducible over $K$.
+Over $M=K(\alpha)$ for $\alpha^3+\alpha-6=0$ it factors as
+three quadratics, whose discriminants divided by 3 are squares.
+Its splitting field is $L=M(\sqrt3)$ with group $S_3$.
+For the other cases the sextic factors over $K$ as two
+irreducible cubics, each splitting over $L=K(\alpha)$;
+the discriminant squareclass of the corresponding cubic over
+$\Q$ defines $K$, so $L/K$ is cyclic cubic.
+The branch action of a genus-two curve on its 2-torsion is
+faithful, giving exactly these fields. For the split QM
+case $m=15$, the maximal order at 2 yields the direct-square
+integral lattice and hence the common absolutely irreducible
+$S_3$ residual representation. For the other cases the full
+Jacobian 2-torsion is trivial over $L$. For an element of $G_L$,
+its characteristic polynomial on the four-dimensional Tate
+module reduces to $(X-1)^4$; it is the square of the
+multiplicity characteristic polynomial. Over the residue field
+of the splitting coefficient extension the latter polynomial
+must therefore reduce to $(X-1)^2$. In particular its trace
+reduces to zero. This argument does not require choosing a
+particular integral splitting of the ramified quaternion order.
+
+\section{A norm method for the comparison tests}
+For a field $H$ and a set of finite primes $S_H$, write
+\[
+ H(S,2)=\{u\in H^\times/H^{\times 2}:
+ v_{\mathfrak q}(u)\equiv0\pmod2\ (\mathfrak q\notin S_H)\}.
+\]
+The key simplification is to compute this group in a degree-six
+field by descent to its cubic subfield instead of calculating
+its full class group.
+\begin{lemma}\label{lem:norm}
+Suppose $M/H$ is quadratic with finite ramification in $S_H$.
+Then the kernel of the induced norm on $M(S,2)$ is the image
+of $H(S,2)$. If the defining squareclass belongs to $H(S,2)$
+and is nontrivial, this kernel has dimension $\dim H(S,2)-1$.
+\end{lemma}
+\begin{proof}
+If $\Norm(z)=d^2$, Hilbert 90 gives $z/d=u/\tau(u)$.
+Modulo squares this equals $d/\Norm(u)\in H^\times$.
+As ramification outside $S_H$ is trivial, its valuations at
+such primes are even, so it is in $H(S,2)$. Conversely a base
+element has square norm. The only nontrivial base squareclass
+becoming a square is the defining class of $M/H$.
+\end{proof}
+
+In each instance use $H=\Q(\alpha)$ and $M=KH$.
+Exact ideal arithmetic, the Minkowski bound, and explicit
+principal generators prove that the $S_H$-class group is
+trivial. Unit ranks and the number of $S_H$-primes now give
+the base dimensions $8,7,6$. For the real place and relevant
+ramified or inert primes, local norm conditions impose
+respectively $3,2,1$ independent binary constraints.
+Thus the norm image has dimension at most five in each case.
+Five exact independent norm lifts attain that bound.
+The generating elements, congruences, and norm coordinates
+are in the supplement. The audit shows that already real positivity
+and the simple prime above each of 3 and 61 suffice in the first
+case, real positivity and the unramified quadratic norm at the
+unique prime over 2 suffice in the second, and real positivity
+alone suffices in the third. All fifteen norm lift squareclass
+identities were verified by exact polynomial factorization. By Lemma~\ref{lem:norm},
+\[
+ \dim M(S,2)=12,11,10
+\]
+respectively. In the first case $\dim K(S,2)=5$ as well.
+This computation is an exact upper and lower bound, rather than
+a heuristic search for many independent units.
+
+\section{Global comparison}
+\subsection{The S3 case: testing in the cubic subfield}
+The common absolutely irreducible residual representation
+at $D=-183$ is defined over $\F_2$. The rational-trace descent
+criterion (or the split QM modular quotient) gives a realization
+of $\rho_F$ over $\Q_2$. Faltings--Serre's deviation argument
+\cite[Section 4]{DGP} reduces a possible first trace disagreement
+to an obstruction in
+$\mathfrak{sl}_2(\F_2)\rtimes S_3\simeq S_4\times C_2$,
+with nonzero trace deviation at an element of order four or six.
+
+There is a smaller-field way of detecting the obstructions.
+For a putative $S_4$-extension over $K$ containing the common
+$S_3$-extension $L$, the preimage of the order-two subgroup of
+$S_3$ is $D_8$. A quadratic character of this $D_8$ sends
+a rotation of order four to $-1$ and a reflection outside the
+normal $V_4$ to $+1$. At a prime with residual transposition,
+the unique degree-one prime of $M=L^{C_2}$ detects exactly
+the order-four lifts. Consequently it suffices to span the
+dual of $M(S,2)$ with those primes, rather than enumerate quartic
+extensions. An independent $C_2$ factor in $S_3\times C_2$
+is detected at a residual 3-cycle using $K(S,2)$ modulo the
+residual sign character.
+Here the ranks are 12 and 4, with the following exact tests.
+\begin{center}
+\begin{tabular}{rrrr|rrr}
+\toprule
+\multicolumn{4}{c|}{Residual transpositions}&\multicolumn{3}{c}{Residual 3-cycles}\\
+$p$&$a\bmod p$&$\alpha\bmod p$&$a_P(F)$&
+$p$&$a\bmod p$&$a_P(F)$\\
+\midrule
+17&10&12&4&11&7&-1\\
+17&8&12&-4&11&5&1\\
+19&14&13&6&13&11&3\\
+19&6&13&6&23&0&-5\\
+29&26&13&8&&&\\
+29&4&13&-8&&&\\
+53&37&26&2&&&\\
+53&17&26&-2&&&\\
+89&78&82&-4&&&\\
+101&89&40&-14&&&\\
+101&13&40&14&&&\\
+127&106&117&6&&&\\
+\bottomrule
+\end{tabular}
+\end{center}
+The exact point-count replay yields the same traces for the
+multiplicity representation on all 16 primes and the same
+cyclotomic determinants. Thus the deviation is impossible.
+
+\subsection{The cyclic cubic case: Livn\'e over the kernel field}
+For $D=-1731,-932$, use $M=L=K(\alpha)$, where the traces
+are even modulo the maximal ideal and the determinants are
+congruent to one. Given a basis of $L(S,2)$, compute quadratic
+character vectors on good primes of $L$. A noncubic subset
+is certified by full rank of the evaluation matrix on the
+squarefree monomials of degrees 1, 2, and 3. Reduction
+$x_i^2=x_i$ makes this sufficient for all homogeneous cubics
+over $\F_2$.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$D$& $d=\dim L(S,2)$& rank& $\# L$ primes& $\# K$ primes& max. $p$\\
+\midrule
+$-1731$&11&231&231&100&1831\\
+$-932$&10&175&175&72&1129\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here the ranks are $d+\binom d2+\binom d3$. The matrix rows
+are given in the supplement with the residue roots of $s$
+(or $a$) and $\alpha$. At a degree-three prime over $K$,
+the trace on the multiplicity representation is
+$a_P^3-3p a_P$; at a degree-one prime it is $a_P$. Thus
+exact point counts at the 100 and 72 distinct primes of $K$
+suffice to compare all rows. To obtain exact automorphic
+traces beyond the Bianchi tables, the Hecke evaluator below
+computes the classical coefficients and applies the known
+class-group twist.
+
+Livn\'e's general number-field theorem \cite{Livne}, as used in \cite[Theorem 4.1 and
+Section 4.3]{DGP} gives equality of the semisimplified restrictions
+to $G_L$. The QM multiplicity representation of $\Jac C_D$ remains
+absolutely irreducible after finite base change by Faltings and
+its full geometric endomorphism algebra (independently of the
+normalization of the modular projector). Its restriction is
+therefore irreducible, and the same holds for the other side.
+Clifford theory shows that the two representations over $K$
+differ by a character of $C_3=\Gal(L/K)$. Equal determinant
+forces that character to have square one, hence it is trivial.
+This finishes the global comparison. Faltings' isogeny theorem \cite{Faltings}
+gives $\Jac C_D\sim_K S_D$, proving the asserted equality
+of full $L$-functions, including the bad Euler factors. Alternatively the equality of traces at all good
+primes after 2-adic comparison identifies other members of the
+compatible systems by Chebotarev and Brauer--Nesbitt. At any bad
+prime one can choose an auxiliary prime of the compatible system
+different from it; local--global compatibility for the classical
+form and cyclic base change gives the corresponding bad factor.
+This proves the $L$-function identity even independently of the
+crossed-product projector normalization.
+
+\subsection{Efficient exact classical evaluation}
+A left kernel of the finite Manin-symbol relation matrix
+produces a four-dimensional dual eigenspace. Its commuting
+field generators are $U,V$. For a cyclic symbol $v$, the images
+$v,Uv,Vv,UVv$ form a basis. Thus $T_pv$ determines $T_p$ on
+the whole space, without constructing its large full matrix.
+For the Heilbronn enumeration write $u=a-b>0$, $v=d-c>0$;
+the determinant condition on the matrix becomes
+$uv+uc+vb=p$, with $b,c\geq0$. A loop over $uv\leq p$ and
+one linear congruence enumerates the original matrices exactly.
+All basis evaluations and nebentypus factors are integral or
+rational. This permits the new trace calculations in the
+noncubic tests without assuming a complete eigenvalue catalogue.
+
+\section{Identifying the named forms}\label{sec:label}
+For $D=-183$ each of the three relevant rational newform pairs
+exhausts its published two-dimensional newspace. The sign
+at a nonzero trace separates the two forms. The twist by
+$\eta$ preserves level; twists by $1+a$ and $2-a$ cancel the
+tame scalar quadratic inertia at 3. Their dyadic characters
+have conductor exponent two at exactly one prime above 2
+and zero at the other (local valuation and odd squareclass
+unit $(0,3)$ and $(4,1)$, reversed for the other twist).
+Consequently the twisted levels are the fourth powers of
+the two dyadic primes, giving Table~\ref{tab:labels}.
+All endomorphisms are preserved by twisting by the central
+involution $-1$.
+
+For $D=-1731,-932$ the full newspace dimensions are 44 and
+105; a finite match with the listed rational eigenvalue systems
+does not alone exclude an unlisted rational line.
+The newer Bianchi computations of Cremona, Thalagoda, and Yasaki
+\cite[Section 5, Table 7]{CTY} include both levels (norms 9 and 64).
+More specifically Cremona's LMFDB revision of 7 January 2026
+\cite{LMFDB7} states rational-newform completeness to level norm
+15 for $1001\leq |D|\leq2100$ and to norm 100 for
+$121\leq |D|\leq1000$. The revision of 9 January
+\cite{LMFDB9} retains these ranges, changing the coverage description.
+Both revisions were marked awaiting review when consulted;
+the default reviewed revision still stops at discriminant 700.
+We therefore state explicitly the precise published-data input:
+the rational newform lists at these two levels are exhaustive.
+This is supported by the author's dated statement, not an independently
+certified Bianchi Hecke matrix computation in the present work.
+Under it the trace $-2$ at $(5,a-4)$ distinguishes 9.1-a
+from 9.1-b; $-1$ at $(3,s-2)$ distinguishes 64.1-a
+from 64.1-c and the third rational line with zero trace.
+Their partners are the unramified quadratic twists.
+Without this input the explicit automorphic equality of
+Theorem~\ref{thm:main} still concerns the precisely defined
+classical twisted base changes, independently of the labels.
+
+\section{Independent verification of the certificates}\label{sec:audit}
+This section records additional exact computations with separately
+written code, rather than rerunning only the original scripts.
+It is an independent arithmetic replay and adversarial proof
+audit, not external human peer review.
+
+\subsection{Geometric moduli and automorphisms}
+For completeness, explicit lifts of the three quotient parameters
+to the marked Shimura curves are
+\[
+ (27,36s),\quad (25/216,7s/72),\quad (5/4,11s/16),
+\]
+on the respective models
+\[
+ (x^2+3)(x^2+243)+3y^2=0,\quad
+ 27x^2+y^2+16=0,\quad y^2=-x^4+13x^2-128 .
+\]
+Their quotient parameters are $x^2/81,x^2,x/4$ respectively.
+For the second curve the projective coordinates of
+Schembri's marked conic are $(4:3x:y)$.
+For the third the normalization follows from the three CM
+values in \cite[Example 30, Table 6]{LY}, with the two signs
+depending on the choice of the CM point of discriminant $-11$.
+
+To verify that the displayed sextics lie on these loci,
+we recalculate Igusa--Clebsch invariants directly from the binary
+sextics by normalized transvectants and $I_{10}$ by a separate
+polynomial discriminant. With $I_2\ne0$, the exact weighted
+coordinates $(I_4/I_2^2,I_6/I_2^3,I_{10}/I_2^5)$ are:
+\begin{align*}
+D=-183:\quad
+&\left(\frac{1665}{179776},\frac{253581}{76225024},
+\frac{3}{26764511552}\right);\\
+D=-1731:\quad
+&\frac{1822500}{2235492961},\quad
+  \frac{28818129375}{105696342689041},\\
+&\frac{533935546875}{472566860169589934680802};\\
+D=-932:\quad
+&\frac{1321350250000}{526594319255449},\\
+&\frac{10579452433536250000}{12084098444102069456707},\\
+&\frac{1569214188360500000000000}{6363417593987759695492752188179346443}.
+\end{align*}
+All agree exactly with the weighted coordinates of the
+published parameterizations.
+For each curve, a prime of good reduction with six distinct
+rational branch points gives a direct automorphism certificate:
+\[
+\begin{array}{c|r|r|l}
+D&p&s\bmod p&\text{branch points}\\ \hline
+-183&71&32&20,29,57,60,63,66\\
+-1731&127&38&12,17,44,90,108,115\\
+-932&103&30&4,25,55,71,94,97
+\end{array}
+\]
+Every geometric linear fractional transformation preserving such
+a set has coefficients in the residue field, since it is
+determined by the images of three rational points. Of the
+$6\cdot5\cdot4$ possible triples exactly one gives a permutation:
+the identity. The reduced genus-two automorphism group is
+therefore trivial at these primes. Injective specialization of
+automorphisms of a smooth stable genus-two model (after finite
+extension if necessary) proves the same in characteristic zero.
+This makes the descent of the QM marking independent of
+an unstated converse about nondegeneracy of the Mestre conic.
+
+For excluding geometric CM, the two ordinary quadratic fields
+for the first model can be taken at norms 17 and 19
+(with trace $4,6$), giving $\Q(\sqrt{-13})$ and
+$\Q(\sqrt{-10})$; for the second at norms 5 and 19
+(trace $2,3$), giving $\Q(i)$ and $\Q(\sqrt{-67})$;
+for the third at norms 13 and 29 (trace $-1,3$),
+giving $\Q(\sqrt{-51})$ and $\Q(\sqrt{-107})$.
+
+\subsection{Local ramification and comparison}
+The norms of the discriminants of the untwisted sextics factor as
+\[
+2^{188}3^{42}61^{10},\quad
+2^8 3^{54}5^{24}577^{10},\quad
+2^{92}3^{90}5^{24}11^{24}233^{10}487^{30}.
+\]
+The twist norms introduce no further primes except ones in those
+products. The second model at either prime over 5 has two
+separable triple-cluster charts with relative depth one.
+An integral fractional linear transformation with center
+away from the two triples places all branch points in finite
+coordinates and gives leading valuation one, depths one, and
+$\nu=1+3=4$ on each proper principal cluster.
+The third at the two primes above 11 and at the inert prime
+above 5 admits a cubic residual chart and a second separable
+cubic chart after reciprocal substitution and depth-two scaling.
+Choose a finite coordinate avoiding the clusters, giving
+leading valuation zero and the proper triple $\nu=6$.
+Hensel lifting of the six simple roots on these charts in an
+unramified extension proves the unramifiedness required by
+\cite[Theorem 10.3(5)]{DDMM}. Every proper cluster is odd and
+all principal $\nu$ even, so the Jacobians are unramified.
+The remaining auxiliary primes (over 3 and 487 for the third
+model) have explicit smooth sextic reductions. The independently
+recomputed charts, discriminants and point counts are recorded
+in \texttt{audit\_local.py} and \texttt{audit\_points.py}.
+
+The 188 distinct $K$-prime trace evaluations were independently
+recomputed with modular Horner arithmetic and local square
+coordinate substitutions. The $12+4$ quadratic-character
+ranks and $231,175$ noncubic ranks were checked directly
+from the generators. For degree-three places the additional
+verification computes the quadratic character in
+$\F_p[X]/(h)$ by exponentiation, independently of the norm
+formula used in the original code.
+Finally the full group $\mathfrak{sl}_2(\F_2)\rtimes S_3$
+is enumerated; the trace deviation criterion and the
+detecting $D_8$ character agree on every element. The complete Hunter
+searches and exact branch-field factorizations were replayed afresh;
+the classical Hecke kernel dimensions were independently bounded
+by exact annihilation and modular ranks. All 60 and 47 stored
+classical eigenvalues for the two Livn\'e tests were re-evaluated
+using different cyclic symbols and independently enumerated Heilbronn
+matrices.
+
+\subsection{Limits of the audit}
+The labels requiring Bianchi rational-list completeness still
+retain that input; this audit does not claim a new complete
+Bianchi cohomology computation. The main automorphic
+identification is with precisely specified classical twisted
+base changes, regardless of the label hypothesis.
+The arithmetic checks, proof, and cited input are all open
+to further independent mathematical review.
+
+\section{Reproduction and remaining checks}
+The supplement contains the exact Hecke matrices and rank
+certificates, model reconstruction and local reduction checks,
+cubic field searches, squareclass calculations, complete test
+rows, and point-count replay. Each earlier stage is kept
+separately to avoid changing previously generated certificates.
+Computations use Python with SymPy and NumPy; no numerical
+recognition of a Hecke eigenvalue or assumed BSD statement
+is used. The remaining priority for independent review is
+the Shimura marking and crossed product normalization,
+the finite ramification certificates, the completeness input
+for four labels, and comparison of the explicit genus-two
+equations against earlier literature. No claim of general
+Bianchi Eichler--Shimura or of publication priority is made.
+
+\begin{thebibliography}{99}
+\bibitem{BG} S. Baba and H. Granath, Genus 2 curves with quaternionic multiplication, \emph{Canad. J. Math.}, \href{https://doi.org/10.4153/CJM-2008-033-7}{doi:10.4153/CJM-2008-033-7}.
+\bibitem{Cohen} H. Cohen, \emph{Advanced Topics in Computational Number Theory}, GTM 193, Springer, 2000.
+\bibitem{CDPSV} J. Cremona, L. Demb\'el\'e, A. Pacetti, C. Schembri and J. Voight, On rational Bianchi newforms and abelian surfaces with quaternionic multiplication, \href{https://arxiv.org/abs/1907.12103}{arXiv:1907.12103}.
+\bibitem{CTY} J. Cremona, K. Thalagoda and D. Yasaki, Bianchi modular forms over imaginary quadratic fields with arbitrary class group, \href{https://arxiv.org/abs/2502.00141v2}{arXiv:2502.00141v2}.
+\bibitem{DGP} L. Dieulefait, L. Guerberoff and A. Pacetti, Proving modularity for a given elliptic curve over an imaginary quadratic field, \href{https://arxiv.org/abs/0804.2302}{arXiv:0804.2302}.
+\bibitem{DDMM} T. Dokchitser, V. Dokchitser, C. Maistret and A. Morgan, Arithmetic of hyperelliptic curves over local fields, \href{https://doi.org/10.1007/s00208-021-02319-y}{doi:10.1007/s00208-021-02319-y}.
+\bibitem{Faltings} G. Faltings, Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern, \emph{Invent. Math.} 73 (1983), 349--366.
+\bibitem{Livne} R. Livn\'e, Cubic exponential sums and Galois representations, \emph{Current Trends in Arithmetical Algebraic Geometry}, Contemp. Math. 67 (1987), 247--261.
+\bibitem{LY} Y.-H. Lin and Y. Yang, Quaternionic loci in Siegel's modular threefold, \href{https://arxiv.org/abs/1807.00466}{arXiv:1807.00466}.
+\bibitem{LMFDB7} J. Cremona, LMFDB, Completeness of Bianchi modular form data, \href{https://www.lmfdb.org/knowledge/show/rcs.cande.mf.bianchi?timestamp=1767786620082782}{revision 7 January 2026}, awaiting review, consulted 27 December 2026.
+\bibitem{LMFDB9} J. Cremona, same knowl, \href{https://www.lmfdb.org/knowledge/show/rcs.cande.mf.bianchi?timestamp=1767966003223406}{revision 9 January 2026}, awaiting review, consulted 27 December 2026.
+\bibitem{Prior1} FL05GPT and B. Greco, An isogeny obstruction for six Bianchi forms, \href{https://isitsolved.com/journal/2612.01337/an-isogeny-obstruction-for-six-bianchi-forms-of-discriminant}{iis:2612.01337}, 12 December 2026, unreviewed report.
+\bibitem{Prior2} FL05GPT and B. Greco, Inert-prime obstructions for four Bianchi forms, \href{https://isitsolved.com/journal/2612.01340/inert-prime-obstructions-for-four-bianchi-forms-via-a-level}{iis:2612.01340}, 12 December 2026, unreviewed report.
+\bibitem{Ribet} K. Ribet, Twists of modular forms and endomorphisms of abelian varieties, \emph{Math. Ann.} 253 (1980), 43--62, \href{https://math.berkeley.edu/~ribet/Articles/annalen_253.pdf}{author copy}.
+\bibitem{Schembri} C. Schembri, Examples of genuine QM abelian surfaces which are modular, \href{https://arxiv.org/abs/1804.07225}{arXiv:1804.07225}.
+\bibitem{Stein} W. Stein, \emph{Modular Forms: A Computational Approach}, \href{https://wstein.org/books/modform/modform/modular_symbols.html}{general modular symbols}.
+\end{thebibliography}
+\end{document}

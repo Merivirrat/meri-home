@@ -1,0 +1,9 @@
+Space N 5193 chi 577 sign -1 P1 6936 after S/I 1734 rank R 1158 dim 576
+exact isolating full-kernel dimension independently bounded 4
+trace replay 1731 5 [0, 2, 0, 0]
+trace replay 1731 83 [0, 7, 0, 0]
+trace replay 1731 193 [21, 0, 0, 0]
+trace replay 1731 379 [0, 0, 0, 0]
+trace replay 1731 769 [10, 0, 0, 0]
+trace replay 1731 1483 [-72, 0, 0, 0]
+1731 all 60 coefficients independently re-evaluated at symbol 575
