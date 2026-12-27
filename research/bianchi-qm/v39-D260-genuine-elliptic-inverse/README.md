@@ -54,3 +54,7 @@ All eight conductors and all 26 signed trace rows are verified in replay. For ea
 Reproduce:
     gp -q -f d260-replay.gp
 The replay's exact tests (including certified class groups) pass with PARI/GP 2.17.2. 
+
+### Discovery search and catalogue gap
+
+Run `gp -q -f d260-index-sieve.gp` to replay the bounded S-unit sieve itself. The independent replay checks 1,171,875 exponent tuples, leaving 18 modular survivors and seven exact K+Kα hits; the successful exponents are [1,1,−7,−2]. The subsequent `d260-replay.gp` verifies the actual curve and global comparison. The public [missing_curves.txt](https://github.com/JohnCremona/bianchi-data/blob/73d00de01edf963b8ed144f0ac8a9f9460155a96/missing_curves.txt), Git blob a964907680bac2b277128d5a7b50dc37caf551cb, explicitly lists these eight non-base-change labels as “No curves have given traces”. This establishes a gap in that pinned catalogue, but not absolute priority in all research literature. Exact-label and j-numerator web searches did not return a prior realization.
