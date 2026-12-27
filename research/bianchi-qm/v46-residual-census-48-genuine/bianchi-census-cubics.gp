@@ -1,0 +1,5 @@
+read("bianchi-census-rays.gp");
+reps=["2.0.903.1-21.1-a","2.0.111.1-27.1-a","2.0.183.1-27.1-a","2.0.959.1-32.2-a","2.0.183.1-61.1-d","2.0.111.1-507.1-a"];
+cubics(r)={my(K=Kof(r[1]),N=nK(K,r[4]),pv=primevec(K,#r[5]),nf=idealfactor(K,N),S,G,sg,d,md,M,rc,R,Q,sub,P,C,ak,dd,ok,dp,PP,ar,root,lf);
+ S=Set(concat(idealprimedec(K,2),if(matsize(nf)[1],nf[,1]~,[])));G=Kbasis(K,S);sg=sgn(K,G,N,pv,r[5]);ck(#sg[4]==1,"one sign");d=sg[4][1];md=Mof(K,d);M=md[1];rc=raycandidates(K,M,md[2],md[3],N,pv,r[5]);ck(#rc[3]==1,"one ray char");R=bnrinit(M,rc[1],1,3);Q=bnrclassfield(R,kernelH(rc[3][1]),2);sub=nfsubfields(Q,6);for(j=1,#sub,P=subst(polredabs(sub[j][1]),x,y);C=bnfinit(P,1);ak=nfroots(C,subst(K.pol,y,x));if(#ak==2,for(k=1,2,ok=1;for(i=1,#pv,PP=pv[i][5];if(PP.p!=2&&idealval(K,N,PP)==0,dd=over(K,PP,C,ak[k]);if((#dd==1&&dd[1].f==3*PP.f)!=(r[5][i]%2),ok=0;break)));if(ok,ck(bnfcertify(C),"C class");print("EXACT CUBIC ",[r[2],P,C.disc,C.no,ak[k],M.pol,d]);return([P,ak[k]])))));error("no cubic matches parity")};
+for(i=1,#data,if(setsearch(Set(reps),data[i][2]),cubics(data[i])));
