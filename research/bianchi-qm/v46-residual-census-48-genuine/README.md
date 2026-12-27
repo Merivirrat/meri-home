@@ -181,3 +181,7 @@ The underlying S-unit/index-form and class-field methods are standard
 automorphic-target census with local pruning and reproducible input
 provenance.
 
+
+## Retrospective scope check (28 December, after v47/v48)
+
+The fixed 180-row census includes two D2159 4.2-b/c control labels which a later archive check confirmed were already constructed in our private v03 (alongside a/d). They were inadvertently retained rather than counted among the previously handled exclusions. This does not alter their independently replayed residual classification, or the 48-entry arithmetic table: exactly 46 of its 48 genuine entries had not previously been addressed in this project at the census freeze. The 22 rational-2 branch consists of those two prior controls, eight D915 labels now realized in v47 (using the published full dimension), and twelve D959 labels now realized in v48 (using the cited July 2026 local-global compatibility preprint). Consequently every one of the 22 rational-2 entries in this *fixed census* has an explicit project construction, and the remaining 26 unaddressed entries lie in the unique S3 branch. These counts are by source label, not isogeny class, and do not prove the general conjecture.
