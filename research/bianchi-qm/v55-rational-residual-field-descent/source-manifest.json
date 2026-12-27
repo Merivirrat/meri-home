@@ -1,0 +1,58 @@
+[
+  {
+    "D": 1803,
+    "level": "4.1",
+    "suffix": "a",
+    "label": "2.0.1803.1-4.1-a",
+    "ideal": "(2)",
+    "bc": -1,
+    "cm": 0,
+    "sha": "7b5254312a04e814cadb046ff864df0720311d15",
+    "file": "newforms.1803.1-15",
+    "line": 1,
+    "trace_count": 26,
+    "trace_sha256": "1f693d1cb175375eea94a9c33cc3b2c33f2261c2465b1997db7b0aac57f2cb79"
+  },
+  {
+    "D": 1803,
+    "level": "4.1",
+    "suffix": "b",
+    "label": "2.0.1803.1-4.1-b",
+    "ideal": "(2)",
+    "bc": -1,
+    "cm": 0,
+    "sha": "7b5254312a04e814cadb046ff864df0720311d15",
+    "file": "newforms.1803.1-15",
+    "line": 2,
+    "trace_count": 26,
+    "trace_sha256": "d911e210388706c12767f66d143b98c10d2a50733338f40c60d1f8ec5d238469"
+  },
+  {
+    "D": 2019,
+    "level": "4.1",
+    "suffix": "a",
+    "label": "2.0.2019.1-4.1-a",
+    "ideal": "(2)",
+    "bc": -1,
+    "cm": 0,
+    "sha": "c26f0d14741eeea5d3fabb06e7c15704e1abd0f2",
+    "file": "newforms.2019.1-15",
+    "line": 3,
+    "trace_count": 26,
+    "trace_sha256": "72f74a5f1860f5143499eae464d28169b1b6099027bb041b3cb60258e04d9d5b"
+  },
+  {
+    "D": 2019,
+    "level": "4.1",
+    "suffix": "b",
+    "label": "2.0.2019.1-4.1-b",
+    "ideal": "(2)",
+    "bc": -1,
+    "cm": 0,
+    "sha": "c26f0d14741eeea5d3fabb06e7c15704e1abd0f2",
+    "file": "newforms.2019.1-15",
+    "line": 4,
+    "trace_count": 26,
+    "trace_sha256": "e03e13aed545fa1bc301491d024a662b8033f518baf09960f7a02cc7cefd1f47"
+  }
+]
