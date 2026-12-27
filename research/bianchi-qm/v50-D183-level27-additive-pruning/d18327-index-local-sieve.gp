@@ -1,0 +1,10 @@
+P=x^6-3*x^4-5*x^3+48*x^2+99*x+52;C=bnfinit(P,1);al=Mod(x,P);a=(-al^5+al^4+2*al^3+al^2-49*al-46)/2;
+S=concat(concat(idealprimedec(C,2),idealprimedec(C,3)),idealprimedec(C,191));su=bnfsunit(C,S);s=vector(#su[1],i,Mod(su[1][i],P));U=C.fu;ck(a,s)=if(!a,error(s));
+V=matrix(#S,#s,i,j,idealval(C,s[j],S[i]));ck(V==[8,1,7,2,4,5,3,2,6;0,1,0,0,0,0,0,0,0;0,0,1,0,0,0,0,0,0;0,0,0,1,0,0,0,0,0;0,0,0,0,1,0,0,0,0;0,0,0,0,0,1,0,0,0;0,0,0,0,0,0,1,0,0;0,0,0,0,0,0,0,1,0;0,0,0,0,0,0,0,0,1],"V");
+q=1009;toff(z)=Mod(lift(z)*Mod(1,q),P*Mod(1,q));
+vecp(z)=vector(6,i,polcoeff(lift(z),i-1))~;
+B=Mat(vector(6,i,vecp([1,a,al,a*al,al^2,a*al^2][i])));Binv=B^-1;Bmod=Mod(Binv[5..6,],q);
+bb=100;n=2*bb+1;tab=vector(2,i,vector(n,j,toff(U[i])^(j-bb-1)));
+L=vector(n*n,i,tab[1][(i-1)\n+1]*tab[2][(i-1)%n+1]);cnt=0;found=0;tests=0;
+for(t=0,2,r=if(t==1,0,4);e1=(-5*r-4*t-4)/8;ee0=[e1,0,r,-4,t,0,0,0,1];bas=prod(j=1,#s,s[j]^ee0[j]);bu=toff(bas);for(i=1,#L,tests++;v=vecp(bu*L[i]);if(Bmod*v==[0,0]~,ee=[(i-1)\n-bb,(i-1)%n-bb];gam=bas*U[1]^ee[1]*U[2]^ee[2];coords=Binv*vecp(gam);cnt++;if(coords[5]==0&&coords[6]==0,found++;print(["FOUND",t,ee0,ee,coords[1..4]])))));
+print(["checked",tests,"modular survivors",cnt,"exact hits",found]);

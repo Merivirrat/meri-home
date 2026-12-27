@@ -1,0 +1,58 @@
+[
+ {
+  "D": 183,
+  "level": "27.1",
+  "suffix": "a",
+  "label": "2.0.183.1-27.1-a",
+  "ideal": "(9,3+3a)",
+  "bc": 0,
+  "cm": 0,
+  "sha": "8dc1233924182a35514c085d99fd8fa619f8307f",
+  "file": "newforms.183.1-100",
+  "line": 19,
+  "trace_count": 100,
+  "trace_sha256": "33b9825f440897e64c1fe3681d09c7641f840bbd0f01b469acdac59a09957073"
+ },
+ {
+  "D": 183,
+  "level": "27.1",
+  "suffix": "b",
+  "label": "2.0.183.1-27.1-b",
+  "ideal": "(9,3+3a)",
+  "bc": 0,
+  "cm": 0,
+  "sha": "8dc1233924182a35514c085d99fd8fa619f8307f",
+  "file": "newforms.183.1-100",
+  "line": 20,
+  "trace_count": 100,
+  "trace_sha256": "2688f3561b8e6cc5e4448b5c09bfa084679282d7bacd4c81dde6c524ef1d0a53"
+ },
+ {
+  "D": 183,
+  "level": "27.1",
+  "suffix": "c",
+  "label": "2.0.183.1-27.1-c",
+  "ideal": "(9,3+3a)",
+  "bc": 0,
+  "cm": 0,
+  "sha": "8dc1233924182a35514c085d99fd8fa619f8307f",
+  "file": "newforms.183.1-100",
+  "line": 21,
+  "trace_count": 100,
+  "trace_sha256": "1985091a93f9811f42e75eaeaf4361a282e2e66f8bc75a67995d0ab94259b7be"
+ },
+ {
+  "D": 183,
+  "level": "27.1",
+  "suffix": "d",
+  "label": "2.0.183.1-27.1-d",
+  "ideal": "(9,3+3a)",
+  "bc": 0,
+  "cm": 0,
+  "sha": "8dc1233924182a35514c085d99fd8fa619f8307f",
+  "file": "newforms.183.1-100",
+  "line": 22,
+  "trace_count": 100,
+  "trace_sha256": "f817581a4e3d0c42b970b874e67bee82e7928b05b214a286a9403157db76dd44"
+ }
+]
