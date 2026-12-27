@@ -1,0 +1,36 @@
+read("d903-basic.gp");
+K=Kof(903);a=Mod(y,K.pol);N=nK(K,data[1][4]);ck(N==[21,10;0,1]&&bnfcertify(K)&&K.no==16,"K level");
+P=x^6-2*x^5-6*x^4+28*x^3+217*x^2+378*x+336;C=bnfinit(P,1);al=Mod(x,P);ac=(-al^5+3*al^4+3*al^3-19*al^2-210*al-204)/12;f=x^3-x^2-(a+3)*x-a+11;fb=x^3-x^2+(a-4)*x+a+10;
+ck(polisirreducible(P)&&P==lift(f*fb)&&ac^2-ac+226==0&&al^3-al^2-(ac+3)*al-ac+11==0&&bnfcertify(C)&&C.no==16&&C.disc==-61850403468,"C");
+ck(poldisc(f)==(11-a)*(a/2-7)^2&&C.disc/(-903)^3==84,"sign and relative discr");
+S=concat(concat(concat(idealprimedec(C,2),idealprimedec(C,3)),idealprimedec(C,7)),idealprimedec(C,17));su=bnfsunit(C,S);s=vector(#su[1],i,Mod(su[1][i],P));U=C.fu;SK=concat(concat(concat(idealprimedec(K,2),idealprimedec(K,3)),idealprimedec(K,7)),idealprimedec(K,17));uk=bnfsunit(K,SK);ck(su[5].cyc==[]&&uk[5].cyc==[],"S-class");
+V=matrix(#S,#s,i,j,idealval(C,s[j],S[i]));ck(V==[8,1,1,1,0,0,4,4,5,3,2,6;0,1,0,0,0,0,0,0,0,0,0,0;0,0,1,0,0,0,0,0,0,0,0,0;0,0,0,1,0,0,0,0,0,0,0,0;0,0,0,0,2,1,1,1,1,1,0,0;0,0,0,0,0,1,0,0,0,0,0,0;0,0,0,0,0,0,1,0,0,0,0,0;0,0,0,0,0,0,0,1,0,0,0,0;0,0,0,0,0,0,0,0,1,0,0,0;0,0,0,0,0,0,0,0,0,1,0,0;0,0,0,0,0,0,0,0,0,0,1,0;0,0,0,0,0,0,0,0,0,0,0,1],"C valuation lattice");
+ck(matrix(#SK,#uk[1],i,j,idealval(K,uk[1][j],SK[i]))==[8,1,0,4,3,5;0,1,0,0,0,0;0,0,2,1,1,1;0,0,0,1,0,0;0,0,0,0,1,0;0,0,0,0,0,1],"K scaling lattice");
+ck(vector(#SK,i,idealval(K,poldisc(f),SK[i]))==[2,4,3,1,0,2],"base index discr");
+for(i=1,#S,F=nfmodprinit(C,S[i],'t);print("C local ",[i,S[i].p,S[i].e,S[i].f,nfmodpr(C,ac,F),nfmodpr(C,al,F)]));
+/* Exact gamma with ordinary isolated singleton placement1, k6, l1. */
+ee=[-1,3,3,6,-5,0,0,-2,0,0,0,1];gam=prod(j=1,#s,s[j]^ee[j])*U[1]^3;
+ck(gam==(19-17*ac+(23+3*ac)*al)/189,"gamma");ck(vector(#S,i,idealval(C,gam,S[i]))==[2,3,3,6,-12,0,0,-2,0,0,0,1],"gamma vals");
+u=42-14*a;v=-23-3*a;h=lift(polresultant(f,z-u*x-v*x^2,x));
+coef(k)=polcoeff(polcoeff(h,0,y),k,z)+a*polcoeff(polcoeff(h,1,y),k,z);
+A2=coef(2);A4=coef(1);A6=coef(0);ck([A2,A4,A6]==[87*a-1237,59017*a-65107,5178565*a+59222233],"beta cubic");
+E0=ellinit([0,A2,0,A4,A6],K);d=27*a-633;T=ellinit([0,d*A2,0,d^2*A4,d^3*A6],K);
+E=ellchangecurve(T,[2*a+74,3267*a+1743,0,-676356*a+61932]);
+ck(E[1..5]==[0,-10*a-92,-a-35,-856*a+6313,-2205*a+235734]&&ellglobalred(E)[1]==N,"small E");
+for(i=1,2,p=[3,7][i];pr=idealprimedec(K,p)[1];lr=elllocalred(E,pr);ck(lr[1]==1&&idealval(K,ellchangecurve(E,lr[3]).disc,pr)==[15,3][i],"predicted mult discr");print("MULT ",[p,lr[1],idealval(K,ellchangecurve(E,lr[3]).disc,pr)]));
+pv=primevec(K,26);
+avec(E)=vector(26,j,ellap(E,pv[j][5]));
+ck(avec(E)==data[1][5],"base all26");
+for(sigma=0,1,aa=if(sigma,1-a,a);Ec=ellinit([0,-10*aa-92,-aa-35,-856*aa+6313,-2205*aa+235734],K);for(j=1,4,dt=[1,-aa-5,-3,3*(aa+5)][j];W=ellinit([0,0,0,-Ec.c4*dt^2/48,-Ec.c6*dt^3/864],K);idx=if(sigma,[3,6,5,4][j],[1,8,7,2][j]);ck(ellglobalred(W)[1]==N&&avec(W)==data[idx][5],"all8 traces/levels");print("LABEL ",[sigma,dt,data[idx][2]])));
+tr=vector(2,j,ellap(E,idealprimedec(K,2)[j]));ck(Set(tr)==[-2,-1]&&!issquare(Mod(-7,5)),"genuine ord/SS and CN");
+ck(sum(i=1,#pv,pv[i][3]==47&&pv[i][1]==47&&abs(avec(E)[i])==8),"split Q2 witness");
+S0=Set(concat(idealprimedec(K,2),idealfactor(K,E0.disc)[,1]~));G0=Kbasis(K,S0);ck(G0==[-1,y+5,2,3,y-11,-y-37],"construction twist basis");hits=List();for(m=0,63,dd=prod(j=1,6,Mod(G0[j],K.pol)^bittest(m,j-1));W=ellinit([0,dd*A2,0,dd^2*A4,dd^3*A6],K);if(ellglobalred(W)[1]==N&&avec(W)==data[1][5],listput(hits,[m,dd])));ck(Vec(hits)==[[49,d]],"matching construction twist");
+/* Two K embeddings, exact residual parity and S4 norm-kernel tests. */
+compare(emb,ind)={my(fr=if(emb,fb,f),ak=if(emb,1-ac,ac),S=concat(concat(idealprimedec(C,2),idealprimedec(C,3)),idealprimedec(C,7)),su=bnfsunit(C,S),G=concat(C.fu,concat([-1],su[1])),SK=Set(concat(idealprimedec(K,2),idealfactor(K,N)[,1]~)),HK=Kbasis(K,SK),norms,MN,Q,H,rr=List(),r0=0,pr,p,DD,ar,ar0,F,dd,cnt=0,v,r1,d,hit);
+ ck(su[5].cyc==[]&&#G==11&&#HK==5,"Kummer dims");
+ for(i=1,#pv,pr=pv[i][5];p=pr.p;if(p!=2&&p!=3&&p!=7,DD=idealprimedec(C,p);ar0=-1;if(pr.f==1,F=nfmodprinit(K,pr,'t);ar=nfmodpr(K,a,F);for(k=0,p-1,if(ar==k,ar0=k;break)));dd=List();for(j=1,#DD,if(pr.f==2||nfmodpr(C,ak,nfmodprinit(C,DD[j],'t))==ar0,listput(dd,DD[j].f/pr.f)));ck((#dd==1&&dd[1]==3)==data[ind][5][i]%2,"S3 parity");cnt++));ck(cnt==22,"22 parity");
+ norms=vector(#G,i,polresultant(fr,lift(G[i]),x));MN=matrix(5,#G);for(i=1,#G,hit=0;for(m=0,31,d=prod(j=1,5,Mod(lift(HK[j]),K.pol)^bittest(m,j-1));if(#nfroots(K,x^2-norms[i]/d),for(j=1,5,MN[j,i]=Mod(bittest(m,j-1),2));hit=1;break));ck(hit,"norm class"));
+ Q=matker(MN);ck(matrank(MN)==5&&matsize(Q)[2]==6,"norm kernel6");print("NORM KERNEL ",[emb,lift(Q)]);
+ H=vector(6,i,prod(j=1,#G,Mod(G[j],P)^lift(Q[j,i])));for(i=1,#pv,pr=pv[i][5];p=pr.p;if(p==2||p==3||p==7,next);DD=idealprimedec(C,p);ar0=-1;if(pr.f==1,F=nfmodprinit(K,pr,'t);ar=nfmodpr(K,a,F);for(k=0,p-1,if(ar==k,ar0=k;break)));for(j=1,#DD,if(DD[j].f==2*pr.f&&(pr.f==2||nfmodpr(C,ak,nfmodprinit(C,DD[j],'t))==ar0),F=nfmodprinit(C,DD[j],'t);v=vector(6,k,Mod(!issquare(nfmodpr(C,H[k],F)),2));listput(rr,v);r1=matrank(Mat(vector(#rr,k,rr[k]~))~);if(r1>r0,print("S4 ",[emb,p,ar0,lift(v),r1]);r0=r1))));ck(r0==6,"rank6")};
+compare(0,1);compare(1,3);
+print("D903 REPLAY COMPLETE.");
