@@ -1,0 +1,289 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amssymb,booktabs,hyperref}
+\usepackage[margin=1.05in]{geometry}
+\hypersetup{colorlinks=true,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Qb}{\overline{\mathbb Q}_\ell}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\title[Schur obstructions for Bianchi systems]{Local Schur obstructions and the reverse Eichler--Shimura problem}
+\date{Research note, 27 December 2026 (v15)}
+\begin{document}
+\begin{abstract}
+A rational compatible system of rank two may have a quaternionic
+obstruction to descent from $\Qb$ to $\Q_\ell$. We give a direct
+$\ell$-adic Hodge-theoretic restriction on this obstruction, independent
+of abelian realization. We also formulate a trace test using a
+quadratic discriminant and a three-trace Hilbert-symbol calculation.
+For three previously constructed QM surfaces, 896 independently
+recounted degree-one Frobenius places exclude every rational prime
+at most $10^5$ other than their two known quaternion ramification
+primes. This bounded experiment is a control, not a proof of
+geometric realization or a general bound. The arguments are
+applications of standard algebra and $p$-adic Hodge theory;
+no priority claim is made.
+\end{abstract}
+\maketitle
+
+\section{Representation algebras before geometry}
+Write $G_K=\Gal(\overline K/K)$ for a number field $K$.
+Let $\rho:G_K\to\mathrm{GL}_n(\Qb)$ be continuous and absolutely
+irreducible, defined over a finite coefficient extension. Suppose
+its character takes values in $\Q_\ell$. In particular, this
+holds for the two-dimensional representation of an integral
+rational Hecke system with rational Frobenius traces: density
+of good Frobenius conjugacy classes and continuity give
+the assertion for every element of $G_K$.
+
+Put
+\[
+ C_\ell=\operatorname{span}_{\Q_\ell}\{\rho(g):g\in G_K\}
+ \subset M_n(\Qb).
+\]
+This is a central simple algebra of degree $n$ over $\Q_\ell$.
+Here is a useful proof. Burnside's theorem gives a basis
+$g_1,\dots,g_{n^2}$ of matrices from $\rho(G_K)$ over $\Qb$.
+The Gram matrix $\big(\Tr(\rho(g_i g_j))\big)$ is nonsingular
+by the nondegenerate matrix trace pairing, and is rational
+over $\Q_\ell$. Pairing any $\rho(g)$ with the basis therefore
+expresses it with coefficients in $\Q_\ell$. Multiplication
+preserves this span, and scalar extension gives $M_n(\Qb)$.
+The class $[C_\ell]\in\operatorname{Br}(\Q_\ell)$ measures
+the obstruction to a representation of dimension $n$ over
+$\Q_\ell$. Indeed, if $C_\ell$ is split its standard module
+gives such a representation; conversely a rational model
+makes this algebra equal to $M_n(\Q_\ell)$.
+
+\begin{theorem}[Regular Hodge--Tate weight forces local splitting]
+\label{thm:split}
+Suppose $\rho$ is de Rham at a place $v\mid\ell$ of $K$ and
+its labelled Hodge--Tate weights contain a weight of multiplicity
+one at some embedding $K_v\hookrightarrow\Qb$.
+Then $C_\ell\otimes_{\Q_\ell}K_v$ is split.
+Consequently
+\[
+ \operatorname{ind}(C_\ell)\mid [K_v:\Q_\ell].
+\]
+\end{theorem}
+
+\begin{proof}
+Use the left regular module $W=C_\ell$; $g\in G_K$
+acts by left multiplication by $\rho(g)$. After extension of
+coefficients $W\simeq\rho^{\oplus n}$. De Rhamness descends
+under finite extension of coefficients, so $W$ is a de Rham
+$\Q_\ell$-representation at $v$.
+Right multiplication gives a faithful commuting action of
+$C_\ell^{\mathrm{op}}$ on $W$. Functoriality of
+$D_{\mathrm{dR},v}$ and its filtration yields a unital action
+of $C_\ell^{\mathrm{op}}\otimes K_v$ on each nonzero
+associated graded piece. At a multiplicity-one weight,
+that piece has dimension $n$ over $K_v$: after scalar
+extension along the indicated embedding, it has dimension $n$
+by $W\simeq\rho^{\oplus n}$.
+Thus there is a unital homomorphism
+\[
+ C_\ell^{\mathrm{op}}\otimes K_v
+      \longrightarrow M_n(K_v).
+\]
+The source is simple and both sides have dimension $n^2$,
+so it is an isomorphism. The final claim follows from the
+local Brauer invariant formula for restriction, which
+multiplies the invariant by $[K_v:\Q_\ell]$.
+\end{proof}
+
+In fact the same argument at any nonzero weight of
+multiplicity $r$ shows
+$\operatorname{ind}(C_\ell\otimes K_v)\mid r$:
+a simple module for a degree-$n$ central simple algebra of
+index $e$ has dimension $ne$.
+
+\begin{corollary}
+Let $K$ be imaginary quadratic. For a rational weight-two
+Bianchi compatible system, assume absolute irreducibility
+and the usual de Rham weights $0,1$ at every $v\mid\ell$.
+Then $C_\ell$ is split at every rational prime $\ell$
+which splits in $K$. This statement does not require the
+existence of an elliptic curve or abelian surface.
+\end{corollary}
+
+\section{Computable tests on the Galois side}
+Assume $n=2$. For any $g\in G_K$ set
+$a=\Tr\rho(g)$, $d=\det\rho(g)$.
+If $a^2-4d$ is a nonzero square in $\Q_\ell$, the
+characteristic polynomial has two distinct roots in
+$\Q_\ell$. In a division algebra, a product of two nonzero
+elements cannot vanish. Cayley--Hamilton thus rules out
+division, since neither $\rho(g)-\alpha I$ nor
+$\rho(g)-\beta I$ is zero. In particular, at a good
+prime $\mathfrak p\nmid\ell$, the nonzero local square
+condition on $a_{\mathfrak p}^2-4N\mathfrak p$ certifies
+that $C_\ell$ is split. A zero discriminant is not a
+certificate.
+
+There is also an exact Hilbert-symbol expression, provided
+one can evaluate the character on products. Let $g,h$ denote
+two matrices in the image, and put
+\[
+ a=\Tr g,\quad b=\Tr h,\quad c=\Tr(gh),\quad
+ A=a^2-4\det g,\quad B=b^2-4\det h,
+ \qquad k=2c-ab .
+\]
+If $A\ne0$ and $B-k^2/A\ne0$, put
+$u=2g-aI$, $v=2h-bI$ and $w=v-(k/A)u$.
+The trace-zero matrix identity $uv+vu=2kI$ gives
+\[
+ u^2=A,\qquad w^2=B-k^2/A,\qquad uw=-wu.
+\]
+The resulting homomorphism of quaternion algebras is an
+isomorphism by simplicity and dimension. Hence
+\[
+ C_\ell\simeq\left(A, B-\frac{k^2}{A}\right)_{\Q_\ell}.
+\]
+This formula also works with $g,h$ replaced by arbitrary
+elements of $C_\ell$ satisfying the two nonvanishing
+conditions. Such elements can always be obtained from a
+basis, since a degree-two central simple algebra is a
+quaternion algebra. All traces of linear combinations can
+be expressed using the traces of words in group elements.
+If both entries are nonzero, sufficiently precise
+$\ell$-adic approximations determine the Hilbert symbol.
+Individual Hecke traces of a list of primes do not
+give the trace of $gh$ without additional knowledge of the
+Galois representation; we do not claim that this full
+calculation follows just from a finite Hecke table.
+
+\section{What a geometric realization would imply}
+Suppose now that the rank-two rational system is absolutely
+irreducible even after every finite extension. Assume the
+generalized Eichler--Shimura prediction holds, so that
+there is an abelian surface $A/K$ whose rational Tate
+module over $\Qb$ is $\rho_\ell^{\oplus2}$ at every
+$\ell$. By Faltings,
+$\End_K^0(A)=D$ is a central simple degree-two algebra
+over $\Q$; potential irreducibility and Faltings after
+extension also give $\End_{\bar K}^0(A)=D$.
+The split case $D=M_2(\Q)$ is precisely the case
+$A\sim_K E^2$ for an elliptic curve $E/K$. In the
+division case $A$ is geometrically simple; the quaternion
+algebra must be indefinite by the classical classification
+of complex abelian surfaces \cite{Ruppert}.
+
+The $\ell$-adic commutant of the degree-four representation
+$V_\ell A$ is $D\otimes\Q_\ell$. By the double centralizer
+theorem, its image algebra is the opposite class:
+\[
+ [C_\ell]=-[D\otimes\Q_\ell]=[D\otimes\Q_\ell].
+\]
+The last equality uses the exponent-two property.
+Thus if the surface exists, the set of nonsplit local
+Schur algebras is finite and has even cardinality, by
+Brauer reciprocity and indefiniteness at infinity. It is
+empty exactly for the elliptic-curve alternative. Its
+nonempty product is exactly the discriminant of $D$.
+Theorem~\ref{thm:split} already forces each prime in
+that set to be nonsplit in $K$, without assuming the
+surface exists.
+
+These are necessary conditions, not an existence theorem.
+In particular, showing even parity does not construct
+a surface; showing splitness at finitely many primes
+does not exclude all division quaternion algebras.
+Frobenius tests only give a rigorous exclusion, not
+a proof of ramification for the surviving primes.
+For a related residual approach, Florit \cite{Florit}
+uses images in nonsplit Cartan subgroups to distinguish
+QM surfaces from squares of elliptic curves subject to
+a uniformity conjecture, with unconditional small-discriminant
+cases. That approach uses different information from the
+characteristic-zero Schur algebra. At a ramified prime
+the latter implies the residual nonsplit-Cartan property:
+the compact image in a local quaternion division algebra
+has valuation zero, and reduction modulo the maximal ideal
+of its maximal order takes values in $\mathbb F_{\ell^2}^*$.
+A residual Cartan condition alone need not imply a
+nontrivial characteristic-zero Schur class.
+
+\section{Numerical controls from v13}
+We recount smooth reductions of the three explicit sextic
+models in v13. For each rational prime $5\le p\le 2000$
+split in $K$, both embeddings into $\mathbb F_p$ are
+tested. We retain a model only if its degree is six and
+the polynomial is square-free, so no bad-reduction model
+is used. If $f(x)$ is the resulting polynomial,
+\[
+ 2a_{\mathfrak p}=-\sum_{x\in\mathbb F_p}\chi(f(x))
+                    -\chi(\operatorname{lc}f).
+\]
+The final term accounts for the two points at infinity
+in a degree-six model. The program checks evenness and
+the Hasse interval for $a_{\mathfrak p}$. Then it
+screens every rational prime $\ell\le10^5$, excluding
+split primes in $K$ first, and excluding a prime whenever
+some retained $p\ne\ell$ gives a nonzero local square
+$a_{\mathfrak p}^2-4p$. For odd $\ell$ this is the even
+valuation and quadratic-residue criterion; for $\ell=2$
+the odd unit must be $1$ modulo $8$.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$|\operatorname{disc}K|$ & places & surviving $\ell\le10^5$
+ & known discriminant\\
+\midrule
+183 & 287 & $3,5$ & 15\\
+1731 & 307 & $2,3$ & 6\\
+932 & 302 & $2,7$ & 14\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These are exact finite computations, with a witness for
+each exclusion in the companion certificate. The
+discriminants in the last column are independently known
+from the previous geometric constructions, not inferred
+just from the bounded test. The code uses the explicit
+curves rather than rational-form catalogue completeness.
+For the four v13 Bianchi label assignments noted as
+conditional there, no new unconditional identification is
+claimed here.
+
+\section{Next construction step}
+The characteristic-zero obstructions above address
+the division-versus-split distinction intrinsically on
+the Galois side; they do not address weight-one occurrence.
+The geometric route of v14 remains the main task.
+For a prospective genuine Bianchi form, one can first
+use this screening and exact trace-product method to
+identify viable quaternion types. If there is a positive
+ramification certificate, the target is a QM Shimura
+curve rather than an ordinary elliptic moduli problem.
+Finding a rational point on that moduli curve with
+the prescribed compatible system is still a global
+existence problem.
+
+Thorne's recent preprint \cite{Thorne} constructs high
+precision HBAV approximations over totally real extensions
+(Theorem 3.2) and proves a modularity lifting result, not
+the missing reverse realization for CM fields.
+The varying fields and dimensions in the approximation
+theorem cannot be passed through the fixed-bounds
+compactness argument from v14. Baldi--Grossi
+\cite{BG} also use finite descent and modularity to
+approach this type of moduli question over totally real
+fields. An effective CM analogue must not simply assume
+the generalized Eichler--Shimura conclusion in its
+modularity-to-geometry step.
+
+\begin{thebibliography}{9}
+\bibitem{Florit} E. Florit, \emph{Non-split Cartan curves and a characterization of fake elliptic curves}, preprint, \href{https://arxiv.org/abs/2608.03934}{arXiv:2608.03934}.
+\bibitem{Ruppert} W. M. Ruppert, \emph{Two-dimensional complex tori with multiplication by $\sqrt d$}, \href{https://arxiv.org/abs/math/9808020}{arXiv:math/9808020}.
+\bibitem{Thorne} J. A. Thorne, \emph{Towards the Fontaine--Mazur conjecture for GL(2)}, preprint, \href{https://arxiv.org/abs/2608.07186}{arXiv:2608.07186}.
+\bibitem{BG} G. Baldi and G. Grossi, \emph{Finite descent obstruction for Hilbert modular varieties}, \href{https://arxiv.org/abs/1910.12303}{arXiv:1910.12303}.
+\bibitem{prior} Earlier notes in this project, \href{https://github.com/Merivirrat/meri-home/tree/main/research/bianchi-qm/v13}{v13} and \href{https://github.com/Merivirrat/meri-home/tree/main/research/bianchi-qm/v14-structure}{v14}.
+\end{thebibliography}
+\end{document}
