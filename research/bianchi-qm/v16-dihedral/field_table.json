@@ -1,0 +1,380 @@
+[
+  {
+    "d_F": -15,
+    "d_K": -3,
+    "d_plus": 5,
+    "qm_disc": 15,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "positive_prime": 5,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -20,
+    "d_K": -4,
+    "d_plus": 5,
+    "qm_disc": 10,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        5
+      ],
+      [
+        2,
+        2,
+        3
+      ]
+    ],
+    "positive_prime": 5,
+    "K_symbol": 1,
+    "excluded": true
+  },
+  {
+    "d_F": -24,
+    "d_K": -3,
+    "d_plus": 8,
+    "qm_disc": 6,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        2,
+        0,
+        3
+      ]
+    ],
+    "positive_prime": 2,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -35,
+    "d_K": -7,
+    "d_plus": 5,
+    "qm_disc": 35,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        9
+      ],
+      [
+        3,
+        1,
+        3
+      ]
+    ],
+    "positive_prime": 5,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -40,
+    "d_K": -8,
+    "d_plus": 5,
+    "qm_disc": 10,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        10
+      ],
+      [
+        2,
+        0,
+        5
+      ]
+    ],
+    "positive_prime": 5,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -51,
+    "d_K": -3,
+    "d_plus": 17,
+    "qm_disc": 51,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        13
+      ],
+      [
+        3,
+        3,
+        5
+      ]
+    ],
+    "positive_prime": 17,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -52,
+    "d_K": -4,
+    "d_plus": 13,
+    "qm_disc": 26,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        13
+      ],
+      [
+        2,
+        2,
+        7
+      ]
+    ],
+    "positive_prime": 13,
+    "K_symbol": 1,
+    "excluded": true
+  },
+  {
+    "d_F": -88,
+    "d_K": -11,
+    "d_plus": 8,
+    "qm_disc": 22,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        22
+      ],
+      [
+        2,
+        0,
+        11
+      ]
+    ],
+    "positive_prime": 2,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -91,
+    "d_K": -7,
+    "d_plus": 13,
+    "qm_disc": 91,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        23
+      ],
+      [
+        5,
+        3,
+        5
+      ]
+    ],
+    "positive_prime": 13,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -115,
+    "d_K": -23,
+    "d_plus": 5,
+    "qm_disc": 115,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        29
+      ],
+      [
+        5,
+        5,
+        7
+      ]
+    ],
+    "positive_prime": 5,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -123,
+    "d_K": -3,
+    "d_plus": 41,
+    "qm_disc": 123,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        31
+      ],
+      [
+        3,
+        3,
+        11
+      ]
+    ],
+    "positive_prime": 41,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -148,
+    "d_K": -4,
+    "d_plus": 37,
+    "qm_disc": 74,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        37
+      ],
+      [
+        2,
+        2,
+        19
+      ]
+    ],
+    "positive_prime": 37,
+    "K_symbol": 1,
+    "excluded": true
+  },
+  {
+    "d_F": -187,
+    "d_K": -11,
+    "d_plus": 17,
+    "qm_disc": 187,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        47
+      ],
+      [
+        7,
+        3,
+        7
+      ]
+    ],
+    "positive_prime": 17,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -232,
+    "d_K": -8,
+    "d_plus": 29,
+    "qm_disc": 58,
+    "reduced_forms": [
+      [
+        1,
+        0,
+        58
+      ],
+      [
+        2,
+        0,
+        29
+      ]
+    ],
+    "positive_prime": 29,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -235,
+    "d_K": -47,
+    "d_plus": 5,
+    "qm_disc": 235,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        59
+      ],
+      [
+        5,
+        5,
+        13
+      ]
+    ],
+    "positive_prime": 5,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -267,
+    "d_K": -3,
+    "d_plus": 89,
+    "qm_disc": 267,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        67
+      ],
+      [
+        3,
+        3,
+        23
+      ]
+    ],
+    "positive_prime": 89,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -403,
+    "d_K": -31,
+    "d_plus": 13,
+    "qm_disc": 403,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        101
+      ],
+      [
+        11,
+        9,
+        11
+      ]
+    ],
+    "positive_prime": 13,
+    "K_symbol": -1,
+    "excluded": false
+  },
+  {
+    "d_F": -427,
+    "d_K": -7,
+    "d_plus": 61,
+    "qm_disc": 427,
+    "reduced_forms": [
+      [
+        1,
+        1,
+        107
+      ],
+      [
+        7,
+        7,
+        17
+      ]
+    ],
+    "positive_prime": 61,
+    "K_symbol": -1,
+    "excluded": false
+  }
+]
