@@ -1,0 +1,382 @@
+[
+  {
+    "D": 1032,
+    "label": "2.0.1032.1-9.1-a",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "y + 6",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[3]",
+    "level": "9.1"
+  },
+  {
+    "D": 1032,
+    "label": "2.0.1032.1-9.1-b",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "2*y - 12",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[3]",
+    "level": "9.1"
+  },
+  {
+    "D": 1608,
+    "label": "2.0.1608.1-9.1-a",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "y - 18",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[3]",
+    "level": "9.1"
+  },
+  {
+    "D": 1608,
+    "label": "2.0.1608.1-9.1-b",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "-y - 42",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[3]",
+    "level": "9.1"
+  },
+  {
+    "D": 1727,
+    "label": "2.0.1727.1-9.1-b",
+    "classical": "CM(-11)",
+    "A": [
+      0,
+      -1,
+      1,
+      -7,
+      10
+    ],
+    "delta": "-y - 27",
+    "rational_conductor": 121,
+    "j": "-32768",
+    "good_rows": 25,
+    "cm": -11,
+    "ideal": "[9,y]",
+    "level": "9.1"
+  },
+  {
+    "D": 1727,
+    "label": "2.0.1727.1-9.3-b",
+    "classical": "CM(-11)",
+    "A": [
+      0,
+      -1,
+      1,
+      -7,
+      10
+    ],
+    "delta": "3*y + 81",
+    "rational_conductor": 121,
+    "j": "-32768",
+    "good_rows": 25,
+    "cm": -11,
+    "ideal": "[9,-1+y]",
+    "level": "9.3"
+  },
+  {
+    "D": 1991,
+    "label": "2.0.1991.1-9.1-a",
+    "classical": "CM(-11)",
+    "A": [
+      0,
+      -1,
+      1,
+      -7,
+      10
+    ],
+    "delta": "3*y + 15",
+    "rational_conductor": 121,
+    "j": "-32768",
+    "good_rows": 24,
+    "cm": -11,
+    "ideal": "[9,-3+y]",
+    "level": "9.1"
+  },
+  {
+    "D": 1991,
+    "label": "2.0.1991.1-9.3-a",
+    "classical": "CM(-11)",
+    "A": [
+      0,
+      -1,
+      1,
+      -7,
+      10
+    ],
+    "delta": "-3*y + 18",
+    "rational_conductor": 121,
+    "j": "-32768",
+    "good_rows": 24,
+    "cm": -11,
+    "ideal": "[9,2+y]",
+    "level": "9.3"
+  },
+  {
+    "D": 456,
+    "label": "2.0.456.1-9.1-a",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "-y + 6",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[3]",
+    "level": "9.1"
+  },
+  {
+    "D": 456,
+    "label": "2.0.456.1-9.1-b",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "-2*y - 12",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[3]",
+    "level": "9.1"
+  },
+  {
+    "D": 56,
+    "label": "2.0.56.1-529.1-a",
+    "classical": "CM(-7)",
+    "A": [
+      1,
+      -1,
+      0,
+      -2,
+      -1
+    ],
+    "delta": "10*y + 7",
+    "rational_conductor": 49,
+    "j": "-3375",
+    "good_rows": 99,
+    "cm": -7,
+    "ideal": "[-5+6*y]",
+    "level": "529.1"
+  },
+  {
+    "D": 56,
+    "label": "2.0.56.1-529.3-a",
+    "classical": "CM(-7)",
+    "A": [
+      1,
+      -1,
+      0,
+      -2,
+      -1
+    ],
+    "delta": "4*y - 35",
+    "rational_conductor": 49,
+    "j": "-3375",
+    "good_rows": 99,
+    "cm": -7,
+    "ideal": "[5+6*y]",
+    "level": "529.3"
+  },
+  {
+    "D": 616,
+    "label": "2.0.616.1-49.1-d",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "6*y - 84",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[7]",
+    "level": "49.1"
+  },
+  {
+    "D": 616,
+    "label": "2.0.616.1-49.1-e",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "3*y + 42",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 25,
+    "cm": -2,
+    "ideal": "[7]",
+    "level": "49.1"
+  },
+  {
+    "D": 776,
+    "label": "2.0.776.1-9.1-a",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "y - 10",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 24,
+    "cm": -2,
+    "ideal": "[9,-2+y]",
+    "level": "9.1"
+  },
+  {
+    "D": 776,
+    "label": "2.0.776.1-9.3-a",
+    "classical": "CM(-8)",
+    "A": [
+      0,
+      0,
+      0,
+      -30,
+      56
+    ],
+    "delta": "2*y + 20",
+    "rational_conductor": 2304,
+    "j": "8000",
+    "good_rows": 24,
+    "cm": -2,
+    "ideal": "[9,2+y]",
+    "level": "9.3"
+  },
+  {
+    "D": 959,
+    "label": "2.0.959.1-16.1-b",
+    "classical": "CM(-7)",
+    "A": [
+      1,
+      -1,
+      0,
+      -2,
+      -1
+    ],
+    "delta": "y - 4",
+    "rational_conductor": 49,
+    "j": "-3375",
+    "good_rows": 24,
+    "cm": -7,
+    "ideal": "[y,-16]",
+    "level": "16.1"
+  },
+  {
+    "D": 959,
+    "label": "2.0.959.1-16.5-b",
+    "classical": "CM(-7)",
+    "A": [
+      1,
+      -1,
+      0,
+      -2,
+      -1
+    ],
+    "delta": "-y + 4",
+    "rational_conductor": 49,
+    "j": "-3375",
+    "good_rows": 24,
+    "cm": -7,
+    "ideal": "[-1+y,-16]",
+    "level": "16.5"
+  },
+  {
+    "D": 959,
+    "label": "2.0.959.1-64.1-b",
+    "classical": "CM(-7)",
+    "A": [
+      1,
+      -1,
+      0,
+      -2,
+      -1
+    ],
+    "delta": "-y - 10",
+    "rational_conductor": 49,
+    "j": "-3375",
+    "good_rows": 24,
+    "cm": -7,
+    "ideal": "[16+y,-32+2*y]",
+    "level": "64.1"
+  },
+  {
+    "D": 959,
+    "label": "2.0.959.1-64.7-b",
+    "classical": "CM(-7)",
+    "A": [
+      1,
+      -1,
+      0,
+      -2,
+      -1
+    ],
+    "delta": "2*y + 20",
+    "rational_conductor": 49,
+    "j": "-3375",
+    "good_rows": 24,
+    "cm": -7,
+    "ideal": "[-17+y,-30-2*y]",
+    "level": "64.7"
+  }
+]

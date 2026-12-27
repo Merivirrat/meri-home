@@ -1,0 +1,20 @@
+MODEL 1032 2.0.1032.1-9.1-a CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 258) delta=y + 6 checked=25
+MODEL 1032 2.0.1032.1-9.1-b CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 258) delta=2*y - 12 checked=25
+MODEL 1608 2.0.1608.1-9.1-a CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 402) delta=y - 18 checked=25
+MODEL 1608 2.0.1608.1-9.1-b CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 402) delta=-y - 42 checked=25
+MODEL 1727 2.0.1727.1-9.1-b CM(-11) [0, -1, 1, -7, 10] cN=121 j=Mod(-32768, y^2 - y + 432) delta=-y - 27 checked=25
+MODEL 1727 2.0.1727.1-9.3-b CM(-11) [0, -1, 1, -7, 10] cN=121 j=Mod(-32768, y^2 - y + 432) delta=3*y + 81 checked=25
+MODEL 1991 2.0.1991.1-9.1-a CM(-11) [0, -1, 1, -7, 10] cN=121 j=Mod(-32768, y^2 - y + 498) delta=3*y + 15 checked=24
+MODEL 1991 2.0.1991.1-9.3-a CM(-11) [0, -1, 1, -7, 10] cN=121 j=Mod(-32768, y^2 - y + 498) delta=-3*y + 18 checked=24
+MODEL 456 2.0.456.1-9.1-a CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 114) delta=-y + 6 checked=25
+MODEL 456 2.0.456.1-9.1-b CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 114) delta=-2*y - 12 checked=25
+MODEL 56 2.0.56.1-529.1-a CM(-7) [1, -1, 0, -2, -1] cN=49 j=Mod(-3375, y^2 + 14) delta=10*y + 7 checked=99
+MODEL 56 2.0.56.1-529.3-a CM(-7) [1, -1, 0, -2, -1] cN=49 j=Mod(-3375, y^2 + 14) delta=4*y - 35 checked=99
+MODEL 616 2.0.616.1-49.1-d CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 154) delta=6*y - 84 checked=25
+MODEL 616 2.0.616.1-49.1-e CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 154) delta=3*y + 42 checked=25
+MODEL 776 2.0.776.1-9.1-a CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 194) delta=y - 10 checked=24
+MODEL 776 2.0.776.1-9.3-a CM(-8) [0, 0, 0, -30, 56] cN=2304 j=Mod(8000, y^2 + 194) delta=2*y + 20 checked=24
+MODEL 959 2.0.959.1-16.1-b CM(-7) [1, -1, 0, -2, -1] cN=49 j=Mod(-3375, y^2 - y + 240) delta=y - 4 checked=24
+MODEL 959 2.0.959.1-16.5-b CM(-7) [1, -1, 0, -2, -1] cN=49 j=Mod(-3375, y^2 - y + 240) delta=-y + 4 checked=24
+MODEL 959 2.0.959.1-64.1-b CM(-7) [1, -1, 0, -2, -1] cN=49 j=Mod(-3375, y^2 - y + 240) delta=-y - 10 checked=24
+MODEL 959 2.0.959.1-64.7-b CM(-7) [1, -1, 0, -2, -1] cN=49 j=Mod(-3375, y^2 - y + 240) delta=2*y + 20 checked=24

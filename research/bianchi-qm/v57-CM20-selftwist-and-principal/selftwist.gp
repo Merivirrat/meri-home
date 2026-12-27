@@ -1,0 +1,13 @@
+read("basic.gp");read("models-data.gp");
+mon(v)=my(w=List(),n=#v);for(m=1,2^n-1,if(hammingweight(m)<=3,listput(w,prod(k=1,n,if(bittest(m,k-1),v[k],1)))));Vec(w);
+cmcompare(r)={my(K=Kof(r[1]),N=nK(K,r[6]),nf=idealfactor(K,N),S=Set(concat(idealprimedec(K,2),if(matsize(nf)[1],nf[,1]~,[]))),G=Kbasis(K,S),n=#G,d=n+binomial(n,2)+binomial(n,3),pv=primevec(K,#r[7]),P,aps=r[7],rr0=List(),rr1=List(),rr=List(),v,h,c=0,eta,chi,rank0,rank1,rk,odd=0,split=0,inert=0,d0,hit,xx=varhigher("xx",x));
+ ck(bnfcertify(K),"K class certified");
+ for(h=1,2^n-1,eta=prod(j=1,n,Mod(G[j],K.pol)^bittest(h,j-1));if(#nfroots(K,xx^2-r[8]/eta),c=vector(n,j,Mod(bittest(h,j-1),2));break));ck(c!=0,"CM quadratic in K(S,2)");
+ for(h=0,2^n-1,v=vector(n,j,Mod(bittest(h,j-1),2));chi=c*v~;if(chi,listput(rr1,mon(v)),listput(rr0,mon(v))));
+ for(i=1,#pv,P=pv[i][5];if(P.p==2||idealval(K,N,P),next);v=vector(n,j,Mod(lsq(K,Mod(G[j],K.pol),P),2));chi=c*v~;ck(chi==Mod(lsq(K,Mod(r[8],K.pol),P),2),"CM character exact");listput(rr,mon(v));
+ if(aps[i]%2,odd++);
+ if(chi,ck(aps[i]==0,"zero CM stored trace");listput(rr0,mon(v));inert++,listput(rr1,mon(v));split++));
+ rk=matrank(rowmat(Vec(rr),d));rank0=matrank(rowmat(Vec(rr0),d));rank1=matrank(rowmat(Vec(rr1),d));
+ print("CMCOMPARE ",r[2]," odd=",odd," dim=",d," chi=",lift(c)," direct=",rk," self=",rank0," compare=",rank1," split=",split," inert=",inert);
+};
+for(i=1,#allmodels,cmcompare(allmodels[i]));
