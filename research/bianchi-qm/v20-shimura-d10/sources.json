@@ -1,0 +1,16 @@
+{
+  "repository": "JohnCremona/bianchi-data",
+  "commit": "73d00de01edf963b8ed144f0ac8a9f9460155a96",
+  "files": {
+    "newforms/newforms.3.1-150000": "84b0e431cd8ac3ef6eb023ac89e67dc974db8c6d",
+    "fieldinfo/fieldinfo-3": "7fb6c3b9596726754453a47c46afe13644a51fe9"
+  },
+  "lines": [
+    16340,
+    18117
+  ],
+  "labels": [
+    "2.0.3.1-61009.1-a",
+    "2.0.3.1-67081.3-a"
+  ]
+}
