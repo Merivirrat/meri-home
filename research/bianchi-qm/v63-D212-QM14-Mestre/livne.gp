@@ -1,0 +1,12 @@
+read("rays-lib.gp");read("source-data.gp");
+Lbasis(K,S)={my(su=bnfsunit(K,S),G=concat([K.tu[2]],concat(K.fu,su[1])),C=su[5],M,B,v,J,pr);
+ if(#C.cyc,M=Mat(vector(#S,j,bnfisprincipal(K,S[j],0)));for(i=1,#C.cyc,if(C.cyc[i]%2==0,J=idealpow(K,C.gen[i],C.cyc[i]);v=bnfisprincipal(K,J,0);B=matsolvemod(M,K.cyc~,-v);ck(type(B)=="t_COL","S class relation");for(j=1,#S,J=idealmul(K,J,idealpow(K,S[j],B[j])));pr=bnfisprincipal(K,J);ck(pr[1]==0*pr[1],"principal relation");G=concat(G,[nfbasistoalg(K,pr[2])]))));
+ ck(#G==K.sign[1]+K.sign[2]+#S+sum(i=1,#C.cyc,C.cyc[i]%2==0),"L(S,2) dimension");G};
+mon(v)=my(w=List(),n=#v);for(m=1,2^n-1,if(hammingweight(m)<=3,listput(w,prod(k=1,n,if(bittest(m,k-1),v[k],1)))));Vec(w);
+for(i=1,#data,doone(data[i]));
+r=select(r->r[2]=="2.0.212.1-9.1-a",data)[1];K=Kof(212);N=nK(K,r[4]);pv=primevec(K,#r[5]);cy=raycandidates(K,K,Mod(y,K.pol),0,N,pv,r[5]);ck(#cy[3]==1,"unique cubic character");R=bnrinit(K,cy[1],1,3);C=bnrclassfield(R,kernelH(cy[3][1]),2);L=bnfinit(polredabs(C),1);ck(bnfcertify(K)&&bnfcertify(L),"certified class groups");emb=nfisincl(K.pol,L.pol,1);a=Mod(emb,L.pol);S0=Set(concat(idealprimedec(K,2),idealfactor(K,N)[,1]~));S=Set(concat(vector(#S0,i,over(K,S0[i],L,a))));G=Lbasis(L,S);ck(#G==7,"squareclass dimension");n=#G;d=n+binomial(n,2)+binomial(n,3);print("L ",L.pol," disc ",L.disc," class ",L.clgp," a ",a," S class ",bnfsunit(L,S)[5]," G ",G," S valuations ",matrix(#S,#G,j,k,idealval(L,G[k],S[j])));rows=List();rk=0;
+for(i=1,#pv,P=pv[i][5];if(P.p==2||idealval(K,N,P),next);PP=over(K,P,L,a);ck(#PP==1||#PP==3,"cyclic prime decomposition");for(j=1,#PP,p=PP[j];v=vector(n,k,Mod(lsq(L,Mod(lift(G[k]),L.pol),p),2));listput(rows,mon(v));rk1=matrank(rowmat(Vec(rows),d));if(rk1>rk,print("ROW ",[P.p,idealhnf(K,P)[1,2],p.f/P.f,lift(v),rk1]);rk=rk1)));ck(rk==63,"full rank");print("FULL LIVNE rank ",rk,"/",d);
+
+/* Pull back conjugate-level target prime rows by w→−w. The last
+ split pair is cut by the 100-entry source limit, so check rank afresh. */
+r=select(r->r[2]=="2.0.212.1-9.3-a",data)[1];N3=nK(K,r[4]);pv3=primevec(K,#r[5]);rows=List();rk=0;for(i=1,#pv3,P=pv3[i][5];if(P.p==2||idealval(K,N3,P),next);J=nfgaloisapply(K,-y,idealhnf(K,P));P=select(P0->idealhnf(K,P0)==J,idealprimedec(K,P.p))[1];PP=over(K,P,L,a);for(j=1,#PP,p=PP[j];v=vector(n,k,Mod(lsq(L,Mod(lift(G[k]),L.pol),p),2));listput(rows,mon(v));rk1=matrank(rowmat(Vec(rows),d));if(rk1>rk,print("CONJ ROW ",[P.p,idealhnf(K,P)[1,2],p.f/P.f,lift(v),rk1]);rk=rk1)));print("CONJ FULL LIVNE rank ",rk,"/",d);ck(rk==63,"conjugate full rank");
