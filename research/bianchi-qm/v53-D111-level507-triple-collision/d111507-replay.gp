@@ -1,0 +1,32 @@
+read("d111507-basic.gp");
+K=Kof(111);a=Mod(y,K.pol);N=nK(K,data[1][4]);ck(N==[39,13;0,13]&&bnfcertify(K)&&K.no==8,"K level");
+P=x^6+9*x^4-14*x^3+48*x^2+48*x+160;C=bnfinit(P,1);al=Mod(x,P);ac=(-al^5+2*al^4-13*al^3+16*al^2-80*al+16)/24;f=x^3+(a+4)*x+2*a-8;fb=x^3+(5-a)*x-2*a-6;
+ck(polisirreducible(P)&&P==lift(f*fb)&&ac^2-ac+28==0&&al^3+(ac+4)*al+2*ac-8==0&&bnfcertify(C)&&C.no==8&&C.disc==-11094222672,"C");
+ck(poldisc(f)==(65-13*a)*(a+4)^2&&C.disc/(-111)^3==8112,"sign and relative discr");
+S=concat(concat(idealprimedec(C,2),idealprimedec(C,3)),idealprimedec(C,13));su=bnfsunit(C,S);s=vector(#su[1],i,Mod(su[1][i],P));U=C.fu;SK=concat(concat(idealprimedec(K,2),idealprimedec(K,3)),idealprimedec(K,13));uk=bnfsunit(K,SK);ck(su[5].cyc==[]&&uk[5].cyc==[],"S-class");
+V=matrix(#S,#s,i,j,idealval(C,s[j],S[i]));ck(V==[8,7,1,4,4,0,0;0,1,0,0,0,0,0;0,0,1,0,0,0,0;0,0,0,1,0,0,0;0,0,0,0,1,0,0;0,0,0,0,0,1,0;0,0,0,0,0,0,1],"C val lattice");
+ck(matrix(#SK,#uk[1],i,j,idealval(K,uk[1][j],SK[i]))==[8,1,4,0;0,1,0,0;0,0,1,0;0,0,0,1],"K val lattice");
+ck(vector(#SK,i,idealval(K,poldisc(f),SK[i]))==[4,8,3,1],"local index discriminant valuations");
+for(i=1,#SK,pr=SK[i];F=nfmodprinit(K,pr,'t);ar=nfmodpr(K,a,F);print("base local ",[pr.p,ar,factor(x^3+(ar+4)*x+2*ar-8)]));
+for(i=1,#S,F=nfmodprinit(C,S[i],'t);print("C local ",[i,S[i].p,S[i].e,S[i].f,nfmodpr(C,ac,F),nfmodpr(C,al,F)]));
+/* normalized exponents [k,0,0,0,-2k-1,-2l,0], k=l=0 hit */
+gam=s[5]^(-1);ck(gam==(-4+2*ac+(4+ac)*al)/12,"gamma exact");ck(vector(#S,i,idealval(C,gam,S[i]))==[-4,0,0,0,-1,0,0],"gamma vals");
+u=-4+2*a;v=-4-a;h=lift(polresultant(f,z-u*x-v*x^2,x));
+coef(k)=polcoeff(polcoeff(h,0,y),k,z)+a*polcoeff(polcoeff(h,1,y),k,z);
+A2=coef(2);A4=coef(1);A6=coef(0);ck([A2,A4,A6]==[-18*a+24,249*a-2892,11712*a+83712],"beta cubic");
+E0=ellinit([0,A2,0,A4,A6],K);E=ellchangecurve(E0,[2,a,-a,-4*a]);ck(E[1..5]==[-a,13-4*a,-a,16*a-109,149*a+1203]&&ellglobalred(E)[1]==N,"small E");
+for(i=1,2,p=[3,13][i];pr=idealprimedec(K,p)[1];lr=elllocalred(E,pr);ck(lr[1]==1&&idealval(K,ellchangecurve(E,lr[3]).disc,pr)==1,"predicted mult discr");print("MULT ",[p,lr[1],1]));
+pv=primevec(K,25);
+avec(E)=vector(25,j,ellap(E,pv[j][5]));
+ck(avec(E)==data[1][5],"base 25");
+for(sigma=0,1,aa=if(sigma,1-a,a);Ec=ellinit([-aa,13-4*aa,-aa,16*aa-109,149*aa+1203],K);for(j=1,2,dt=if(j==1,1,3*aa+1);W=ellinit([0,0,0,-Ec.c4*dt^2/48,-Ec.c6*dt^3/864],K);idx=if(sigma,[2,3][j],[1,4][j]);ck(ellglobalred(W)[1]==N&&avec(W)==data[idx][5],"all four exact");print("LABEL ",[sigma,dt,data[idx][2]])));
+tr=vector(2,j,ellap(E,idealprimedec(K,2)[j]));ck(Set(tr)==[-2,-1]&&!issquare(Mod(-7,5)),"genuine ord/SS and CN");
+ /* Compare both residual cubic embeddings, norm kernel and rank5. */
+compare(emb,ind)={my(fr=if(emb,fb,f),ak=if(emb,1-ac,ac),S=concat(concat(idealprimedec(C,2),idealprimedec(C,3)),idealprimedec(C,13)),su=bnfsunit(C,S),G=concat(C.fu,concat([-1],su[1])),SK=Set(concat(idealprimedec(K,2),idealfactor(K,N)[,1]~)),HK=Kbasis(K,SK),norms,MN,Q,H,rr=List(),r0=0,pr,p,DD,ar,ar0,F,dd,cnt=0,v,r1,d,hit);
+ ck(su[5].cyc==[]&&#G==10&&#HK==5,"Kummer dims");
+ for(i=1,#pv,pr=pv[i][5];p=pr.p;if(p!=2&&p!=3&&p!=13,DD=idealprimedec(C,p);ar0=-1;if(pr.f==1,F=nfmodprinit(K,pr,'t);ar=nfmodpr(K,a,F);for(k=0,p-1,if(ar==k,ar0=k;break)));dd=List();for(j=1,#DD,if(pr.f==2||nfmodpr(C,ak,nfmodprinit(C,DD[j],'t))==ar0,listput(dd,DD[j].f/pr.f)));ck((#dd==1&&dd[1]==3)==data[ind][5][i]%2,"S3 parity");cnt++));ck(cnt==22,"22 parity");
+ norms=vector(#G,i,polresultant(fr,lift(G[i]),x));MN=matrix(5,#G);for(i=1,#G,hit=0;for(m=0,31,d=prod(j=1,5,Mod(lift(HK[j]),K.pol)^bittest(m,j-1));if(#nfroots(K,x^2-norms[i]/d),for(j=1,5,MN[j,i]=Mod(bittest(m,j-1),2));hit=1;break));ck(hit,"norm class"));
+ Q=matker(MN);ck(matrank(MN)==5&&matsize(Q)[2]==5,"norm kernel5");print("NORM KERNEL ",[emb,lift(Q)]);
+ H=vector(5,i,prod(j=1,#G,Mod(G[j],P)^lift(Q[j,i])));for(i=1,#pv,pr=pv[i][5];p=pr.p;if(p==2||p==3||p==13,next);DD=idealprimedec(C,p);ar0=-1;if(pr.f==1,F=nfmodprinit(K,pr,'t);ar=nfmodpr(K,a,F);for(k=0,p-1,if(ar==k,ar0=k;break)));for(j=1,#DD,if(DD[j].f==2*pr.f&&(pr.f==2||nfmodpr(C,ak,nfmodprinit(C,DD[j],'t))==ar0),F=nfmodprinit(C,DD[j],'t);v=vector(5,k,Mod(!issquare(nfmodpr(C,H[k],F)),2));listput(rr,v);r1=matrank(Mat(vector(#rr,k,rr[k]~))~);if(r1>r0,print("S4 ",[emb,p,ar0,lift(v),r1]);r0=r1))));ck(r0==5,"rank5")};
+compare(0,1);compare(1,2);
+print("D111 LEVEL507 REPLAY COMPLETE.");
