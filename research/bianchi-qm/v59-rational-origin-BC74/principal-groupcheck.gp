@@ -1,0 +1,10 @@
+read("basic.gp");read("models-data.gp");
+which=[[1336,9],[1912,9],[2280,9],[2392,9],[952,9],[952,81],[456,49],[616,49],[568,81],[568,9],[1528,9],[2296,9],[2488,9]];
+checkgroup(D,NN)={my(K=Kof(D),r2=sum(j=1,#K.cyc,K.cyc[j]%2==0),sg0=0,cnt=0,r,N,pv,sg,vs,pr,v,ind=select(i->K.cyc[i]%2==0,vector(#K.cyc,i,i)));
+ ck(bnfcertify(K),"K certified");
+ for(i=1,#allmodels,r=allmodels[i];if(r[1]!=D,next);N=nK(K,r[6]);if(idealnorm(K,N)!=NN,next);pv=primevec(K,#r[7]);sg=List();vs=List();
+ for(j=1,#pv,pr=pv[j][5];if(idealval(K,N,pr),next);v=bnfisprincipal(K,pr,0);v=vector(#ind,h,Mod(v[ind[h]],2)); 
+ listput(sg,if(v==0*v,r[7][j],r[7][j]^2-pv[j][1]));if(r[7][j],listput(vs,v)));
+ if(sg0,ck(Vec(sg)==sg0,"same entire principal signature"),sg0=Vec(sg));ck(matrank(rowmat(Vec(vs),r2))==r2,"nonzero genus full span");cnt++;print("GROUPCHECK ",r[2]," rank ",r2,"/",r2," good ",#sg));
+ ck(cnt==2^r2,"complete unram quadratic twist orbit size");print("GROUP ",D," ",NN," ",cnt)};
+for(k=1,#which,checkgroup(which[k][1],which[k][2]));
