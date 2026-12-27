@@ -1,0 +1,27 @@
+{
+  "repository": "JohnCremona/bianchi-data",
+  "commit": "73d00de01edf963b8ed144f0ac8a9f9460155a96",
+  "files": {
+    "newforms/newforms.1.1-100000": "5ef4d73c281451128f4ba3468396a641f90aa83c",
+    "fieldinfo/fieldinfo-1": "9c5755fee5385c181aa110c795b764bdaeecab7d",
+    "dims/dimtabeis.1.all.newdims": "b4ad0a2c9ddc281d01aa25aa58256fd0295a9101",
+    "newspace-data/2.0.4.1/233.2": "e7118dccf1a69bf0534762c4749cb06a68688db5",
+    "newspace-data/2.0.4.1/233.1": "660d515cb5ebe7cfb8c4827e8e3f6e99565cb986",
+    "newspace-data/2.0.4.1/538.2": "8ee74c976a187f0da060ec1c5b6bb3cd5846eb69",
+    "newspace-data/2.0.4.1/314.2": "52a865d6601419daad673af00b9c65d7cbbec98e",
+    "newspace-data/2.0.4.1/277.2": "abdc2d195627e5b5ea75641f3cd4354f61f47ae2",
+    "newspace-data/2.0.4.1/538.1": "29faa7d3adb262929a1ab1def03efd0eee3e59db",
+    "newspace-data/2.0.4.1/314.1": "2c8507c209c2e2c632cbdeb8d33693882128b39d",
+    "newspace-data/2.0.4.1/277.1": "6cfb30e170d2e7d663d5b92d61e4e7258fd48662",
+    "newspace-data/2.0.4.1/194.2": "d8fbfc66a9e87c3db41f6b4d15073e88cc8f1b54",
+    "newspace-data/2.0.4.1/257.1": "c65794bc7c72cd702028d80c31e382076c85225e",
+    "newspace-data/2.0.4.1/194.1": "f4ac82693d316a22bc2302d2af40b72427715358",
+    "newspace-data/2.0.4.1/257.2": "97a736e126151cf67d02036e73ad6b38660cd330",
+    "newspace-data/2.0.4.1/362.1": "236b74e6c4784f2f4a2b35a3687e545cb41723d7",
+    "newspace-data/2.0.4.1/106.1": "67997d67cf7c3c6a87030153b1918faf6f4bfbb2",
+    "newspace-data/2.0.4.1/362.2": "6d8603d51b27b5f1f3f3d62c24c9a22dae389072",
+    "newspace-data/2.0.4.1/106.2": "edf5e46eb138c4dff15fc10694bbcb8955ba4aae",
+    "newspace-data/2.0.4.1/509.1": "ed8861e571992dcece1991dc3de947d2a9bf6b22",
+    "newspace-data/2.0.4.1/509.2": "e59e67a7115040f8f8f05862c57f1de0d0e0e695"
+  }
+}
