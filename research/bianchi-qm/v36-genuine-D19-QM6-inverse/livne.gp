@@ -1,0 +1,15 @@
+P=x^6+2*x^5+x^4-188*x^3-169*x^2+190*x+9311;
+b=bnfinit(P,1);
+if(!bnfcertify(b),error("cert"));
+print("irr=",polisirreducible(P)," class=",b.clgp," disc=",b.disc," cert=",bnfcertify(b)," nfcert=",nfcertify(b.nf));
+S=[idealprimedec(b,2)[1],idealprimedec(b,43)[1]];
+su=bnfsunit(b,S);
+G=concat([-1],concat(b.fu,su[1]));
+a=Mod((x^3+x^2+x-89)/(2*x+10),P);
+print("torsion=",b.tu," sign=",b.sign," norms=",vector(#G,i,nfeltnorm(b,G[i])));print("G=",vector(#G,i,nfalgtobasis(b,G[i])));
+print("SCl=",su[5]," Sval=",matrix(#S,#G,i,j,idealval(b,G[j],S[i])));
+print("Sprime43=",lift(nfmodpr(b,a,nfmodprinit(b,S[2]))));
+M=matrix(0,25);
+pv=[5,7,11,17,23,47,73,83,139,149,191];
+for(i=1,#pv,p=pv[i];D=idealprimedec(b,p);for(j=1,#D,Q=D[j];m=nfmodprinit(b,Q);r=lift(nfmodpr(b,a,m));v=vector(5,k,nfmodpr(b,G[k],m)^((p^Q[4]-1)/2)==-1);u=List();for(h=1,5,listput(u,v[h]);for(k=h+1,5,listput(u,v[h]*v[k]);for(l=k+1,5,listput(u,v[h]*v[k]*v[l]))));u=Vec(u);U=matconcat([M;Mat([u~])~]);if(matrank(Mod(U,2))>matsize(M)[1],M=U;print([p,r,Q[4],v]))));
+print("rank=",matrank(Mod(M,2))," size=",matsize(M));

@@ -1,0 +1,16 @@
+"use strict";
+const assert=require("node:assert/strict"),fs=require("node:fs"),C=JSON.parse(fs.readFileSync(__dirname+"/certificate.json","utf8"));
+const D=19,raw=C.F.map(a=>a.map(Number)),F=raw.map(a=>a.map(x=>2*x)),mod=(x,p)=>((x%p)+p)%p;
+function count(f,p,w,D=19){let m=(a,b)=>[mod(a[0]*b[0]-D*a[1]*b[1],p),mod(a[0]*b[1]+a[1]*b[0],p)],add=(a,b)=>[mod(a[0]+b[0],p),mod(a[1]+b[1],p)],el=w===null?Array.from({length:p*p},(_,j)=>[j%p,Math.floor(j/p)]):Array.from({length:p},(_,j)=>[j,0]),sq=new Map();for(const y of el){let k=m(y,y).join(",");sq.set(k,(sq.get(k)||0)+1)}f=w===null?f.map(a=>a.map(x=>mod(x,p))):f.map(([a,b])=>[mod(a+b*w,p),0]);while(f.length&&f.at(-1).every(x=>!x))f.pop();let N=f.length%2===0?1:sq.get(f.at(-1).join(","))||0;for(const x of el){let y=[0,0];for(let j=f.length-1;j>=0;j--)y=add(m(y,x),f[j]);N+=sq.get(y.join(","))||0}return N}
+let checked=0;for(const r of C.rows){let {p,w,N,t}=r;if([2,3,5,43].includes(p))continue;let x=w===null?null:mod(2*w-1,p);assert.equal((N+1-count(F,p,x))/2,t);checked++;}assert.equal(checked,94);
+assert.equal(count([2,4,0,0,4,0,2].map(x=>[x,0]),5,0),4);assert.equal(count([3,1,2,4].map(x=>[x,0]),5,0),4);assert.equal(count([[0,1],[1,0],[0,0],[2,1],[0,0],[0,0],[0,2]],3,null),16);assert.equal(count([13,41,13,37,35,10,31].map(x=>[x,0]),43,0),54);
+const e=[[0,0],[1,0],[0,1],[1,1]],ad=(u,v)=>u.map((x,i)=>x^v[i]),mu=(u,v)=>[(u[0]*v[0]+u[1]*v[1])%2,(u[0]*v[1]+u[1]*v[0]+u[1]*v[1])%2],po=(u,n)=>{let z=[1,0];while(n--)z=mu(z,u);return z},aa=[0,1],bb=[1,1];let n=1;for(let z of e){let rhs=ad(aa,mu(bb,ad(z,ad(po(z,5),po(z,6)))));for(let y of e)if(ad(mu(y,y),mu(aa,y)).join()===rhs.join())n++}assert.equal(n,1);
+const F2=raw.map(([a,b],i)=>[(BigInt(a)-BigInt(b))*2n**BigInt(i+1),2n*BigInt(b)*2n**BigInt(i+1)]);assert(F2.every(z=>z.every(x=>x%64n===0n)));assert.deepEqual(F2.map(z=>z.map(x=>Number(((x/64n)%8n+8n)%8n))),[[3,5],[4,4],[0,0],[0,0],[0,0],[4,4],[4,4]]);
+// Residual sign elimination and cubic splitting.
+function chi(x,p){x=mod(x,p);if(!x)return 0;let a=1,n=(p-1)/2;while(n){if(n&1)a=a*x%p;x=x*x%p;n>>=1}return a===1?1:-1}
+for(let mask=1;mask<8;mask++)assert(C.rows.some(({p,w,t})=>w!==null&&Math.abs(t)%2===1&&chi((mask&1?-1:1)*(mask&2?2:1)*(mask&4?-1+3*w:1),p)===-1));
+for(let r of C.rows){const {p,w,t}=r,aa=w===null?[0,1]:[w,0],el=w===null?Array.from({length:p*p},(_,j)=>[j%p,Math.floor(j/p)]):Array.from({length:p},(_,j)=>[j,0]),mul=(u,v)=>[mod(u[0]*v[0]-5*u[1]*v[1],p),mod(u[0]*v[1]+u[1]*v[0]+u[1]*v[1],p)],add=(u,v)=>[mod(u[0]+v[0],p),mod(u[1]+v[1],p)],coef=[[mod(-89-10*aa[0],p),mod(-10*aa[1],p)],[mod(1-2*aa[0],p),mod(-2*aa[1],p)],[1,0],[1,0]];let nr=0;for(let x of el){let y=[0,0];for(let i=3;i>=0;i--)y=add(mul(y,x),coef[i]);if(y.every(x=>x===0))nr++}assert.equal(nr,Math.abs(t)%2===1?0:3)}
+// Noncubic matrix rank from GP-certified symbols, and trace coverage.
+const mons=[];for(let m=1;m<32;m++)if(m.toString(2).replaceAll("0","").length<=3)mons.push(m);
+let bas=new Map();for(const [p,a,f,bits] of C.livne){assert(C.rows.some(r=>r.p===p&&r.w===a));let x=parseInt(bits,2),y=mons.reduce((z,m,i)=>z|((x&m)===m?1n<<BigInt(i):0n),0n);while(y){let i=y.toString(2).length-1;if(bas.has(i))y^=bas.get(i);else{bas.set(i,y);break}}}assert.equal(bas.size,25);
+console.log("94 signed traces, exact good reduction counts, 98 residual parity places, 25 noncubic vectors verified");
