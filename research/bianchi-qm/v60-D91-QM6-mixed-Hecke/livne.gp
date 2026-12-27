@@ -1,0 +1,12 @@
+read("rays-lib.gp");read("source-data.gp");
+Lbasis(K,S)={my(su=bnfsunit(K,S),G=concat([K.tu[2]],concat(K.fu,su[1])),C=su[5],M,B,v,J,pr);
+ if(#C.cyc,M=Mat(vector(#S,j,bnfisprincipal(K,S[j],0)));for(i=1,#C.cyc,if(C.cyc[i]%2==0,J=idealpow(K,C.gen[i],C.cyc[i]);v=bnfisprincipal(K,J,0);B=matsolvemod(M,K.cyc~,-v);ck(type(B)=="t_COL","S class relation");for(j=1,#S,J=idealmul(K,J,idealpow(K,S[j],B[j])));pr=bnfisprincipal(K,J);ck(pr[1]==0*pr[1],"principal relation");G=concat(G,[nfbasistoalg(K,pr[2])]))));
+ ck(#G==K.sign[1]+K.sign[2]+#S+sum(i=1,#C.cyc,C.cyc[i]%2==0),"L(S,2) dimension");G};
+mon(v)=my(w=List(),n=#v);for(m=1,2^n-1,if(hammingweight(m)<=3,listput(w,prod(k=1,n,if(bittest(m,k-1),v[k],1)))));Vec(w);
+for(i=1,#data,doone(data[i]));
+r=select(r->r[2]=="2.0.91.1-784.1-b",data)[1];K=Kof(91);N=nK(K,r[4]);pv=primevec(K,#r[5]);cy=raycandidates(K,K,Mod(y,K.pol),0,N,pv,r[5]);ck(#cy[3]==1,"unique cubic character");R=bnrinit(K,cy[1],1,3);C=bnrclassfield(R,kernelH(cy[3][1]),2);L=bnfinit(polredabs(C),1);ck(bnfcertify(K)&&bnfcertify(L),"certified class groups");emb=nfisincl(K.pol,L.pol,1);a=Mod(emb,L.pol);S=concat(idealprimedec(L,2),idealprimedec(L,7));G=Lbasis(L,S);ck(#G==7,"squareclass dimension");n=#G;d=n+binomial(n,2)+binomial(n,3);print("L ",L.pol," disc ",L.disc," class ",L.clgp," a ",a," S class ",bnfsunit(L,S)[5]," G ",G," S valuations ",matrix(#S,#G,j,k,idealval(L,G[k],S[j])));rows=List();rk=0;
+for(i=1,#pv,P=pv[i][5];if(P.p==2||idealval(K,N,P),next);PP=over(K,P,L,a);ck(#PP==1||#PP==3,"cyclic prime decomposition");for(j=1,#PP,p=PP[j];v=vector(n,k,Mod(lsq(L,Mod(lift(G[k]),L.pol),p),2));listput(rows,mon(v));rk1=matrank(rowmat(Vec(rows),d));if(rk1>rk,print("ROW ",[P.p,pv[i][2],p.f/P.f,lift(v),rk1]);rk=rk1)));ck(rk==62,"stored rank");
+P=select(P->idealhnf(K,P)[1,2]==170,idealprimedec(K,619))[1];PP=over(K,P,L,a);for(j=1,#PP,p=PP[j];v=vector(n,k,Mod(lsq(L,Mod(lift(G[k]),L.pol),p),2));listput(rows,mon(v));rk1=matrank(rowmat(Vec(rows),d));if(rk1>rk,print("EXTRA LIVNE ROW ",[P.p,170,p.f/P.f,lift(v),rk1]);rk=rk1));ck(rk==63,"full noncubic test");print("FULL LIVNE rank ",rk,"/",d);
+
+/* Verify both labels prescribe the same principal equations and sign factor. */
+r2=select(r->r[2]=="2.0.91.1-784.1-c",data)[1];ck(r[5][2]==-1&&r2[5][2]==1,"known nonprincipal a_5.1");for(i=1,#pv,P=pv[i][5];if(idealval(K,N,P),next);g=bnfisprincipal(K,P,0)[1]%2;ck(r2[5][i]==(-1)^g*r[5][i],"full signed class-character pattern"));print("two exact target principal signatures and signed genus character agree");

@@ -1,0 +1,18 @@
+field 959 N 16.1 p 1000003 class 36 r2 1
+homology dim 231 cusp 52 denom 1 1 hmod 1000003
+nonzero-trace genus span 2/2
+operator 1 chi(7.1) eigen 1
+JOINT 125
+operator 2 T(P2b)*chi(11.1) eigen -1
+JOINT 2
+operator 3 T(P3a^2)*chi(3.2) eigen 1
+JOINT 1
+field 959 N 16.1 p 1000033 class 36 r2 1
+homology dim 231 cusp 52 denom 1 1 hmod 1000033
+nonzero-trace genus span 2/2
+operator 1 chi(7.1) eigen 1
+JOINT 125
+operator 2 T(P2b)*chi(11.1) eigen -1
+JOINT 2
+operator 3 T(P3a^2)*chi(3.2) eigen 1
+JOINT 1

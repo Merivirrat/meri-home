@@ -1,0 +1,18 @@
+field 91 N 784.1 p 1000003 class 2 r2 1
+homology dim 244 cusp 195 denom 1 1 hmod 1000003
+nonzero-trace genus span 2/2
+operator 1 chi(5.1) eigen 1
+JOINT 107
+operator 2 T(P5a^2) eigen -4
+JOINT 1
+EXTRA T(P619a*P5a) known Q ap -1
+EXTRA residue matrix -6 denom 1 p 1000003 known Q 5.1 -1 target P 619.1
+field 91 N 784.1 p 1000033 class 2 r2 1
+homology dim 244 cusp 195 denom 1 1 hmod 1000033
+nonzero-trace genus span 2/2
+operator 1 chi(5.1) eigen 1
+JOINT 107
+operator 2 T(P5a^2) eigen -4
+JOINT 1
+EXTRA T(P619a*P5a) known Q ap -1
+EXTRA residue matrix -6 denom 1 p 1000033 known Q 5.1 -1 target P 619.1
