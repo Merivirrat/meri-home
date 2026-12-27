@@ -1,0 +1,22 @@
+N 81.1 p 1000003
+dim 304 cusp 277 denom 1 1 hmod 1000003
+chi 2.1
+chi 37.1
+prime P2 norm 2 P2 principal 1
+prime P17 norm 17 P2 principal 1
+prime P23a norm 23 P2 principal 1
+Computing chi(2.1)...done.
+matrix 1 chi(2.1) eigen 1
+joint 99
+Computing chi(37.1)...done.
+matrix 2 chi(37.1) eigen 1
+joint 50
+Computing T(P2^2)...done.
+matrix 3 T(P2^2) eigen -2
+joint 34
+Computing T(P17^2)...done.
+matrix 4 T(P17^2) eigen -17
+joint 34
+Computing T(P23a^2)...done.
+matrix 5 T(P23a^2) eigen -14
+joint 1
