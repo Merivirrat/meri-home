@@ -1,0 +1,12 @@
+P=x^6-2*x^5+14*x^4-6*x^3+110*x^2-104*x+87;b=bnfinit(P,1);al=Mod(x,P);a=(al^3-al^2+7*al+3)/(al-1);
+S=concat(idealprimedec(b,2),idealprimedec(b,23));su=bnfsunit(b,S);D3=idealprimedec(b,3);J=idealadd(b,idealhnf(b,3),idealhnf(b,a));
+bg=nfbasistoalg(b,bnfisprincipal(b,idealmul(b,idealpow(b,D3[1],-5),idealmul(b,J,S[3])),1)[2]);
+G=[b.fu[1],b.fu[2],Mod(su[1][1],P),Mod(su[1][4],P)];q=1009;
+toff(z)=Mod(lift(z)*Mod(1,q),P*Mod(1,q));
+vecp(z)=vector(6,i,polcoeff(lift(z),i-1))~;
+B=Mat(vector(6,i,vecp([1,a,al,a*al,al^2,a*al^2][i])));Binv=B^-1;Bmod=Mod(Binv[5..6,],q);print(Binv[5..6,]);
+g=vector(4,i,toff(G[i]));bb=16;n=2*bb+1;tab=vector(2,i,vector(n,j,g[i]^(j-bb-1)));base=toff(bg);
+ss=vector(34,i,i-41);tt=vector(16,i,2*i-1);R=vector(#ss*#tt,i,g[3]^ss[(i-1)\#tt+1]*g[4]^tt[(i-1)%#tt+1]);
+L=vector(n*n,i,tab[1][(i-1)\n+1]*tab[2][(i-1)%n+1]);cnt=0;found=0;
+for(i=1,#L,l=base*L[i];for(j=1,#R,v=vecp(l*R[j]);if(Bmod*v==[0,0]~,ee=[(i-1)\n-bb,(i-1)%n-bb,ss[(j-1)\#tt+1],tt[(j-1)%#tt+1]];gam=bg*prod(t=1,4,G[t]^ee[t]);r=Binv*vecp(gam);cnt++;if(r[5]==0&&r[6]==0,found++;print(["FOUND",ee,r[1..4]])))));
+print(["checked",n^2*#ss*#tt,"modular survivors",cnt,"exact subspace hits",found]);
