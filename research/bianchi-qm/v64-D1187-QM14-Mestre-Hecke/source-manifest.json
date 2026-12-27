@@ -1,0 +1,30 @@
+[
+  {
+    "D": 1187,
+    "level": "9.1",
+    "suffix": "a",
+    "label": "2.0.1187.1-9.1-a",
+    "ideal": "(9,a)",
+    "bc": -14,
+    "cm": 0,
+    "sha": "51cf31e11575bf7a2a37853cab87f815ffa66f92",
+    "file": "newforms.1187.1-15",
+    "line": 1,
+    "trace_count": 25,
+    "trace_sha256": "f0d1e9f7ba114fbd0d11e06ed34e7821651c53559514822f814a22fae02f7ccf"
+  },
+  {
+    "D": 1187,
+    "level": "9.3",
+    "suffix": "a",
+    "label": "2.0.1187.1-9.3-a",
+    "ideal": "(9,-1+a)",
+    "bc": -14,
+    "cm": 0,
+    "sha": "51cf31e11575bf7a2a37853cab87f815ffa66f92",
+    "file": "newforms.1187.1-15",
+    "line": 2,
+    "trace_count": 25,
+    "trace_sha256": "be35ba7cfc7f286ea0ac450ed70e23f7e749a9b3c5c3c1f4132ec4185f8608e4"
+  }
+]
