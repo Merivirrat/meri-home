@@ -1,0 +1,355 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amssymb,booktabs,hyperref}
+\usepackage[margin=1.08in]{geometry}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Qb}{\overline{\mathbb Q}_\ell}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\title[An occurrence criterion for Eichler--Shimura]{An occurrence criterion for the generalized Eichler--Shimura problem:\\ from arbitrary abelian varieties to the expected dimension}
+\date{Research note, 27 December 2026 (v14)}
+\begin{document}
+\begin{abstract}
+We separate the realization problem for a compatible system of
+rank two from its dimension and multiplication requirements.
+Using Faltings' theorem, rational traces of reduced endomorphisms,
+and Betti homology as a module over a division algebra, we show
+that occurrence in the Tate module of an arbitrary abelian variety,
+even after finite base change, suffices to obtain the predicted
+dimension and quaternion algebra. This gives a uniform construction
+for finite-order twists of classical base changes, and identifies
+the remaining obstruction for genuinely Bianchi newforms.
+The argument uses standard results and is not asserted to be new
+in the literature. It does not establish general occurrence.
+\end{abstract}
+\maketitle
+
+\section{The problem}
+Let $K$ be a number field and $G_K=\Gal(\overline K/K)$.
+For a weight-two cuspidal Bianchi eigenform $F$ over an
+imaginary quadratic $K$, with Hecke field $M_F$ of degree $d$,
+Taylor's Eichler--Shimura-type conjecture predicts an abelian variety
+$A_F/K$ of dimension $2d$ with a quaternion algebra (possibly
+split) over $M_F$ acting over $K$, and
+\[
+ L(A_F,s)=\prod_{\sigma:M_F\hookrightarrow\mathbb C}
+             L(F^\sigma,s)^2.
+\]
+See \cite{CDPSV,Taylor,Schembri}.
+In the rational case this is the elliptic curve or QM abelian
+surface alternative. The issue is not simply whether the
+two-dimensional Galois representations exist: for weight-two
+Bianchi forms their existence is known. The further problem is
+to realize them in an abelian variety.
+
+We formulate a reduction which does not impose a dimension
+bound in the initial realization problem. Our conventions use
+the covariant Tate module so that at a good prime $v$ the
+characteristic polynomial is
+$X^2-a_vX+q_v$ for a trivial central character.
+
+\section{An abstract occurrence theorem}
+\begin{theorem}\label{thm:occ}
+Let $K$ be a number field, and let
+$\rho:G_K\to\mathrm{GL}_2(\Qb)$ be a continuous absolutely
+irreducible representation, unramified outside a finite set.
+Assume that its traces at good Frobenius elements, viewed in
+$\Qb$, generate a number field $M\subset\Qb$.
+Suppose that for some finite extension $L/K$ there exists an
+abelian variety $A/L$ for which $\rho|_{G_L}$ occurs, as a
+semisimple representation, in
+$V_\ell(A)\otimes_{\Q_\ell}\Qb$.
+Then there is a $K$-simple abelian variety $B/K$ with
+\[
+ \dim B=m[M:\Q],\qquad m\in\{1,2\},
+\]
+and $\End^0_K(B)$ is a central division algebra over a field
+isomorphic to $M$, of degree $m$.
+For a compatible system $\rho$ with all its coefficient
+conjugates defined, the Tate representation of $B$ is the
+direct sum of $m$ copies of each coefficient conjugate.
+In particular $B$ for $m=2$ or $B^2$ for $m=1$ has the
+dimension and multiplicity predicted in the conjecture.
+\end{theorem}
+
+\begin{proof}
+\textit{Step 1: eliminate the finite extension.}
+By replacing $L$ by a finite Galois extension and base-changing
+$A$ as necessary, or simply by using finite separability and
+Frobenius reciprocity, consider
+$R=\Res_{L/K}A$.
+Its Tate module is
+$\Ind_{G_L}^{G_K}V_\ell(A)$. Semisimplicity of the Tate
+representations and Frobenius reciprocity show
+\[
+ \Hom_{G_K}(\rho,V_\ell(R)_{\Qb})
+ =\Hom_{G_L}(\rho|_{G_L},V_\ell(A)_{\Qb})\ne0.
+\]
+Hence $\rho$ occurs in $R$. We can take a $K$-simple isogeny
+factor $B$ of $R$ in which it occurs, by Poincar\'e reducibility.
+
+\textit{Step 2: use the full endomorphism algebra.}
+Put $D=\End^0_K(B)$, a division algebra, and let $E=Z(D)$.
+Let $m^2=[D:E]$. Faltings' isogeny and semisimplicity
+theorems give
+\[
+ \End_{G_K}(V_\ell(B)_{\Qb})
+   \simeq D\otimes_\Q\Qb
+   \simeq \prod_{\sigma:E\hookrightarrow\Qb} M_m(\Qb).
+\]
+Consequently
+\begin{equation}\label{eq:decomp}
+ V_\ell(B)_{\Qb}\simeq
+ \bigoplus_{\sigma:E\hookrightarrow\Qb}
+        W_\sigma^{\oplus m}
+\end{equation}
+with $W_\sigma$ absolutely irreducible and pairwise
+nonisomorphic. The center $E$ acts on the $\sigma$ summand
+through $\sigma$. Choose $\sigma_0$ for which
+$W_{\sigma_0}\simeq\rho$.
+
+\textit{Step 3: identify the center by trace duality.}
+At each good prime $v\nmid\ell$, every $e\in E$ extends,
+after clearing denominators, to an endomorphism of the
+abelian scheme at $v$ and hence of its special fiber.
+It commutes with the residue-field Frobenius $\Phi_v$.
+The ordinary trace
+\[
+ \lambda_v(e)=\Tr_{\Q_\ell}(e\Phi_v\mid V_\ell(B))
+\]
+is rational, since it is the trace of a rational
+endomorphism of an abelian variety over a finite field
+(after specialization, with denominators cleared).
+The trace pairing of the number field $E$ is nondegenerate,
+so there exists a unique $t_v\in E$ with
+\[
+ \lambda_v(e)=\Tr_{E/\Q}(e t_v) \quad(e\in E).
+\]
+Extending this equality to $\Qb$ and comparing the distinct
+embeddings in (\ref{eq:decomp}) proves
+\begin{equation}\label{eq:trace}
+ \sigma(t_v)=m\Tr(W_\sigma(\operatorname{Frob}_v)).
+\end{equation}
+In particular $\sigma_0(t_v)/m=\Tr\rho(\operatorname{Frob}_v)$.
+
+Let $M_0\subset E$ be generated by $t_v/m$ over the good
+primes. Via $\sigma_0$ it identifies with $M$.
+If $[E:M_0]>1$, there are two different embeddings of $E$
+into $\Qb$ extending the embedding $\sigma_0|_{M_0}$.
+Their $W_\sigma$ have equal traces on all good Frobenius
+elements by (\ref{eq:trace}). Chebotarev density and
+Brauer--Nesbitt make them isomorphic, contradicting the
+pairwise distinct constituents in (\ref{eq:decomp}).
+Thus $E=M_0\simeq M$.
+
+For every $\sigma$ the traces in (\ref{eq:trace}) are the
+corresponding conjugates of those of $\rho$.
+To verify that all dimensions are two, we use the Betti
+realization, without imposing any a priori equality of dimensions.
+
+Under an embedding $K\hookrightarrow\mathbb C$,
+$H_1(B(\mathbb C),\Q)$ is a module over the division
+algebra $D$. Write its rank over $D$ as $r$.
+After scalar extension to $\Qb$, the underlying module in
+each factor $M_m(\Qb)$ is a direct sum of $rm$ copies of the
+standard $m$-dimensional module. It follows from
+(\ref{eq:decomp}) and comparison with Betti homology that
+$\dim W_\sigma=rm$ for every $\sigma$, hence equals 2
+because $W_{\sigma_0}=\rho$. Therefore $rm=2$, and
+$m\in\{1,2\}$.
+Also
+\[
+ 2\dim B=r[D:\Q]=rm^2[E:\Q]=2m[M:\Q].
+\]
+Thus the dimension and endomorphism assertions follow.
+The compatible-system assertion, when the other conjugates
+are specified, follows again from the traces in
+(\ref{eq:trace}) and Chebotarev.
+\end{proof}
+
+\begin{remark}[Uniqueness]
+Two $K$-simple abelian varieties carrying the same
+$\rho$ have a nonzero homomorphism after scalar extension
+of their Tate modules. Faltings identifies the Hom space
+with that of abelian varieties, so the Hom space over $K$
+is nonzero and the varieties are $K$-isogenous. Thus the
+division algebra and the multiplicity in Theorem~\ref{thm:occ}
+are determined by the representation, when occurrence holds.
+\end{remark}
+
+\begin{remark}[Indefinite QM in the non-CM rational case]
+If $M=\Q$ and in addition $\rho$ remains absolutely
+irreducible on every finite-index open subgroup of $G_K$,
+the same Faltings calculation after every finite extension
+shows $\End_{\overline K}^0(B)=\End_K^0(B)$.
+In the surface case $B$ is therefore geometrically simple.
+The classification of simple complex abelian surfaces
+excludes a definite quaternion endomorphism algebra
+(Albert type III in dimension two; see \cite{BL}).
+Thus this is exactly the indefinite division-QM alternative.
+For potentially reducible CM systems the stronger geometric
+conclusion does not follow from this argument.
+\end{remark}
+
+\section{Uniform twisted-base-change construction}
+\begin{corollary}\label{cor:bc}
+Let $F$ be a weight-two Bianchi cuspidal newform with Hecke
+field $M$. Suppose it is a finite-order twist of the
+quadratic base change of a classical weight-two newform $g$:
+\[
+ F=\mathrm{BC}_{K/\Q}(g)\otimes\theta.
+\]
+Then the dimension and endomorphism-algebra prediction of
+generalized Eichler--Shimura follows from classical
+Eichler--Shimura and Theorem~\ref{thm:occ}, without any
+hypothesis on the order of $\theta$ or the degree of the
+classical Hecke field. For strictly compatible systems with
+local--global compatibility the claimed $L$-function
+identity also follows.
+\end{corollary}
+
+\begin{proof}
+Let $A_g/\Q$ be the classical Shimura abelian variety.
+The representation $\rho_g$ occurs in $V_\ell(A_g)_{\Qb}$.
+Take $L/K$ to be the finite extension cut out by $\theta$.
+By compatibility of restriction and twisting with cyclic
+base change,
+$\rho_F|_{G_L}\simeq\rho_g|_{G_L}$. Apply
+Theorem~\ref{thm:occ} with $(A_g)_L$.
+Equivalently obtain the starting variety directly as
+\[
+ \Res_{L/K}((A_g)_L),
+\]
+whose Tate representation is the tensor product of the
+restriction of the classical representation with the
+regular representation of $\Gal(L/K)$; the requisite
+character twist is one of its summands.
+Taking the $K$-simple factor carrying $\rho_F$ gives $B$
+with dimension $d$ or $2d$. Set $A_F=B^2$ or $B$ respectively.
+For all coefficient conjugates the Frobenius traces agree
+by the occurrence theorem, and the compatible-system
+comparison gives equality of the local factors.
+\end{proof}
+
+This derivation treats arbitrary finite-order twists and
+does not require finding a rational projector explicitly
+inside the classical Hecke algebra. It is an existence
+argument: a computational construction would still need
+to recover the corresponding isogeny factor and find a useful
+model. The prior construction of \cite[Theorem 6.9, Remark 6.18]{CDPSV}
+uses closely related Weil restriction and twisting ideas for
+a particular order-eight character. We make no novelty claim
+for this general abstract argument.
+
+\section{The genuine Bianchi case: a different obstacle}
+If the form is not a twist of a classical base change, no
+finite twist of a classical modular abelian variety is supplied
+by the preceding argument. But Theorem~\ref{thm:occ} shows
+that it is enough to realize the two-dimensional representation
+in any Tate module, even after an arbitrary finite extension.
+Dimension two and the Schur index are then forced rather than
+separate construction problems.
+
+One route begins with the theta lift to $\mathrm{GSp}_4/\Q$
+of Berger, Demb\'el\'e, Pacetti and S\c{e}ng\"un
+\cite{BDPS}. In the non-base-change setting (with the
+hypotheses of their lifting theorem), the spin representation
+of the lift is the induced system
+$\Ind_{G_K}^{G_\Q}\rho_F$.
+If this four-dimensional representation occurs in the
+Tate module of an abelian variety over $\Q$, restriction to
+$K$ gives the occurrence needed in Theorem~\ref{thm:occ}.
+The generalized paramodular conjecture predicts precisely
+such an occurrence for rational eligible Siegel forms, with
+an abelian fourfold allowed where the algebra is division.
+The converse occurrence remains conjectural in general;
+see \cite[Section 9]{CDPSV}. Neither existence of the
+theta lift nor modularity of known abelian surfaces gives
+this converse.
+
+A second possible route is to prove that $\rho_F$ is the
+\emph{weight-one abelian motive} in the appropriate
+cohomological realization. The Hodge--Tate weights $0,1$
+are necessary but do not by themselves give an abelian
+variety. An arbitrary motivic realization in a higher
+cohomology group with a Tate twist would still require
+a theorem converting that motive to the $H^1$ of an
+abelian variety; this is where generalized Hodge/Tate type
+conjectures can enter. The remaining research problem is
+therefore to obtain the occurrence unconditionally for the
+genuine forms, not to run further finite searches for
+equations. The motivic reduction is closely related to the
+discussion of weight-one systems in Boxer--Calegari--Gee--Pilloni
+\cite[Section 10.4]{BCGP}; Alp\"oge \cite[Theorem 1.1]{Alpoge}
+also establishes a conditional abelian-realization result under
+the Hodge, Tate and Fontaine--Mazur conjectures.
+
+\section{A finite-approximation target}
+A different possible route is to obtain occurrence by approximating
+an integral lattice in the two-dimensional representation inside
+Tate modules while keeping the arithmetic complexity bounded.
+The necessary uniformity is important.
+\begin{proposition}
+Let $K'$ be a fixed finite extension of $K$, let $S'$ be a fixed
+finite set of primes, and let $T$ be a stable free lattice in
+$\rho|_{G_{K'}}$ over the integers of a finite extension of
+$\Q_\ell$. Suppose that there are positive integers $g,d_0$
+such that, for arbitrarily large $n$, there exist polarized
+abelian varieties $A_n/K'$ with dimension $g$, polarization
+degree $d_0$, good reduction outside $S'$, and
+$G_{K'}$-equivariant maps
+\[
+ T/\varpi^n T \longrightarrow
+ (T_\ell A_n\otimes\mathcal O)/\varpi^n
+ (T_\ell A_n\otimes\mathcal O)
+\]
+whose reductions modulo $\varpi$ are nonzero.
+If $\rho$ remains absolutely irreducible over $K'$, generalized
+Eichler--Shimura's occurrence condition follows.
+\end{proposition}
+\begin{proof}
+By Shafarevich finiteness for polarized abelian varieties
+(Faltings), one isomorphism class $A$ occurs along an unbounded
+subsequence. Fix identifications with $A$.
+For every exponent $k$, the possible homomorphisms of the two
+finite modules at level $k$ form a finite set. By successive
+subsequence selection there is a compatible sequence of equivariant
+homomorphisms with nonzero reduction at level one.
+Its inverse limit gives a nonzero equivariant map of the lattices,
+and after extending scalars, a nonzero map of representations.
+Irreducibility yields occurrence; invoke Theorem~\ref{thm:occ}.
+\end{proof}
+It is not enough to match a growing set of Frobenius traces on
+various curves: this proposition requires actual congruent
+equivariant maps and uniform field, bad primes, and polarization/
+dimension bounds. The analogous interpolation of Galois
+representations by Hilbert--Blumenthal abelian varieties in
+the recent work of Thorne \cite{Thorne} (Theorems B and 3.2)
+is instructive, but is established in a very different setting
+over totally real fields. Its hypotheses cannot simply be applied
+to an imaginary quadratic field, and its final conclusion is
+potential modularity, not abelian occurrence for genuine Bianchi
+newforms. A viable extension must address the uniformity and
+geometric-realization obstacle rather than merely the residual
+modular congruence.
+
+\begin{thebibliography}{9}
+\bibitem{Alpoge} L. Alp\"oge, Conditional algorithmic Mordell, \href{https://arxiv.org/abs/2408.11653}{arXiv:2408.11653}.
+\bibitem{BCGP} G. Boxer, F. Calegari, T. Gee, and V. Pilloni, Abelian surfaces over totally real fields are potentially modular, \href{https://www.math.uchicago.edu/~fcale/papers/surfaces.pdf}{author copy}.
+\bibitem{BDPS} T. Berger, L. Demb\'el\'e, A. Pacetti and M. H. S\c{e}ng\"un, Theta lifts of Bianchi modular forms and applications to paramodularity, \href{https://arxiv.org/abs/1404.5142}{arXiv:1404.5142}.
+\bibitem{CDPSV} J. Cremona, L. Demb\'el\'e, A. Pacetti, C. Schembri and J. Voight, On rational Bianchi newforms and abelian surfaces with quaternionic multiplication, \href{https://arxiv.org/abs/1907.12103}{arXiv:1907.12103}.
+\bibitem{Faltings} G. Faltings, Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern, Invent. Math. 73 (1983), 349--366.
+\bibitem{BL} C. Birkenhake and H. Lange, \emph{Complex Abelian Varieties}, 2nd ed., Springer, 2004, Proposition 5.5.7, Exercise 9.10(1),(4).
+\bibitem{Schembri} C. Schembri, Examples of genuine QM abelian surfaces which are modular, \href{https://arxiv.org/abs/1804.07225}{arXiv:1804.07225}.
+\bibitem{Thorne} J. Thorne, Towards the Fontaine--Mazur conjecture for GL(2), \href{https://arxiv.org/abs/2608.07186}{arXiv:2608.07186}, August 2026 preprint.
+\bibitem{Taylor} R. Taylor, Representations of Galois groups associated to modular forms, \emph{Proceedings of the ICM}, Z\"urich 1994, 435--442, Birkh\"auser, 1995, Conjecture 3.
+\end{thebibliography}
+\end{document}
