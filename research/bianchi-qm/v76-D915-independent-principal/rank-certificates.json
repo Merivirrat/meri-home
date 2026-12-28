@@ -1,0 +1,161 @@
+{
+  "identical_row_bodies": true,
+  "moduli": [
+    {
+      "outer": {
+        "prime": 1000003,
+        "raw_generators": 37633,
+        "rows": 63374,
+        "nullity": 6,
+        "identity_pivots": [
+          36015,
+          36433,
+          36553,
+          37061,
+          37537,
+          37610
+        ],
+        "raw_sha256": "f1ee19a99d89909b9a7bb71331180277dff28ffd769e58673c20b81976b4a730",
+        "kernel_sha256": "29ac83b57e4bbe4d36ed70155217b3c3cd6e1b5c146da7c175622c0a10a108a3",
+        "raw_rank": 37627
+      },
+      "projected": {
+        "prime": 1000003,
+        "ambient_dim": 6,
+        "stages": [
+          {
+            "size": 6,
+            "rank": 3,
+            "kernel": 3,
+            "minor_rows": [
+              0,
+              2,
+              3
+            ],
+            "minor_cols": [
+              0,
+              2,
+              3
+            ],
+            "minor_det": 1000002,
+            "pivots": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "size": 3,
+            "rank": 1,
+            "kernel": 2,
+            "minor_rows": [
+              0
+            ],
+            "minor_cols": [
+              0
+            ],
+            "minor_det": 1000002,
+            "pivots": [
+              0,
+              1
+            ]
+          },
+          {
+            "size": 2,
+            "rank": 1,
+            "kernel": 1,
+            "minor_rows": [
+              0
+            ],
+            "minor_cols": [
+              0
+            ],
+            "minor_det": 24,
+            "pivots": [
+              1
+            ]
+          }
+        ],
+        "sha256": "f3bc470109fe401d5535d42fb21e440f7162e5edaff4c8095c81d3e23c63dbf1"
+      }
+    },
+    {
+      "outer": {
+        "prime": 1000033,
+        "raw_generators": 37633,
+        "rows": 63374,
+        "nullity": 6,
+        "identity_pivots": [
+          36015,
+          36433,
+          36553,
+          37061,
+          37537,
+          37610
+        ],
+        "raw_sha256": "64af3c6f869d2f4085d29d5fa5ca0caadc8cbd565c35bc80d35c6db52200c6ab",
+        "kernel_sha256": "fc5f560696327d2c7ee85e09984fafb115a07e66be559761ba70de7f31c0171a",
+        "raw_rank": 37627
+      },
+      "projected": {
+        "prime": 1000033,
+        "ambient_dim": 6,
+        "stages": [
+          {
+            "size": 6,
+            "rank": 3,
+            "kernel": 3,
+            "minor_rows": [
+              0,
+              2,
+              3
+            ],
+            "minor_cols": [
+              0,
+              2,
+              3
+            ],
+            "minor_det": 1000032,
+            "pivots": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "size": 3,
+            "rank": 1,
+            "kernel": 2,
+            "minor_rows": [
+              0
+            ],
+            "minor_cols": [
+              0
+            ],
+            "minor_det": 1000032,
+            "pivots": [
+              0,
+              1
+            ]
+          },
+          {
+            "size": 2,
+            "rank": 1,
+            "kernel": 1,
+            "minor_rows": [
+              0
+            ],
+            "minor_cols": [
+              0
+            ],
+            "minor_det": 24,
+            "pivots": [
+              1
+            ]
+          }
+        ],
+        "sha256": "9ca4627dbbf219adda3529a74381cb6fefe6b23822628343758e436bb0308c5c"
+      }
+    }
+  ]
+}

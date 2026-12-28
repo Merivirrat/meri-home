@@ -1,0 +1,40 @@
+rank 1000/37633 active nz 297887 pivot nnz 3 heap 67381
+rank 2000/37633 active nz 299714 pivot nnz 3 heap 70927
+rank 3000/37633 active nz 299347 pivot nnz 3 heap 72606
+rank 4000/37633 active nz 298808 pivot nnz 3 heap 74397
+rank 5000/37633 active nz 298761 pivot nnz 3 heap 75915
+rank 6000/37633 active nz 299448 pivot nnz 3 heap 79700
+rank 7000/37633 active nz 299627 pivot nnz 3 heap 82058
+rank 8000/37633 active nz 300035 pivot nnz 3 heap 85166
+rank 9000/37633 active nz 300425 pivot nnz 3 heap 87572
+rank 10000/37633 active nz 300654 pivot nnz 3 heap 89801
+rank 11000/37633 active nz 300780 pivot nnz 3 heap 91714
+rank 12000/37633 active nz 300556 pivot nnz 3 heap 92979
+rank 13000/37633 active nz 300810 pivot nnz 3 heap 94802
+rank 14000/37633 active nz 299644 pivot nnz 3 heap 96106
+rank 15000/37633 active nz 298699 pivot nnz 3 heap 96089
+rank 16000/37633 active nz 298574 pivot nnz 3 heap 96607
+rank 17000/37633 active nz 298527 pivot nnz 3 heap 97583
+rank 18000/37633 active nz 300109 pivot nnz 3 heap 99803
+rank 19000/37633 active nz 300028 pivot nnz 3 heap 97795
+rank 20000/37633 active nz 300504 pivot nnz 3 heap 100370
+rank 21000/37633 active nz 300208 pivot nnz 3 heap 100851
+rank 22000/37633 active nz 309952 pivot nnz 4 heap 107015
+rank 23000/37633 active nz 312606 pivot nnz 4 heap 108018
+rank 24000/37633 active nz 315645 pivot nnz 4 heap 109216
+rank 25000/37633 active nz 320128 pivot nnz 4 heap 108486
+rank 26000/37633 active nz 323868 pivot nnz 4 heap 102320
+rank 27000/37633 active nz 335391 pivot nnz 5 heap 106253
+rank 28000/37633 active nz 346795 pivot nnz 5 heap 108212
+rank 29000/37633 active nz 367661 pivot nnz 6 heap 104075
+rank 30000/37633 active nz 397977 pivot nnz 6 heap 105983
+rank 31000/37633 active nz 453044 pivot nnz 7 heap 110822
+rank 32000/37633 active nz 567166 pivot nnz 10 heap 118128
+rank 33000/37633 active nz 805883 pivot nnz 14 heap 130367
+rank 34000/37633 active nz 1626293 pivot nnz 28 heap 157540
+DENSE stage 7000 x 3500 rank 3482
+DENSE remaining equations 31 x 18
+DENSE stage 31 x 18 rank 12
+DENSE remaining equations 0 x 6
+FINAL rank 37627 nullity 6
+Verified exact modular kernel p=1000033 cols=37633 rows=63374 rank=37627 nullity=6

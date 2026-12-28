@@ -1,0 +1,5 @@
+# Independent arithmetic and rank replay
+
+Fresh retrieval of the pinned public source blob verified its Git SHA and all eight source row digests. GP model, exact conductor and trace, conjugate transport, genus signatures, and arithmetic input replays matched the original logs exactly. The manifests match the eight published-dimension-dependent rows in v73. Both raw matrix digests, identical row bodies, and normalized kernel digests were checked. Separate execution of the hybrid solver with dense sample seed 331 gave rank 37,627/nullity six at both moduli (dense ranks 3,479 then 15) and byte-identical kernels. The exact independent all-row outer verifier and projected rank/minor checker reproduced dimensions 6→3→2→1 and nonzero minors −1, −1, 24 at both primes. The arithmetic verification uses exported matrices and does not claim a separate implementation of the geometric Hecke correspondence extraction.
+
+Thus all eight D915 labels have strict conventional comparison, upgrading v74 to 172 strict and eight remaining preprint-dependent D959 labels, with no merely candidate-only entries. No general occurrence conjecture is claimed.

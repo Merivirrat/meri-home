@@ -1,0 +1,10 @@
+source-data.gp
+d915-data.gp
+input.log
+input-p.in
+*.rows
+*.rows.pre
+*.kernel
+raw/
+root-*.log
+root-*.json
