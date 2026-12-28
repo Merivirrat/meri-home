@@ -1,0 +1,11 @@
+read("rays-lib.gp");read("source-data.gp");
+Lbasis(K,S)={my(su=bnfsunit(K,S),G=concat([K.tu[2]],concat(K.fu,su[1])),C=su[5],M,B,v,J,pr);
+ if(#C.cyc,M=Mat(vector(#S,j,bnfisprincipal(K,S[j],0)));for(i=1,#C.cyc,if(C.cyc[i]%2==0,J=idealpow(K,C.gen[i],C.cyc[i]);v=bnfisprincipal(K,J,0);B=matsolvemod(M,K.cyc~,-v);ck(type(B)=="t_COL","S class relation");for(j=1,#S,J=idealmul(K,J,idealpow(K,S[j],B[j])));pr=bnfisprincipal(K,J);ck(pr[1]==0*pr[1],"principal relation");G=concat(G,[nfbasistoalg(K,pr[2])]))));
+ ck(#G==K.sign[1]+K.sign[2]+#S+sum(i=1,#C.cyc,C.cyc[i]%2==0),"L(S,2) dimension");G};
+mon(v)=my(w=List(),n=#v);for(m=1,2^n-1,if(hammingweight(m)<=3,listput(w,prod(k=1,n,if(bittest(m,k-1),v[k],1)))));Vec(w);
+r=select(r->r[2]=="2.0.2315.1-9.1-a",data)[1];K=Kof(2315);N=nK(K,r[4]);pv=primevec(K,#r[5]);cy=raycandidates(K,K,Mod(y,K.pol),0,N,pv,r[5]);R=cy[4];C=bnrclassfield(R,kernelH(cy[3][1]),2);L=bnfinit(polredabs(C),1);ck(L.pol==x^6+88*x^4+1936*x^2+37040,"actual residual L");a=Mod(nfisincl(K.pol,L.pol,1),L.pol);S0=Set(concat(idealprimedec(K,2),idealfactor(K,N)[,1]~));S=Set(concat(vector(#S0,i,over(K,S0[i],L,a))));G=Lbasis(L,S);n=#G;d=n+binomial(n,2)+binomial(n,3);rows=List();V=List();
+add(P)={my(PP=over(K,P,L,a),rr=vector(#PP,k,mon(vector(n,h,Mod(lsq(L,Mod(lift(G[h]),L.pol),PP[k]),2)))));rr};
+for(i=1,#pv,P=pv[i][5];if(P.p==2||idealval(K,N,P),next);ck((#over(K,P,L,a)==1)==(r[5][i]%2!=0),"correct parity");for(k=1,#add(P),listput(rows,add(P)[k])));rk=matrank(rowmat(Vec(rows),d));print("stored ",rk);
+have=[[121,0],[131,24],[137,19],[193,0],[229,38],[257,94],[257,162],[271,71]];
+for(i=1,#have,q=have[i][1];b=have[i][2];p=if(isprime(q),q,sqrtint(q));P=select(P->P.p^P.f==q&&idealhnf(K,P)[1,2]==b,idealprimedec(K,p))[1];rr=add(P);for(k=1,#rr,listput(rows,rr[k]));print("HAVE ",have[i]," rank ",matrank(rowmat(Vec(rows),d))));
+PV=primevec(K,180);V=vector(#PV,i,P=PV[i][5];q=PV[i][1];cl=bnfisprincipal(K,P,0)[1];[q*if(cl%2,4,1),q,idealhnf(K,P)[1,2],cl,i]);V=vecsort(V);rk=matrank(rowmat(Vec(rows),d));for(ii=1,#V,u=V[ii];P=PV[u[5]][5];if(P.p==2||idealval(K,N,P)||u[2]==307,next);rr=add(P);rk1=matrank(rowmat(concat(Vec(rows),rr),d));if(rk1>rk,for(k=1,#rr,listput(rows,rr[k]));print("CHOOSE ",u," rank ",rk1);rk=rk1);if(rk==d,break));ck(rk==d,"full rank");

@@ -1,0 +1,74 @@
+field 2315 N 9.1 p 1000003 class 18 r2 1
+homology dim 160 cusp 107 denom 1 1 hmod 1000003
+nonzero-trace genus span 2/2
+operator 1 chi(5.1) eigen 1
+JOINT 80
+operator 2 T(P3b^2)*chi(59.1) eigen -2
+JOINT 1
+EXTRA T(P11) known factor 1
+EXTRA residue matrix 16 denom 1 p 1000003 known Q none 1 target P 121.1 norm 121 b 0
+EXTRA T(P131a)*chi(195.3) known factor 1
+EXTRA residue matrix -7 denom 1 p 1000003 known Q none 1 target P 131.1 norm 131 b 24
+EXTRA T(P137a*P3b)*chi(9.3) known factor -1
+EXTRA residue matrix -3 denom 1 p 1000003 known Q 3.2 -1 target P 137.1 norm 137 b 19
+EXTRA T(P193a*P3b)*chi(195.3) known factor -1
+EXTRA residue matrix 24 denom 1 p 1000003 known Q 3.2 -1 target P 193.1 norm 193 b 0
+EXTRA T(P229a)*chi(193.1) known factor 1
+EXTRA residue matrix 4 denom 1 p 1000003 known Q none 1 target P 229.1 norm 229 b 38
+EXTRA T(P257a*P3b)*chi(65.1) known factor -1
+EXTRA residue matrix -20 denom 1 p 1000003 known Q 3.2 -1 target P 257.1 norm 257 b 94
+EXTRA T(P257b*P3b)*chi(193.1) known factor -1
+EXTRA residue matrix 20 denom 1 p 1000003 known Q 3.2 -1 target P 257.2 norm 257 b 162
+EXTRA T(P271a)*chi(65.1) known factor 1
+EXTRA residue matrix -22 denom 1 p 1000003 known Q none 1 target P 271.1 norm 271 b 71
+EXTRA T(P359a)*chi(195.3) known factor 1
+EXTRA residue matrix -30 denom 1 p 1000003 known Q none 1 target P 359.1 norm 359 b 51
+EXTRA T(P359b)*chi(193.1) known factor 1
+EXTRA residue matrix 30 denom 1 p 1000003 known Q none 1 target P 359.2 norm 359 b 307
+EXTRA T(P19) known factor 1
+EXTRA residue matrix 0 denom 1 p 1000003 known Q none 1 target P 361.1 norm 361 b 0
+EXTRA T(P389a)*chi(7.1) known factor 1
+EXTRA residue matrix -4 denom 1 p 1000003 known Q none 1 target P 389.1 norm 389 b 72
+EXTRA T(P389b)*chi(83.1) known factor 1
+EXTRA residue matrix 4 denom 1 p 1000003 known Q none 1 target P 389.2 norm 389 b 316
+EXTRA T(P409a)*chi(29.1) known factor 1
+EXTRA residue matrix 20 denom 1 p 1000003 known Q none 1 target P 409.1 norm 409 b 89
+EXTRA T(P439a)*chi(83.1) known factor 1
+EXTRA residue matrix -12 denom 1 p 1000003 known Q none 1 target P 439.1 norm 439 b 77
+field 2315 N 9.1 p 1000033 class 18 r2 1
+homology dim 160 cusp 107 denom 1 1 hmod 1000033
+nonzero-trace genus span 2/2
+operator 1 chi(5.1) eigen 1
+JOINT 80
+operator 2 T(P3b^2)*chi(59.1) eigen -2
+JOINT 1
+EXTRA T(P11) known factor 1
+EXTRA residue matrix 16 denom 1 p 1000033 known Q none 1 target P 121.1 norm 121 b 0
+EXTRA T(P131a)*chi(195.3) known factor 1
+EXTRA residue matrix -7 denom 1 p 1000033 known Q none 1 target P 131.1 norm 131 b 24
+EXTRA T(P137a*P3b)*chi(9.3) known factor -1
+EXTRA residue matrix -3 denom 1 p 1000033 known Q 3.2 -1 target P 137.1 norm 137 b 19
+EXTRA T(P193a*P3b)*chi(195.3) known factor -1
+EXTRA residue matrix 24 denom 1 p 1000033 known Q 3.2 -1 target P 193.1 norm 193 b 0
+EXTRA T(P229a)*chi(193.1) known factor 1
+EXTRA residue matrix 4 denom 1 p 1000033 known Q none 1 target P 229.1 norm 229 b 38
+EXTRA T(P257a*P3b)*chi(65.1) known factor -1
+EXTRA residue matrix -20 denom 1 p 1000033 known Q 3.2 -1 target P 257.1 norm 257 b 94
+EXTRA T(P257b*P3b)*chi(193.1) known factor -1
+EXTRA residue matrix 20 denom 1 p 1000033 known Q 3.2 -1 target P 257.2 norm 257 b 162
+EXTRA T(P271a)*chi(65.1) known factor 1
+EXTRA residue matrix -22 denom 1 p 1000033 known Q none 1 target P 271.1 norm 271 b 71
+EXTRA T(P359a)*chi(195.3) known factor 1
+EXTRA residue matrix -30 denom 1 p 1000033 known Q none 1 target P 359.1 norm 359 b 51
+EXTRA T(P359b)*chi(193.1) known factor 1
+EXTRA residue matrix 30 denom 1 p 1000033 known Q none 1 target P 359.2 norm 359 b 307
+EXTRA T(P19) known factor 1
+EXTRA residue matrix 0 denom 1 p 1000033 known Q none 1 target P 361.1 norm 361 b 0
+EXTRA T(P389a)*chi(7.1) known factor 1
+EXTRA residue matrix -4 denom 1 p 1000033 known Q none 1 target P 389.1 norm 389 b 72
+EXTRA T(P389b)*chi(83.1) known factor 1
+EXTRA residue matrix 4 denom 1 p 1000033 known Q none 1 target P 389.2 norm 389 b 316
+EXTRA T(P409a)*chi(29.1) known factor 1
+EXTRA residue matrix 20 denom 1 p 1000033 known Q none 1 target P 409.1 norm 409 b 89
+EXTRA T(P439a)*chi(83.1) known factor 1
+EXTRA residue matrix -12 denom 1 p 1000033 known Q none 1 target P 439.1 norm 439 b 77
