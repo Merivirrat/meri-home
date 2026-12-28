@@ -1,0 +1,538 @@
+{
+  "summary": {
+    "principal-outer-space": 40,
+    "ordinary-S3": 26,
+    "ordinary-Livne": 4,
+    "candidate-only": 4
+  },
+  "labels": [
+    {
+      "label": "2.0.1336.1-9.1-e",
+      "method": "principal-outer-space",
+      "representative": "2.0.1336.1-9.1-e",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.1336.1-9.1-f",
+      "method": "principal-outer-space",
+      "representative": "2.0.1336.1-9.1-e",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.1528.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.1528.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.1528.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.1528.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.183.1-61.1-c",
+      "method": "ordinary-S3",
+      "kernel_rank": 6
+    },
+    {
+      "label": "2.0.183.1-61.1-h",
+      "method": "ordinary-S3",
+      "kernel_rank": 6
+    },
+    {
+      "label": "2.0.184.1-81.1-a",
+      "method": "ordinary-Livne",
+      "noncubic_rank": 14
+    },
+    {
+      "label": "2.0.184.1-81.1-b",
+      "method": "ordinary-Livne",
+      "noncubic_rank": 14
+    },
+    {
+      "label": "2.0.184.1-9.1-a",
+      "method": "ordinary-Livne",
+      "noncubic_rank": 14
+    },
+    {
+      "label": "2.0.184.1-9.1-b",
+      "method": "ordinary-Livne",
+      "noncubic_rank": 14
+    },
+    {
+      "label": "2.0.1912.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.1912.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.1912.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.1912.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-c",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-d",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-e",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-f",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-g",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2280.1-9.1-h",
+      "method": "principal-outer-space",
+      "representative": "2.0.2280.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2296.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.2296.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2296.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.2296.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2296.1-9.1-c",
+      "method": "principal-outer-space",
+      "representative": "2.0.2296.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2296.1-9.1-d",
+      "method": "principal-outer-space",
+      "representative": "2.0.2296.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2392.1-1.1-a",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.2392.1-1.1-b",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.2392.1-1.1-c",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.2392.1-1.1-d",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.2392.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.2392.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2392.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.2392.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2392.1-9.1-c",
+      "method": "principal-outer-space",
+      "representative": "2.0.2392.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2392.1-9.1-d",
+      "method": "principal-outer-space",
+      "representative": "2.0.2392.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.2488.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.2488.1-9.1-a",
+      "test_primes": [
+        1000003
+      ]
+    },
+    {
+      "label": "2.0.2488.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.2488.1-9.1-a",
+      "test_primes": [
+        1000003
+      ]
+    },
+    {
+      "label": "2.0.456.1-49.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.456.1-49.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.456.1-49.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.456.1-49.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.456.1-49.1-c",
+      "method": "principal-outer-space",
+      "representative": "2.0.456.1-49.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.456.1-49.1-d",
+      "method": "principal-outer-space",
+      "representative": "2.0.456.1-49.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.456.1-81.1-a",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.456.1-81.1-b",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.456.1-81.1-e",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.456.1-81.1-f",
+      "method": "ordinary-S3",
+      "kernel_rank": 3
+    },
+    {
+      "label": "2.0.568.1-81.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.568.1-81.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.568.1-81.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.568.1-81.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.568.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.568.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.568.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.568.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.616.1-49.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.616.1-49.1-b",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.616.1-49.1-c",
+      "method": "principal-outer-space",
+      "representative": "2.0.616.1-49.1-b",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.616.1-49.1-f",
+      "method": "principal-outer-space",
+      "representative": "2.0.616.1-49.1-b",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.616.1-49.1-g",
+      "method": "principal-outer-space",
+      "representative": "2.0.616.1-49.1-b",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.651.1-81.1-c",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.651.1-81.1-d",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.651.1-81.1-e",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.651.1-81.1-f",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.903.1-81.1-a",
+      "method": "ordinary-S3",
+      "kernel_rank": 2
+    },
+    {
+      "label": "2.0.903.1-81.1-b",
+      "method": "ordinary-S3",
+      "kernel_rank": 2
+    },
+    {
+      "label": "2.0.903.1-81.1-c",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.903.1-81.1-d",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.903.1-81.1-g",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.903.1-81.1-h",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.903.1-81.1-i",
+      "method": "ordinary-S3",
+      "kernel_rank": 2
+    },
+    {
+      "label": "2.0.903.1-81.1-j",
+      "method": "ordinary-S3",
+      "kernel_rank": 2
+    },
+    {
+      "label": "2.0.915.1-81.1-b",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.915.1-81.1-c",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.915.1-81.1-d",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.915.1-81.1-e",
+      "method": "ordinary-S3",
+      "kernel_rank": 4
+    },
+    {
+      "label": "2.0.952.1-81.1-a",
+      "method": "candidate-only",
+      "reason": "exact modular elliptic model and all stored good signed traces, but global label comparison incomplete"
+    },
+    {
+      "label": "2.0.952.1-81.1-b",
+      "method": "candidate-only",
+      "reason": "exact modular elliptic model and all stored good signed traces, but global label comparison incomplete"
+    },
+    {
+      "label": "2.0.952.1-81.1-c",
+      "method": "candidate-only",
+      "reason": "exact modular elliptic model and all stored good signed traces, but global label comparison incomplete"
+    },
+    {
+      "label": "2.0.952.1-81.1-d",
+      "method": "candidate-only",
+      "reason": "exact modular elliptic model and all stored good signed traces, but global label comparison incomplete"
+    },
+    {
+      "label": "2.0.952.1-9.1-a",
+      "method": "principal-outer-space",
+      "representative": "2.0.952.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.952.1-9.1-b",
+      "method": "principal-outer-space",
+      "representative": "2.0.952.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.952.1-9.1-c",
+      "method": "principal-outer-space",
+      "representative": "2.0.952.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    },
+    {
+      "label": "2.0.952.1-9.1-d",
+      "method": "principal-outer-space",
+      "representative": "2.0.952.1-9.1-a",
+      "test_primes": [
+        1000003,
+        1000033
+      ]
+    }
+  ]
+}

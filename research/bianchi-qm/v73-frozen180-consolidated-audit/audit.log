@@ -1,0 +1,37 @@
+genuine v03/v04 + v54 control replay 2 3a006871fb4924c139c81eb165f38528c96655a0154183818565d5c4deda2e78
+genuine v47 8 0813fc03597548ae929f4ae45ab783c17357e5fba1584945d341c7f726aefdfd
+genuine v49 2 4694384dd75d4d45b79fc66aedbbb7a5338d9fa7ccee40e00e64708b29927691
+genuine v50 4 314548c26e0645f0dd5acaa93bea7caba3f0ca1cbc259b41dc2bb577a40777a1
+genuine v51 4 3890800530160b2e93ea35c4421b23517e845c7b74ebc1c01f9e383d24dd2484
+genuine v52 8 45d28b66b0742534d20cb2a6bd1cc2ac20ba228e1c2e77f5a459be5c97cbb383
+genuine v53 4 c2e19a4fd0bb5d18ed13e10ed7ae6436ae04ddfb039b2e0f6c30ce1245e1aca9
+genuine v54 4 f03cea9e3d6bff1652deee4cafc5b9c8eb6ae7a83a84902d5037f4091e87fd1a
+genuine v48 and v60 12 aa5060a5a1a2c46a1821bc245c83d0f160eb7edf5b5380949981f5b8cc1f4441
+rational-source v55 4 fe3c992ee6ee3468480fb335eac7bb38a6c8ca85a1d4ce27c9cc288bf5001c98
+rational-source v59 74 76360344f2c179e79405c1db90b9b54a2ff71333a614cec09936f36a0215f18e
+CM v57 20 11440b3e3d77e7ccf7eb1cad761e9a1c37368cbdea7374e5275ee1c4ef21949d
+coefficient-QM v60 2 179871906ce863bc06f013600cd818f491e109fdc9ac1fd8e24ee39805b7aa66
+coefficient-QM v61 4 7f71873a0cb5c19a588a02b009e07c61b7427c9e82700f7980abb0e716933f56
+coefficient-QM v62 8 4eeddfa2aa98dbe2a0056cce2acc88f10db96cd7684ba7c2a1009a7be23c081e
+coefficient-QM v63 4 974cc9393fe53f9e2bd9624f877d931bc2814bc2536a48ab9fb1dea65ce504fc
+coefficient-QM v64 2 4b30dbc14309004c5fdbaf0aca7cc810e89601dcc9a4617eff1efcdca9e3c0aa
+coefficient-QM v65 4 57ab926a25fe665b920bd83bc8d836290e8045fe77a9d6fce88c0bf60968f7ca
+coefficient-QM v66 2 9cd655da5ae14dfdfa4bfd8ef824231e64a062c2584f9b8b6b4615ed9489c0ae
+coefficient-QM v68 4 018975604313b2aebd386ad02cc269cd604c93c8b45641d3c454d0882fcf0e18
+coefficient-QM v72 4 109264b31dc43b489bb32be054c46b125c10ce2c25ebc02a31b8a8d03eee6ce2
+EXACT FROZEN UNION 180 1e756972daf115bae3b78b41d972155ca687f90c80f96cf809e5e44b1aad093d
+CM strict 20
+coefficient-QM strict 34
+genuine AHTW-preprint 8
+genuine published-dimension 8
+genuine strict 32
+rational-source candidate-only 4
+rational-source strict 74
+TOTAL {'strict': 160, 'published-dimension': 8, 'AHTW-preprint': 8, 'candidate-only': 4}
+PRIOR PROJECT CONTROLS ['2.0.2159.1-4.2-b', '2.0.2159.1-4.2-c']
+EXCLUSIONS 125 9adf919b47d684cae7825593c853f05800bb36e958e4011e08b1b9304ac97c86
+40 catalogue Euclidean cases, previously studied
+35 catalogue states all 35 twisted base change
+48 earlier field/level handled in v34–v45 or non-genuine; consult release label mapping
+2 v36 genuine QM6 model
+STATUS0 separate frozen prior-audit scope 71 7ca25aca85276153074bc5cb6c8bc15fe8fd3501cd9721088d2ca303d3f6eea5
