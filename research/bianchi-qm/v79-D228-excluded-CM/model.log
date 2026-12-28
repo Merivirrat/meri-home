@@ -1,0 +1,2 @@
+MODEL 1 B=16 rational conductor 27 conductor [9, 0; 0, 9] traces 101
+MODEL 2 B=-16 rational conductor 432 conductor [9, 0; 0, 9] traces 101

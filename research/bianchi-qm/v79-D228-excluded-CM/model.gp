@@ -1,0 +1,2 @@
+read("basic.gp");read("source-data.gp");
+{K=Kof(228);ck(bnfcertify(K),"K class certificate");N=idealhnf(K,9);for(i=1,2,Ec=ellinit([0,0,0,0,if(i==1,16,-16)]);E=ellinit(Ec,K);pv=primevec(K,#targets[i]);ck(ellglobalred(E)[1]==N,"exact conductor");for(j=1,#pv,ck(ellap(E,pv[j][5])==targets[i][j],"all stored traces"));print("MODEL ",i," B=",Ec.a6," rational conductor ",ellglobalred(Ec)[1]," conductor ",N," traces ",#pv))};

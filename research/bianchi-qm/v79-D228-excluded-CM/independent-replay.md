@@ -1,0 +1,3 @@
+# Independent replay
+
+A fresh retrieval of the pinned blob verified the Git SHA and both 101-value digests. The model, residual ray classification, independently constructed absolute residue field for each BNR object (including K and all three cubic roots), and S3 norm-kernel/test computations were replayed; all four logs matched exactly. The prior public v34 proof explicitly names a,b,e,f, not c,d; both new label manifests are among v46's excluded 125 rather than v78's retained 180. Thus this is a scope supplement and not a change to the already audited 180-label result. No claim of novelty for these classical CM curves.
