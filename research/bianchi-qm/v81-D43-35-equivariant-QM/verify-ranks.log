@@ -1,0 +1,42 @@
+2.0.43.1-121.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-121.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-256.1-c quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-256.1-d quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-256.1-e quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-256.1-f quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-529.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-529.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-961.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-961.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-1849.1-b quadratic 28 / 28 cubic 63 / 63 invariant 23 / 23 ordinary
+2.0.43.1-1936.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-1936.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-2209.1-a quadratic 28 / 28 cubic 61 / 63 invariant 23 / 23 invariant
+2.0.43.1-2209.3-a quadratic 28 / 28 cubic 61 / 63 invariant 23 / 23 invariant
+2.0.43.1-3481.1-a quadratic 28 / 28 cubic 61 / 63 invariant 23 / 23 invariant
+2.0.43.1-3481.3-a quadratic 28 / 28 cubic 61 / 63 invariant 23 / 23 invariant
+2.0.43.1-4096.1-d quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-4096.1-e quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-4096.1-f quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-4096.1-g quadratic 10 / 10 cubic 14 / 14 invariant 6 / 6 ordinary
+2.0.43.1-4489.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-4489.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-6241.1-a contraction 5
+2.0.43.1-6241.1-a quadratic 28 / 28 cubic 60 / 63 invariant 22 / 23 exterior
+2.0.43.1-6241.3-a contraction 5
+2.0.43.1-6241.3-a quadratic 28 / 28 cubic 60 / 63 invariant 22 / 23 exterior
+2.0.43.1-6889.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-6889.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-8464.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-8464.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-9801.1-a contraction 5
+2.0.43.1-9801.1-a quadratic 36 / 36 cubic 79 / 92 invariant 33 / 34 exterior
+2.0.43.1-9801.3-a contraction 5
+2.0.43.1-9801.3-a quadratic 36 / 36 cubic 79 / 92 invariant 33 / 34 exterior
+2.0.43.1-10609.1-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-10609.3-a quadratic 15 / 15 cubic 25 / 25 invariant 11 / 11 ordinary
+2.0.43.1-11449.1-a contraction 6
+2.0.43.1-11449.1-a quadratic 28 / 28 cubic 62 / 63 invariant 22 / 23 exterior
+2.0.43.1-11449.3-a contraction 6
+2.0.43.1-11449.3-a quadratic 28 / 28 cubic 62 / 63 invariant 22 / 23 exterior
+ALL 35 {'ordinary': 25, 'invariant': 4, 'exterior': 6}

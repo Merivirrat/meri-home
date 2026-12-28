@@ -1,0 +1,5 @@
+source-data.gp
+source-local.json
+rank-bits-local.log
+raw/
+root-*.log

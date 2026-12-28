@@ -1,0 +1,17 @@
+read("rays-lib.gp");read("source-data.gp");read("net-models.gp");read("twists.gp");
+K=Kof(43);ck(bnfcertify(K)&&K.no==1,"class");a=Mod(y,K.pol);w=2*a-1;pv=primevec(K,100);
+F=vector(2,k,sum(i=0,6,(Fs[k][i+1][1]+Fs[k][i+1][2]*w)*x^i));F[1]*=a-1;F[2]*=1+2*a;
+ct(k,d,P)={my(pi=nfbasistoalg(K,P[2]),nfm=nfmodprinit(K,P,'t),c=0,u=1,m=0,b=idealhnf(K,P)[1,2],G,v,red,pol,t);
+ if(k==1&&P.p==11,if(b==10,m=2,ck(b==0,"P11");c=7;u=pi;m=3));
+ if(k==2&&P.p==47,if(b==24,m=2,ck(b==22,"P47");c=32;u=pi;m=3));
+ ck(idealval(K,d,P)%2==0,"good twist parity");m+=idealval(K,d,P)/2;
+ G=subst(d*F[k],x,c+u*x)/pi^(2*m);v=vector(7,i,idealval(K,polcoef(G,i-1),P));red=sum(i=0,6,nfmodpr(K,polcoef(G,i),nfm)*x^i);
+ if(!(vecmin(v)==0&&poldegree(red)>=5&&poldegree(gcd(red,deriv(red)))==0),print("FAIL ",[k,P.p,b,pi,m,v,red]);error("good chart"));pol=hyperellcharpoly(red);t=-polcoef(pol,3)/2;ck(pol==(x^2-t*x+P.p^P.f)^2,"squared Euler");[t,red,pol,v]};
+T=vector(2,k,vector(#pv,i,if(pv[i][3]==2,0,ct(k,1,pv[i][5])[1])));
+print("BASE TRACES verified for both ",#pv);
+{for(k=1,2,for(p0=1,2,p=if(k==1,11,47);P=idealprimedec(K,p)[p0];print("AUXILIARY CHART ",[k,p,idealhnf(K,P),ct(k,1,P)]));P=idealprimedec(K,13)[1];c=ct(k,1,P)[1];ck(c%13!=0,"ord13");u=core(c^2-52);P=idealprimedec(K,17)[1];c=ct(k,1,P)[1];ck(c%17!=0,"ord17");v=core(c^2-68);ck(u!=v&&[u,v]==if(k==1,[-43,-19],[-3,-67]),"nonCM fields");print("ORDINARY FIELDS ",[k,u,v]))};
+{ck(#models==#data,"model count");for(i=1,#data,r=data[i];M=models[i];k=if(r[6]==6,1,2);ck(M[1]==r[2]&&M[2]==r[6],"model label");N=nK(K,r[4]);d=Mod(eval(M[3]),K.pol);nf=idealfactor(K,N);S=Set(concat(idealprimedec(K,2),nf[,1]~));df=idealfactor(K,d);
+for(j=1,matsize(df)[1],P=df[j,1];if(P.p!=2&&idealval(K,N,P)==0,ck(df[j,2]%2==0,"twist valuation outside S")));
+for(j=1,matsize(nf)[1],P=nf[j,1];if(P.p!=2,ck(nf[j,2]==2&&idealval(K,d,P)%2!=0,"odd bad conductor exponent2")));
+n=0;for(j=1,#pv,P=pv[j][5];if(P.p==2||idealval(K,N,P),next);ck(T[k][j]*(-1)^lsq(K,d,P)==r[5][j],"exact signed good trace");n++);
+print("MODEL ",r[2]," QM ",r[6]," delta=",lift(d)," good ",n," level ",N));};
