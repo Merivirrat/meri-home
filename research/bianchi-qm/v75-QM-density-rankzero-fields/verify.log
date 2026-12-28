@@ -1,0 +1,17 @@
+Exact genus-zero and one list [[6, 0], [10, 0], [14, 1], [15, 1], [21, 1], [22, 0], [33, 1], [34, 1], [46, 1]]
+Exact minimal splitting-prime hitting sets [(2, 3), (2, 5, 7, 11), (3, 5, 7, 11, 17, 23)]
+Exact Jacobian invariant isometry 14 scale 6
+Exact Jacobian invariant isometry 15 scale 12
+Exact Jacobian invariant isometry 21 scale 12
+Exact Jacobian invariant isometry 33 scale 12
+Exact Jacobian invariant isometry 34 scale 6
+Exact Jacobian invariant isometry 46 scale 6
+All six rational Jacobians rank zero by two-isogeny descent
+VERIFIED -87 class number 6 allowed genus-one discriminants [15]
+VERIFIED -159 class number 10 allowed genus-one discriminants [33]
+VERIFIED -231 class number 12 allowed genus-one discriminants [21, 33]
+VERIFIED -447 class number 14 allowed genus-one discriminants [15]
+VERIFIED -951 class number 26 allowed genus-one discriminants [33]
+VERIFIED -1167 class number 22 allowed genus-one discriminants [15, 33]
+VERIFIED -1959 class number 42 allowed genus-one discriminants [33]
+TOTAL 7
