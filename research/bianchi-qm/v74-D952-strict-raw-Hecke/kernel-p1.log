@@ -1,0 +1,2 @@
+Alternate pivot order kernel proportional exactly
+{"prime": 1000003, "raw_generators": 52123, "rows": 100162, "kernel_nonzero": true, "pivot": 52119, "matrix_sha256": "20fa5306dc0b58ff032500d565a663a7dc3c09830bc4b903666485e0274a8714", "kernel_sha256": "ae2a119b962b9c378103527a2838c6fd586ce7d1fbcddc5731910384416472a1"}

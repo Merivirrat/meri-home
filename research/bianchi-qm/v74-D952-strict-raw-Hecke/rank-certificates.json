@@ -1,0 +1,29 @@
+{
+  "moduli": [
+    {
+      "prime": 1000003,
+      "raw_generators": 52123,
+      "rows": 100162,
+      "kernel_nonzero": true,
+      "pivot": 52119,
+      "matrix_sha256": "20fa5306dc0b58ff032500d565a663a7dc3c09830bc4b903666485e0274a8714",
+      "kernel_sha256": "ae2a119b962b9c378103527a2838c6fd586ce7d1fbcddc5731910384416472a1",
+      "rank": 52122,
+      "nullity": 1
+    },
+    {
+      "prime": 1000033,
+      "raw_generators": 52123,
+      "rows": 100162,
+      "kernel_nonzero": true,
+      "pivot": 52119,
+      "matrix_sha256": "a0fad317c0d15b2be451f98465edd03dac9dd67e4126e2f7fbfd99fb9975b6eb",
+      "kernel_sha256": "a899094fff2eeb7e92421f2fb15118301fc90538b67a6e7dc8952c50f5fabf3f",
+      "rank": 52122,
+      "nullity": 1
+    }
+  ],
+  "identical_row_bodies": true,
+  "alternative_p1000003_kernel_sha256": "969df0c51d2b6dbe8c51e9918db8b23b5dff5c612586070e757278ac085967c1",
+  "alternative_kernel_proportional": true
+}

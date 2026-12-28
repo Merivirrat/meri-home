@@ -1,0 +1,55 @@
+rank 1000/52123 active nz 515694 pivot nnz 2 heap 104670
+rank 2000/52123 active nz 514767 pivot nnz 3 heap 107127
+rank 3000/52123 active nz 515720 pivot nnz 3 heap 110227
+rank 4000/52123 active nz 517430 pivot nnz 3 heap 114380
+rank 5000/52123 active nz 517489 pivot nnz 3 heap 116728
+rank 6000/52123 active nz 518743 pivot nnz 3 heap 119603
+rank 7000/52123 active nz 518685 pivot nnz 3 heap 121259
+rank 8000/52123 active nz 521149 pivot nnz 3 heap 126581
+rank 9000/52123 active nz 524414 pivot nnz 3 heap 132342
+rank 10000/52123 active nz 527249 pivot nnz 3 heap 137165
+rank 11000/52123 active nz 527773 pivot nnz 3 heap 139078
+rank 12000/52123 active nz 527911 pivot nnz 3 heap 141298
+rank 13000/52123 active nz 527486 pivot nnz 3 heap 142130
+rank 14000/52123 active nz 527568 pivot nnz 3 heap 144079
+rank 15000/52123 active nz 528239 pivot nnz 3 heap 146201
+rank 16000/52123 active nz 529952 pivot nnz 3 heap 150780
+rank 17000/52123 active nz 530937 pivot nnz 3 heap 153191
+rank 18000/52123 active nz 531666 pivot nnz 3 heap 155125
+rank 19000/52123 active nz 532175 pivot nnz 3 heap 156359
+rank 20000/52123 active nz 533496 pivot nnz 3 heap 159296
+rank 21000/52123 active nz 533481 pivot nnz 3 heap 159537
+rank 22000/52123 active nz 533211 pivot nnz 3 heap 159165
+rank 23000/52123 active nz 532770 pivot nnz 3 heap 159461
+rank 24000/52123 active nz 532757 pivot nnz 3 heap 158726
+rank 25000/52123 active nz 532742 pivot nnz 3 heap 158090
+rank 26000/52123 active nz 532286 pivot nnz 3 heap 157525
+rank 27000/52123 active nz 532383 pivot nnz 3 heap 157048
+rank 28000/52123 active nz 531981 pivot nnz 3 heap 154002
+rank 29000/52123 active nz 536772 pivot nnz 3 heap 162656
+rank 30000/52123 active nz 541632 pivot nnz 3 heap 173320
+rank 31000/52123 active nz 549347 pivot nnz 4 heap 179494
+rank 32000/52123 active nz 561262 pivot nnz 4 heap 186454
+rank 33000/52123 active nz 568204 pivot nnz 4 heap 190079
+rank 34000/52123 active nz 575566 pivot nnz 4 heap 193775
+rank 35000/52123 active nz 582452 pivot nnz 4 heap 198921
+rank 36000/52123 active nz 589615 pivot nnz 4 heap 204408
+rank 37000/52123 active nz 597340 pivot nnz 4 heap 205666
+rank 38000/52123 active nz 603761 pivot nnz 4 heap 201466
+rank 39000/52123 active nz 609036 pivot nnz 4 heap 210055
+rank 40000/52123 active nz 635833 pivot nnz 5 heap 220827
+rank 41000/52123 active nz 658673 pivot nnz 5 heap 229752
+rank 42000/52123 active nz 694913 pivot nnz 6 heap 237675
+rank 43000/52123 active nz 740260 pivot nnz 6 heap 246473
+rank 44000/52123 active nz 815652 pivot nnz 7 heap 261970
+rank 45000/52123 active nz 938053 pivot nnz 8 heap 278857
+rank 46000/52123 active nz 1155214 pivot nnz 10 heap 317569
+rank 47000/52123 active nz 1607442 pivot nnz 13 heap 363226
+DENSE stage 9000 x 4500 rank 4435
+DENSE remaining equations 271 x 65
+DENSE stage 130 x 65 rank 54
+DENSE remaining equations 25 x 11
+DENSE stage 22 x 11 rank 10
+DENSE remaining equations 0 x 1
+FINAL rank 52122 nullity 1
+Verified exact modular kernel p=1000003 cols=52123 rows=100162 rank=52122 nullity=1

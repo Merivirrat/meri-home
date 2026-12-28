@@ -1,0 +1,105 @@
+--- a/code/face_relations.cc
++++ b/code/face_relations.cc
+@@ -10,6 +10,13 @@
+ #include "homspace.h"
+ #include "face_relations.h"
+ #include <assert.h>
++#include <fstream>
++#include <cstdlib>
++
++// Optional target equations, integral before reduction.
++std::vector<matop> precut_ops;
++std::vector<long> precut_eigs;
++std::string precut_path;
+ 
+ #ifdef USE_CRT
+ int liftmats_chinese(const smat& m1, scalar pr1, const smat& m2, scalar pr2, smat& m, scalar& dd);
+@@ -39,6 +46,8 @@
+     cout<<"final bound on #relations = "<<maxnumrel<<endl;
+ 
+   ngens = ER->ngens;
++  int stride=std::max(1,std::atoi(std::getenv("PRECUT_STRIDE")?std::getenv("PRECUT_STRIDE"):"1"));
++  maxnumrel += ((ngens+stride-1)/stride)*precut_ops.size();
+   numrel = 0;
+   hmod = 0;
+ 
+@@ -51,6 +60,57 @@
+ #endif
+ 
+   make_relations();
++  // All actual dual eigenfunctionals annihilate these raw edge relations.
++  if(!precut_ops.empty()) {
++    if(precut_ops.size()!=precut_eigs.size()) throw std::runtime_error("precut size");
++    auto append = [&](svec& row, const RatQuad& r, int sg) {
++      Quad a=r.num(), b=r.den(), c=Quad::zero, d=Quad::one;
++      auto add = [&](int t,int ss) {
++        int i=ER->coords(ER->P1->index(c,d),t);
++        if(i) row.add_mod_p(abs(i),scalar(ss*(i>0?1:-1)),characteristic);
++      };
++      add(0,sg);
++      while(!b.is_zero()) {
++        int t=0;
++        Quad::SD.pseudo_euclidean_step(a,b,t,c,d);
++        if(t>=0) add(Quad::SD.a_inv[t],sg);
++        else { add(t,-sg); break; }
++      }
++    };
++    std::cout<<"PRECUT raw edge generators "<<ngens<<" geometric face rows "<<numrel<<" stride "<<stride<<std::endl;
++    for(size_t k=0;k<precut_ops.size();++k) {
++      int old=numrel;
++      for(int j=1;j<=ngens;j+=stride) {
++        auto st=ER->symbol_number_and_type(ER->gen(j));
++        mat22 U(ER->P1->lift_to_SL2(st.first));
++        RatQuad a(st.second>=0?Quad::SD.alist[st.second]:Quad::SD.slist[-st.second]);
++        modsym edge(U(a),U.image_oo());
++        svec row(ngens);
++        for(const auto& M:precut_ops[k].mats) {
++          append(row,M(edge.beta()),1); append(row,M(edge.alpha()),-1);
++        }
++        row.add_mod_p(j,scalar(-precut_eigs[k]),characteristic);
++        if(!trivial(row)) {
++          ++numrel;
++          if(numrel>maxnumrel) throw std::runtime_error("precut row bound");
++          relmat.setrow(numrel,row);
++        }
++      }
++      std::cout<<"PRECUT op "<<precut_ops[k].name()<<" eigen "<<precut_eigs[k]<<" nonzero rows "<<numrel-old<<std::endl;
++    }
++    if(!precut_path.empty()) {
++      std::ofstream out(precut_path);
++      out<<characteristic<<" "<<ngens<<" "<<numrel<<"\n";
++      for(int i=1;i<=numrel;++i) {
++        auto r=relmat.row(i);
++        out<<r.size();
++        for(const auto& z:r) out<<" "<<z.first<<" "<<xmod(z.second,characteristic);
++        out<<"\n";
++      }
++    }
++    std::cout<<"PRECUT sparse kernel input "<<numrel<<" x "<<ngens<<std::endl;
++    if(std::getenv("PRECUT_EXPORT_ONLY")) std::exit(0);
++  }
+ 
+   if(verbose)
+     {
+@@ -60,6 +120,7 @@
+     }
+ 
+   solve_relations();
++  if(!precut_ops.empty())std::cout<<"PRECUT exact kernel dimension "<<rk<<" denom "<<denom<<" hmod "<<hmod<<std::endl;
+ 
+   if (verbose)
+     {
+@@ -820,6 +881,13 @@
+        cout << "denom = "<<d1 << endl;
+      }
+    rk = sp.ncols();
++   if(!precut_ops.empty()&&!precut_path.empty()) {
++     std::ofstream out(precut_path+".kernel");
++     out<<characteristic<<" "<<ngens<<" "<<rk<<"\n";
++     for(int j=1;j<=rk;j++) out<<pivs[j]<<" ";out<<"\n";
++     for(int i=1;i<=ngens;i++) {auto row=sp.row(i);out<<row.size();
++       for(const auto& z:row) out<<" "<<z.first<<" "<<xmod(z.second,characteristic);out<<"\n";}
++   }
+    coord.init(ngens,rk); // 0'th is unused
+    for(int i=1; i<=ngens; i++)
+      coord.setrow(i,sp.row(i).as_vec());
