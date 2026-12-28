@@ -1,0 +1,12 @@
+read("rays-lib.gp");read("source-data.gp");
+Lbasis(K,S)={my(su=bnfsunit(K,S),G=concat([K.tu[2]],concat(K.fu,su[1])),C=su[5],M,B,v,J,pr);
+ if(#C.cyc,M=Mat(vector(#S,j,bnfisprincipal(K,S[j],0)));for(i=1,#C.cyc,if(C.cyc[i]%2==0,J=idealpow(K,C.gen[i],C.cyc[i]);v=bnfisprincipal(K,J,0);B=matsolvemod(M,K.cyc~,-v);ck(type(B)=="t_COL","S class relation");for(j=1,#S,J=idealmul(K,J,idealpow(K,S[j],B[j])));pr=bnfisprincipal(K,J);ck(pr[1]==0*pr[1],"principal relation");G=concat(G,[nfbasistoalg(K,pr[2])]))));
+ ck(#G==K.sign[1]+K.sign[2]+#S+sum(i=1,#C.cyc,C.cyc[i]%2==0),"L(S,2) dimension");G};
+mon(v)=my(w=List(),n=#v);for(m=1,2^n-1,if(hammingweight(m)<=3,listput(w,prod(k=1,n,if(bittest(m,k-1),v[k],1)))));Vec(w);
+D=1767;K=Kof(D);ck(bnfcertify(K),"K cert");exRows=[[[157,45,10,"none",1],[173,44,-10,"2.1",-1],[197,88,40,"11.1",-2],[241,49,-36,"13.1",2]]];
+getP(q,b)={my(p=if(isprime(q),q,sqrtint(q)));select(P->P.p^P.f==q&&idealhnf(K,P)[1,2]==b,idealprimedec(K,p))[1]};
+{for(ii=1,#data,r=data[ii];N=nK(K,r[4]);pv=primevec(K,#r[5]);S0=Set(concat(idealprimedec(K,2),idealfactor(K,N)[,1]~));G=Kbasis(K,S0);sg=sgn(K,G,N,pv,r[5]);cy=raycandidates(K,K,Mod(y,K.pol),0,N,pv,r[5]);
+ck(sg[1]==0&&#cy[3]==0&&#sg[4]==15,"even residual traces ray setup");for(k=1,#sg[4],md=Mof(K,sg[4][k]);rc=raycandidates(K,md[1],md[2],md[3],N,pv,r[5]);ck(#rc[3]==0,"no S3 cubic");print("EXCLUDED S3 ",[sg[4][k],md[1].pol,rc[2]])); L=K;am=Mod(y,K.pol);S=S0;
+n=#G;ck(n==4,"squareclass dimension");d=n+binomial(n,2)+binomial(n,3);print("RESIDUAL ",[r[2],L.pol,L.disc,L.clgp,G,am]);rows=List();rk=0;
+for(i=1,#pv,P=pv[i][5];if(P.p==2||idealval(K,N,P),next);PP=if(D==1767,[P],over(K,P,L,am));ck(#PP==1||#PP==3,"residual relative prime count");if(D!=1767,ck((#PP==1)==(r[5][i]%2!=0),"cubic field exact parity under chosen embedding"));for(k=1,#PP,p=PP[k];v=vector(n,h,Mod(lsq(L,Mod(lift(G[h]),L.pol),p),2));listput(rows,mon(v));rk1=matrank(rowmat(Vec(rows),d));if(rk1>rk,print("ROW ",[P.p,idealhnf(K,P)[1,2],p.f/P.f,lift(v),rk1]);rk=rk1)));print("STORED RANK ",rk,"/",d);
+ee=exRows[if(r[3]=="9.1",1,2)];for(i=1,#ee,P=getP(ee[i][1],ee[i][2]);ck(idealval(K,N,P)==0,"good extra");PP=if(D==1767,[P],over(K,P,L,am));for(k=1,#PP,p=PP[k];v=vector(n,h,Mod(lsq(L,Mod(lift(G[h]),L.pol),p),2));listput(rows,mon(v));rk1=matrank(rowmat(Vec(rows),d));if(rk1>rk,print("EXTRA ROW ",[P.p,idealhnf(K,P)[1,2],p.f/P.f,lift(v),rk1]);rk=rk1)));ck(rk==d,"full Livne rank");print("FULL LIVNE ",r[2]," ",rk,"/",d));}
