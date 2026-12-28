@@ -1,0 +1,10 @@
+FIELD x^6 - 4*x^4 - 6*x^3 + 57*x^2 - 94*x + 62 rel disc norm 1
+PARITY 2.0.212.1-9.1-a emb 0 count 98 mismatches 0
+PARITY 2.0.212.1-9.1-a emb 1 count 98 mismatches 0
+PARITY 2.0.212.1-9.1-b emb 0 count 98 mismatches 0
+PARITY 2.0.212.1-9.1-b emb 1 count 98 mismatches 0
+PARITY 2.0.212.1-9.3-a emb 0 count 98 mismatches 0
+PARITY 2.0.212.1-9.3-a emb 1 count 98 mismatches 0
+PARITY 2.0.212.1-9.3-b emb 0 count 98 mismatches 0
+PARITY 2.0.212.1-9.3-b emb 1 count 98 mismatches 0
+AUDIT PASSED

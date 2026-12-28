@@ -1,0 +1,10 @@
+FIELD x^6 - 2*x^5 + 7*x^4 + 18*x^3 + 114*x^2 + 72*x + 144 rel disc norm 1
+PARITY 2.0.516.1-64.1-b emb 0 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-b emb 1 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-c emb 0 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-c emb 1 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-d emb 0 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-d emb 1 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-e emb 0 count 24 mismatches 0
+PARITY 2.0.516.1-64.1-e emb 1 count 24 mismatches 0
+AUDIT PASSED

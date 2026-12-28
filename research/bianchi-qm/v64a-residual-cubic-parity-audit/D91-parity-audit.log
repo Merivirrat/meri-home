@@ -1,0 +1,6 @@
+FIELD x^6 - 3*x^5 + 14*x^4 - 23*x^3 + 44*x^2 - 33*x + 9 rel disc norm 16
+PARITY 2.0.91.1-784.1-b emb 0 count 98 mismatches 0
+PARITY 2.0.91.1-784.1-b emb 1 count 98 mismatches 0
+PARITY 2.0.91.1-784.1-c emb 0 count 98 mismatches 0
+PARITY 2.0.91.1-784.1-c emb 1 count 98 mismatches 0
+AUDIT PASSED

@@ -1,0 +1,6 @@
+FIELD x^6 - 60*x^4 + 900*x^2 + 4748 rel disc norm 16
+PARITY 2.0.1187.1-9.1-a emb 0 count 23 mismatches 0
+PARITY 2.0.1187.1-9.1-a emb 1 count 23 mismatches 0
+PARITY 2.0.1187.1-9.3-a emb 0 count 23 mismatches 0
+PARITY 2.0.1187.1-9.3-a emb 1 count 23 mismatches 0
+AUDIT PASSED
