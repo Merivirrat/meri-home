@@ -1,0 +1,10 @@
+source-data.gp
+input32.log
+input64.log
+*.in
+*.rows
+*.rows.pre
+*.kernel
+raw/
+root-*.log
+root-*.json

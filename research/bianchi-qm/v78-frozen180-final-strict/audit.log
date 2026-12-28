@@ -1,0 +1,7 @@
+SUPPLEMENT v74 d952 4 candidate-only -> strict
+SUPPLEMENT v76 d915 8 published-dimension -> strict
+SUPPLEMENT v77 d959 8 AHTW-preprint -> strict
+FINAL 180 strict; two previous-project controls, 178 other frozen labels
+BRANCHES {'CM': 20, 'genuine': 48, 'coefficient-QM': 34, 'rational-source': 78}
+SCOPE SHA256 1e756972daf115bae3b78b41d972155ca687f90c80f96cf809e5e44b1aad093d
+EXCLUSIONS 125 and separate status0 71

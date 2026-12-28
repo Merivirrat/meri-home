@@ -1,0 +1,1 @@
+read("source-data.gp");read("basic.gp");r=select(r->r[2]=="2.0.959.1-32.2-c",data)[1];K=Kof(959);pv=primevec(K,#r[5]);print("959 32 2 1000003 ",#pv);for(j=1,#pv,print(pv[j][1]," ",idealhnf(K,pv[j][5])[1,2]," ",r[5][j]));

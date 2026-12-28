@@ -1,0 +1,20 @@
+--- a/code/homspace.cc
++++ b/code/homspace.cc
+@@ -3,6 +3,7 @@
+ #include "cusp.h"
+ #include "homspace.h"
+ #include <assert.h>
++extern std::vector<matop> precut_ops;
+ 
+ homspace::homspace(const Qideal& I, scalar mod, int hp, int verb, scalar ch)
+   :verbose(verb), plusflag(hp), N(I), P1(I), characteristic(ch), modulus(mod), hmod(0),
+@@ -36,7 +37,8 @@
+ 
+   make_freemods();
+ 
+-  kernel_delta();
++  if(precut_ops.empty()) kernel_delta();
++  else{ncusps=0;cuspidal_dimension=-1;denom2=1;denom3=1;}
+ 
+   if(verbose)
+     {

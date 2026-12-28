@@ -1,0 +1,9 @@
+# Independent arithmetic and rank replay
+
+The pinned public source blob was independently retrieved and its Git SHA and all eight source-row trace digests verified. Separate GP model, exact conductor and signed trace, group conjugation/genus, and both representative input replays exactly matched the release logs.
+
+Both raw matrices at each level were independently hashed and their row bodies matched across the two prime headers. The all-row outer-basis verifier and projected rank/minor verifier were re-executed at both primes, matching all four published certificate records. In particular the projected dimensions are 246→115→14→7→1 (32.2) and 209→101→14→8→4→4→4→4→4→1 (64.1).
+
+A separate build of each hybrid rank solver was run on the p=1000003 raw input with altered dense sample seed 331, independently obtaining the full ranks. At level32 the dense sample ranks were 6161 and 93 after 82430 sparse pivots, giving rank 88684/nullity246; at level64 the dense sample ranks were 7797, 928 and 66 after 109894 sparse pivots, giving rank118685/nullity209. Both normalized kernel files were byte-identical to the original. This verifies the rank lower bound at one prime independently of the original sample choice; both moduli's complete raw and projected kernel/rank certificates were separately checked. This is independent arithmetic and rank replay of exported matrices, not a second implementation of the geometric Hecke correspondence.
+
+The final frozen 180-label ledger independently verifies exact source metadata and all20 status upgrades. All 180 labels now have strict global comparisons; no candidate-only, published-dimension or AHTW-place-preprint dependencies remain in this precisely frozen scope. No assertion of global priority or complete generalized Eichler–Shimura is made.
