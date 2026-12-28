@@ -1,0 +1,10 @@
+# Mathematical review of the standalone criterion
+
+The proof was separately checked, including the following points on which the refinement depends:
+
+* The finite reduction of the pair algebra is a 2-group image, even if the integral order is not saturated in the ambient matrix product. The saturation argument bounds the kernel ideal by a nilpotent ideal. Cayley–Hamilton gives square one on the exact test Frobenius elements, hence the nonquadratic hypothesis kills the Frattini quotient obstruction.
+* The normalized trace functional is well-defined on the pair algebra modulo its uniformizer; it is nonzero if the characters differ, since the group elements span the order. The conjugation action preserves both the trace difference and all degree filtrations.
+* The complementary-monomial argument gives an injection of the square-zero algebra if its top product survives. Rank at most eight rules out degree four; a nonzero cubic discrepancy forces the entire algebra to be the eight-dimensional three-generator square-zero algebra. Its maximal ideal filtration identifies the highest cubic with a wedge of three linear forms.
+* Invariance is linear and remains so after changing the coefficient field. In characteristic two the associated graded Boolean polynomial filtration is exterior; odd-order averaging is exact and the invariant orbit-row rank criterion follows by the perfect invariant pairing. The formula for C3 eigenvalue multiplicities and the optional support constraint were checked.
+
+The toy example was also recomputed in an independent implementation of F2 row elimination: 26 zero-locus elements, full quadratic rank 15, cubic rank 24 of 25, projected invariant rank 8 of 9; the sole missing invariant polynomial has top t∧(x∧y+u∧v) of contraction rank five. The included Python replay exactly matches its log. A targeted literature search found related ordinary Livné and higher-degree refinements, including the primary Dieulefait–Pacetti–Schütt paper (DOI 10.4171/DM/386), but did not identify the combined criterion stated here; this is not an exhaustive global-priority audit.
