@@ -1,0 +1,5 @@
+{"discriminant": -19, "columns": ["Y", "all squarefree ideals prime to 6", "allowed"], "rows": [[100, 42, 26], [1000, 416, 246], [10000, 4103, 2294], [100000, 41056, 21799], [200000, 82087, 42981]]}
+{"discriminant": -107, "columns": ["Y", "all squarefree ideals prime to 6", "allowed"], "rows": [[100, 29, 21], [1000, 287, 168], [10000, 2882, 1653], [100000, 28894, 15633], [200000, 57773, 30961]]}
+{"discriminant": -356, "columns": ["Y", "all squarefree ideals prime to 6", "allowed"], "rows": [[100, 40, 34], [1000, 387, 290], [10000, 3847, 2638], [100000, 38371, 25188], [200000, 76809, 49620]]}
+{"discriminant": -4, "columns": ["Y", "all squarefree ideals prime to 6", "allowed"], "rows": [[100, 33, 33], [1000, 312, 312], [10000, 3133, 3133], [100000, 31282, 31282], [200000, 62536, 62536]]}
+{"discriminant": -3, "columns": ["Y", "all squarefree ideals prime to 6", "allowed"], "rows": [[100, 29, 29], [1000, 282, 282], [10000, 2831, 2831], [100000, 28224, 28224], [200000, 56434, 56434]]}
