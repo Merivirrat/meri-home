@@ -1,0 +1,1 @@
+forstep(sg=-1,1,2,F=(x+sg*2)*(25*(x^3-3*x)-58);a=polcoef(F,4);b=polcoef(F,3);c=polcoef(F,2);d=polcoef(F,1);e=polcoef(F,0);ii=12*a*e-3*b*d+c^2;jj=72*a*c*e+9*b*c*d-27*a*d^2-27*b*b*e-2*c^3;E=ellminimalmodel(ellinit([-27*ii,-27*jj]));print(F," ",E[1..5]," cond ",ellglobalred(E)[1]," rank ",ellrank(E)," tors ",elltors(E)));
