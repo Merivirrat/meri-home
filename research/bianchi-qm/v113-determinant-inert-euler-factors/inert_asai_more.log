@@ -1,0 +1,9 @@
+p 13 a_p2 11 untwisted t 11 t2 121 target W t2 121 e2 0
+p13 S3 148 trace3 -4246 expected -4246 e3 -1859
+p13 full untwisted polynomial (Asai plus) (T - 13)*(T + 13)*(T**2 - 11*T + 169)
+inert p 41 b 2 a_p2 -20 untwisted trace -20 trace2 400 trace3 92860 twist sign 1 Asai+ trace match True squared match True third match True
+inert p 59 b 4 a_p2 16 untwisted trace 16 trace2 256 trace3 -162992 twist sign 1 Asai+ trace match True squared match True third match True
+inert p 97 b 50 a_p2 -124 untwisted trace -124 trace2 15376 trace3 None twist sign 1 Asai+ trace match True squared match True third match True
+inert p 107 b 64 a_p2 -194 untwisted trace -194 trace2 37636 trace3 None twist sign 1 Asai+ trace match True squared match True third match True
+inert p 113 b 75 a_p2 -70 untwisted trace 70 trace2 4900 trace3 None twist sign -1 Asai+ trace match True squared match True third match True
+inert p 127 b 59 a_p2 -148 untwisted trace -148 trace2 21904 trace3 None twist sign 1 Asai+ trace match True squared match True third match True

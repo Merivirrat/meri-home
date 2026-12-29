@@ -1,0 +1,5 @@
+ordered 20-minor product identity: PASS
+cross product: -113*k**2/128 + 183*k/64 - 243/256
+square witness: 3*k**2/2128 - 113*k/532 + 1275/2128
+six slopes product = 1/4: PASS
+determinant class = -19
