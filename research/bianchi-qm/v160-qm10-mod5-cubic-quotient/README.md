@@ -146,3 +146,21 @@ field extraction and low-genus quotient equations belong to
 the existing inverse framework, not a general occurrence proof.
 No worldwide priority claim. The theoretical arithmetic lift
 was independently audited.
+
+## 4. Complete rational points of the untwisted quotient over Q
+
+A small exact consequence of the rank-zero factorization is a full
+point determination over Q, not a determination over k or its twists.
+The two factors both have rank zero, so J(Q) is finite. At the good
+primes 7 and 11, rational_points.gp gives #J(F7)=36, #J(F11)=135,
+and #C(F7)=4. In particular J(Q) has no 7-primary torsion, because
+such torsion injects at the distinct good prime 11 and 7 does not
+divide 135. Reduction therefore injects J(Q) into J(F7).
+Use the rational point (0,5) for the Abel–Jacobi map; the
+resulting injection on Q-points and reduction bounds their number
+by #C(F7)=4. There are already four visible distinct rational
+points, (0,±5) and the two points at infinity (leading coefficient
+25 is a nonzero square). Thus these are exactly all rational
+points of the displayed untwisted genus-two model over Q.
+No statement of completeness over k=Q(zeta_15), or on any
+twisted inverse curve over a number field, follows from this.
