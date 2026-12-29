@@ -1,0 +1,4 @@
+axis signs [-1, 1] 15 12
+normalized T determinant sign 1
+S1,S2 0 3174 t1,t2 0 2116 Euler (x - 23)**2*(x + 23)**2
+normalized cyclotomic factors orders [1, 2]

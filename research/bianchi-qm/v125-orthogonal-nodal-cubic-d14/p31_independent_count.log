@@ -1,0 +1,7 @@
+direct norm-character count S1,S2 (8, -9, 1) (-1174, -5, 1) 0 -1178
+independent normalization signs 1 -1 squareconstants 7 11
+det,T1,T2,P 1 0 -3100 x**4 + 1550*x**2 + 923521
+gcd cyclotomic [(1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (8, 0), (10, 0), (12, 0)]
+square root degree 9 gcd degree 0
+square root degree 8 gcd degree 0
+p31 exact geometry: nodes opposite, simple 9 branch points each, shared vertex t= [6] offbranch intersections 8 ratio² nonsquare 6
