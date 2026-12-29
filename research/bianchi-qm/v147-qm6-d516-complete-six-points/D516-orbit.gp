@@ -1,0 +1,20 @@
+K=y^2+129;w=Mod(y,K);jg=256/729;v0=16/27;F=x^4+2*jg*x-jg;
+a0=4/9;G=(x^3+4/9*x^2+16/81*x+64/81);
+if(F!=(x-a0)*G,error("factor"));
+disc=poldisc(G);if(!issquare(disc/(-129),&sc),error("disc ratio"));if(sc^2!=disc/(-129),error("disc"));
+gg=Mod(x,G);rs0=Mod(x,F);
+rot(s)={
+ my(q=lift((-4/9-gg+s*sc*w/subst(deriv(G),x,gg))/2),r,b,c,d,u,b1,c1,d1,lam,vh);
+ r=q+G*(a0-subst(q,x,a0))/subst(G,x,a0);
+ if(subst(G,x,r)%G,error("not root"));if(subst(F,x,r)%F,error("not quartic root"));
+ b=polcoef(r,1,x);c=polcoef(r,2,x);d=polcoef(r,3,x);if(polcoef(r,0,x)!=3*jg*d/2,error("trace0 basis"));
+ u=c/d;b1=4*u^2+3*jg;c1=4*u*(3*u-2);d1=4*(3*u-2);lam=d1/d;if([b1,c1,d1]!=lam*[b,c,d],error("conic param"));
+ vh=lam^2*v0;
+ print("orbit t=",u," v=",vh);
+ return([u,vh]);
+};
+b0=4*(2/3)^2+3*jg; pts=concat([[2/3,b0^2*v0]],[rot(1),rot(-1)]);
+print("orbit pts ",pts);
+p=23;ww=3;
+modv(t,root)=lift(Mod(subst(lift(t),y,root),p));
+for(i=1,3,for(s=-1,1,if(s==0,next);uu=pts[i][1];vv=pts[i][2]*s;print("p23 orbit ",i," sign ",s," plus ",[modv(uu,ww),modv(vv,ww)]," minus ",[modv(uu,-ww),modv(vv,-ww)])));

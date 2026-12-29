@@ -1,0 +1,4 @@
+(1, 5, 2) offset 6 log vector [15, 7, 21] coefficients (17, 15)
+(1, 5, 21) offset 6 log vector [8, 16, 2] coefficients (6, 8)
+(1, 16, 2) offset 7 log vector [7, 0, 7] coefficients (1, 22)
+(1, 16, 21) offset 7 log vector [16, 0, 16] coefficients (22, 1)
