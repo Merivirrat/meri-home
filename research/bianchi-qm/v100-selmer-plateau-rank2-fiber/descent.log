@@ -1,0 +1,20 @@
+basis [('-1', -1, -1), ('u1', a**2 + a - 1, -1), ('u2', 2*a + 9, -1), ('p20', 3 - a, 2), ('p21', -a**2/2 - a/2 + 8, 2), ('p22', a**2/2 + 3*a/2 - 1, 2), ('p110', 2*a - 1, -11), ('p111', a**2 + a - 11, -11), ('p112', -a**2 - 3*a + 7, -11), ('p43', a**2 - 5*a + 3, -43)]
+unit signs [(1, 1, 1), (0, 1, 0), (1, 0, 0)] theta real [-189690416984941788033446399/627639427998628049117584, 25446720215435231837858714727/44288650879370316304023616, 26522225530178911083223893239/145197523323042642752340544]
+p 2 roots [2521902, 2743220, 3123485] precision 22 local Kummer image {(0, 0, 0, 0, 0, 0, 0, 0, 0): None, (0, False, False, 1, True, False, 1, True, False): Fraction(0, 1), (0, False, False, 0, False, True, 0, False, True): Fraction(-3, 4), (0, False, False, 0, True, False, 0, True, False): Fraction(7, 1), (0, False, False, 1, False, False, 1, False, False): Fraction(8, 1), (0, False, False, 0, True, True, 0, True, True): Fraction(11, 1), (0, False, False, 1, True, True, 1, True, True): Fraction(24, 1), (0, False, False, 1, False, True, 1, False, True): Fraction(-24, 1)}
+p 11 roots [1237542986732062820145914, 1652560590100589040501679, 6959629098974959234064247] precision 24 local Kummer image {(0, 0, 0, 0, 0, 0): None, (1, True, 0, True, 1, False): Fraction(0, 1), (0, True, 0, False, 0, True): Fraction(2, 1), (1, False, 0, True, 1, True): Fraction(44, 1)}
+Selmer upper class 0 []
+Selmer upper class 29 ['-1', 'u2', 'p20', 'p21']
+Selmer upper class 198 ['u1', 'u2', 'p110', 'p111']
+Selmer upper class 219 ['-1', 'u1', 'p20', 'p21', 'p110', 'p111']
+upper Selmer order 4
+integer points [(Fraction(-264, 1), Fraction(3784, 1)), (Fraction(-168, 1), Fraction(5912, 1)), (Fraction(0, 1), Fraction(5632, 1)), (Fraction(96, 1), Fraction(4064, 1)), (Fraction(576, 1), Fraction(704, 1)), (Fraction(768, 1), Fraction(11008, 1))]
+P (Fraction(576, 1), Fraction(704, 1)) local classes [(0, False, False, 0, False, False, 0, False, False), (0, False, 0, False, 0, False)]
+P (Fraction(0, 1), Fraction(5632, 1)) local classes [(0, False, False, 1, True, False, 1, True, False), (1, True, 0, True, 1, False)]
+integer -264 3784 classes [(0, False, False, 1, True, False, 1, True, False), (1, True, 0, True, 1, False)]
+integer -168 5912 classes [(0, False, False, 1, True, True, 1, True, True), (0, True, 0, False, 0, True)]
+integer 0 5632 classes [(0, False, False, 1, True, False, 1, True, False), (1, True, 0, True, 1, False)]
+integer 96 4064 classes [(0, False, False, 1, True, True, 1, True, True), (0, True, 0, False, 0, True)]
+integer 576 704 classes [(0, False, False, 0, False, False, 0, False, False), (0, False, 0, False, 0, False)]
+integer 768 11008 classes [(0, False, False, 0, False, False, 0, False, False), (0, False, 0, False, 0, False)]
+rank=2, Selmer order=4, Sha[2]=0; quotient B1 by both point classes=0
+seed=2*P0
