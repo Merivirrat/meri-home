@@ -1,0 +1,21 @@
+verified 7 9.1 a 100
+verified 8 9.1 b 100
+verified 9 16.1 a 100
+verified 10 16.1 b 100
+verified 11 16.5 a 100
+verified 12 16.5 b 100
+source Git SHA 8dc1233924182a35514c085d99fd8fa619f8307f
+row7.log: byte-identical
+row8.log: byte-identical
+row9.log: byte-identical
+row10.log: byte-identical
+row11.log: byte-identical
+row12.log: byte-identical
+all1.log: byte-identical
+all2.log: byte-identical
+separate.log: byte-identical
+exact_inverse.log: byte-identical
+field_replay.log: byte-identical
+field_audit.log: byte-identical
+twist2row7.log: byte-identical
+invariants.log: byte-identical

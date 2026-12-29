@@ -1,0 +1,38 @@
+base class [4] S class trivial
+SOURCE SIGN rank 6 rows 138 solution [1, 1, 1, 0, 0, 0]~
+sign pivot [11, 4, 1, 2, -21] [0, 1, 0, 0, 1, 1] bit 1
+sign pivot [13, 2, 1, 1, 3] [0, 0, 1, 1, 0, 0] bit 1
+sign pivot [13, 10, 1, 1, 3] [0, 0, 1, 1, 1, 1] bit 1
+sign pivot [17, 7, 1, 2, -18] [0, 0, 1, 0, 0, 0] bit 1
+sign pivot [19, 5, 1, 1, 6] [1, 0, 0, 1, 1, 1] bit 1
+sign pivot [19, 13, 1, 1, 6] [1, 1, 1, 1, 0, 1] bit 1
+d Mod(-233/240*y^3 - 22/15*y^2 + 97/15*y - 1785/16, y^4 - y^3 + 16*y^2 + 15*y + 225)
+M x^8 + 7*x^6 + 52*x^4 - 21*x^2 + 9 certified 1
+M class [2] S class trivial
+anti [10, 4] [1, 2, 0, 2; 1, 0, 0, 0; 0, 1, 0, 0; 0, 0, 0, 0; 0, 0, 0, 0; 0, 0, 0, 0; 0, 0, 2, 0; 0, 0, 0, 2; 0, 0, 1, 0; 0, 0, 0, 1]
+SOURCE SPLIT 100 rank 0 kernel [1, 0, 0, 0; 0, 1, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1]
+SOURCE NONSPLIT 76
+exhaustive lines 40 planes 130
+candidate lines 0 planes 5
+plane [0, 0; 0, 1; 1, 0; 1, 0]
+plane [0, 1; 0, 1; 1, 0; 1, 2]
+plane [0, 1; 1, 0; 0, 0; 0, 0]
+plane [0, 1; 1, 0; 1, 2; 1, 0]
+plane [0, 1; 1, 0; 2, 0; 1, 0]
+NOT YET UNIQUE
+classical orbit exact unique T5²=15, T2²=-1, newspace dim 26
+absolute coefficient agreement at all stored good unramified classical places
+decisive probe p 37 fK 2 fM 2 classical square -60 absBianchi 14 norm 1369 tracepower 14 cubic row [0, 2, 2, 0] before [1, 2, 3, 4, 5] predicts [0, 0, 0, 0, 1] actual split 0 after [1, 2, 3, 4]
+decisive probe p 37 fK 2 fM 2 classical square -60 absBianchi 14 norm 1369 tracepower 14 cubic row [2, 0, 0, 0] before [1, 2, 3, 4] predicts [1, 0, 0, 0] actual split 0 after [2, 3, 4]
+decisive probe p 151 fK 2 fM 2 classical square -135 absBianchi 167 norm 22801 tracepower 167 cubic row [0, 0, 1, 2] before [2, 3, 4] predicts [0, 1, 0] actual split 1 after [3]
+exact survivor [3] decisive new probes 3
+exact field Kummer basis [2, 1; 0, 1; 1, 0; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0]
+plane 3 point [-9, 0] [0, -12] j 9
+plane 3 point [9, 0] [0, -12] j 9
+plane 3 point [-9, 0] [0, 12] j 9
+plane 3 point [9, 0] [0, 12] j 9
+plane 3 point [9, 0] [0, 12] j 9
+plane 3 point [-9, 0] [0, 12] j 9
+plane 3 point [9, 0] [0, -12] j 9
+plane 3 point [-9, 0] [0, -12] j 9
+plane 3 radius 2 units 48 pairs 8 jlist [9]

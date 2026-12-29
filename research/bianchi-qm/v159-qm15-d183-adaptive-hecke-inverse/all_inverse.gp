@@ -1,0 +1,48 @@
+read("extract.gp");
+assert(a)=if(!a,error("assertion failed"));
+B0=eval(getenv("RADIUS"));
+Km=Mat([Col(Vec(1,-8)),Col(Vec(lift(wM),-8))]);
+Vunit(B0,T0)={
+ my(Lst=List(),keys=Map(),classes=vector(8,i,Mod(Col([i%3,i\3]),3)),ex0,choices,lims,tt,ex,kkey,idx,cur,tr);
+ for(ci=1,#classes,
+  ex0=lift(T0*classes[ci]);
+  choices=vector(#ex0,j,if(j==1,select(k->k%3==ex0[j],vector(bm.tu[1],k,k-1)),select(k->k%3==ex0[j],vector(2*B0+1,k,k-B0-1))));
+  if(vecmin(apply(vv->#vv,choices))==0,next);
+  lims=vector(#choices,j,[1,#choices[j]]);
+  forvec(idx=lims,
+   ex=Col(vector(#idx,j,choices[j][idx[j]]));
+   tt=prod(j=1,#GM,GM[j]^ex[j]);
+   if(tt==1,next);
+   tr=(tt-1)^2/tt;
+   kkey=Str(lift(tr));
+   listput(Lst,[tt,classes[ci],tr]);
+   if(mapisdefined(keys,kkey,&cur),mapput(keys,kkey,concat(cur,[#Lst])),mapput(keys,kkey,[#Lst]))
+  )
+ );
+ [Lst,keys]
+};
+solveplane(T0,planeid)={
+ my(A0=Vunit(B0,T0),Lst=A0[1],keys=A0[2],pairs=0,ans=List(),p0,kk,tt,qq,v,X,Y,ss,yy,sc,yc,J0);
+ for(i=1,#Lst,
+  if(!mapisdefined(keys,Str(lift(25/Lst[i][3])),&kk),next);
+  for(jj=1,#kk,j=kk[jj];
+   if(matrank(Mat([Lst[i][2],Lst[j][2]]))!=2,next);
+   pairs++;
+   tt=Lst[i][1];qq=Lst[j][1];
+   v=(qq*(tt-1)^2-tt^2-21/2*tt-1)/5;
+   assert(v^2==tt*(tt*tt+17/4*tt+1));
+   X=16*(tt+1/tt)+50;Y=64*v*(1-1/tt^2);
+   assert(Y^2==(X-82)*(X-18)*(X+18));
+   if(Y==0,next);
+   ss=(X^2-324)/(2*sM*Y);yy=X/(2*sM)-sM*ss^2;
+   assert(yy^2==-(3*ss^2+1)*(ss^2+27));
+   sc=matinverseimage(Km,Col(Vec(lift(ss),-8)));yc=matinverseimage(Km,Col(Vec(lift(yy),-8)));
+   if(#sc!=2||#yc!=2,next);
+   J0=lift(ss^2/9);
+   print("plane ",planeid," point ",Vec(sc)," ",Vec(yc)," j ",J0);
+   listput(ans,J0)
+  )
+ );
+ print("plane ",planeid," radius ",B0," units ",#Lst," pairs ",pairs," jlist ",Set(Vec(ans)));
+};
+{for(i=1,#sol2,solveplane(anti*K3*sol2[i],i))}
