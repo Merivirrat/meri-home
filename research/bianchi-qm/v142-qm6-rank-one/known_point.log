@@ -1,0 +1,32 @@
+bnfcertify=1 Cl=[3, [3], [[5, 4, 3, 3, 3, 2; 0, 1, 0, 0, 0, 0; 0, 0, 1, 0, 0, 0; 0, 0, 0, 1, 0, 0; 0, 0, 0, 0, 1, 0; 0, 0, 0, 0, 0, 1]]] eps basis=[-4, 1, -2, 0, -1, 1]~ eps units=[0, -1, 0]~
+S-class=3 S-squareclasses=[[-1, 0, 0, 0, 0, 0]~, [1, 1, 0, 0, 1, -1]~, [0, 1, 0, 0, 0, 1]~, [1, -1, 1, 0, 0, 0]~, [3, 0, 0, 0, 0, 0]~]
+local p=2 e=3 f=2 unit quotient=[2, 2, 2, 2, 2, 2, 2] dim Kummer=8 pi=[1, -1, -1, 0, 0, 0]~
+torsion local rank=2
+local witness p=2 rank=3 x=[-185212940, 56301181, 187731758, 127161800, -115331501, 49582717]~ code=36960 tries=64
+local witness p=2 rank=4 x=[-3024, -1589, 1004, 2198, 1545, 9]~ code=21840 tries=194
+local witness p=2 rank=5 x=[-2260, -1261, 400, 782, 2297, -631]~ code=34128 tries=340
+local witness p=2 rank=6 x=[-662, -877, 2748, 4026, 693, 1631]~ code=3344 tries=395
+local witness p=2 rank=7 x=[-1347065633983/313243941124, 175295261287/156621970562, -310626588541/156621970562, -10030195356/78310985281, -309720322935/313243941124, 69357722728/78310985281]~ code=40960 tries=743
+local witness p=2 rank=8 x=[358, 91, -32, -58, -613, -55]~ code=9712 tries=959
+local basis p=2 rank=8 basis=[0, 0, 0, 0, 0, 0, 96, 160, 0, 0, 1360, 3344, 5424, 13616, 24672, 61440]
+local p=3 e=1 f=6 unit quotient=[2] dim Kummer=2 pi=[3, 0, 0, 0, 0, 0]~
+torsion local rank=1
+local witness p=3 rank=2 x=[0, 18, 78, -54, -57, 30]~ code=3 tries=7
+local basis p=3 rank=2 basis=[1, 3, 0, 0]
+surviving squareclass pairs=[[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [4, 7], [17, 0], [17, 1], [17, 2], [17, 3], [17, 4], [17, 5], [17, 6], [17, 7], [21, 0], [21, 1], [21, 2], [21, 3], [21, 4], [21, 5], [21, 6], [21, 7]]
+Selmer dim upper=5 rank upper=3
+point 1: X=[48/5, -122/25, 154/25, -16/25, 43/25, -23/25]~ Y=[1109/125, 563/25, -1669/125, 1144/125, 1768/125, -2452/125]~ torsion order=0
+point 2: X=[48/5, -122/25, 154/25, -16/25, 43/25, -23/25]~ Y=[-1109/125, -563/25, 1669/125, -1144/125, -1768/125, 2452/125]~ torsion order=0
+good reduction 5 f=1 #=8
+good reduction 5 f=1 #=8
+good reduction 5 f=1 #=8
+good reduction 17 f=1 #=16
+good reduction 17 f=1 #=20
+good reduction 17 f=1 #=20
+good reduction 23 f=1 #=16
+good reduction 23 f=1 #=16
+good reduction 23 f=1 #=32
+good reduction 41 f=2 #=1636
+good reduction 41 f=2 #=1728
+good reduction 41 f=2 #=1636
+good reduction 43 f=1 #=40

@@ -1,0 +1,11 @@
+Certified field discriminant -202916656, signature [0, 3], class group [3], S class 3
+Twist z/eps square, eps unit: [-4, 1, -2, 0, -1, 1]~
+Global S-unit squareclasses dimension 5
+Local p=2 squareclasses generated=128 Kummer classes=256
+Local p=3 squareclasses generated=4 Kummer classes=4
+Selmer class pairs [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [4, 7], [17, 0], [17, 1], [17, 2], [17, 3], [17, 4], [17, 5], [17, 6], [17, 7], [21, 0], [21, 1], [21, 2], [21, 3], [21, 4], [21, 5], [21, 6], [21, 7]] exact dimension 5
+Pairing p=2 Hensel error valuations [17, 17] derivative valuations [1, 1] relative margins [15, 15] symbols [1, -1]
+Pairing p=3 Hensel error valuations [15, 15] derivative valuations [-3, -3] relative margins [21, 21] symbols [1, 1]
+Cassels pairing nontrivial: rank <= 5-2-2 = 1
+Orders at 5,17,23 [[8, 8, 8, 104], [16, 20, 20, 5008], [16, 16, 32, 12128]]; Q non-torsion (all torsion exponent 2)
+EXACT rank E(L)=1; Sha(E/L)[2] dimension 2, independent of finiteness of Sha
