@@ -1,0 +1,6 @@
+Prime range 7<=p<2500, p≡1 mod3, split K
+Rows 512 prime count 88 distinct quadratic nonsplit 192 translation checks 320
+Full split rows 32
+Cubic independence witnesses: ((13, 1, 6, 7, 5, 1, 0), (13, 1, 7, 8, 7, 0, 1))
+Skipped (only nonsmooth sextic or special reduction) [(7, 2, 'sextic nonsmooth'), (7, 5, 'sextic nonsmooth')]
+ALL EXACT CHECKS PASS

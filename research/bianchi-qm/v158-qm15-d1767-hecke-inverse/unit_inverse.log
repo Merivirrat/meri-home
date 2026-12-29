@@ -1,0 +1,12 @@
+Unit radius 1 surviving unit count 17
+Recovered K point s=[45, 0] y=[0, 84] j=225 unit vectors=[1, 2, 2, 0, 0, 0, 0, 0, 0, 0]~;[1, 2, 1, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[-45, 0] y=[0, 84] j=225 unit vectors=[1, 2, 2, 0, 0, 0, 0, 0, 0, 0]~;[2, 1, 2, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[45, 0] y=[0, -84] j=225 unit vectors=[1, 2, 1, 0, 0, 0, 0, 0, 0, 0]~;[1, 2, 2, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[-45, 0] y=[0, -84] j=225 unit vectors=[1, 2, 1, 0, 0, 0, 0, 0, 0, 0]~;[2, 1, 1, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[-45, 0] y=[0, -84] j=225 unit vectors=[2, 1, 2, 0, 0, 0, 0, 0, 0, 0]~;[1, 2, 2, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[45, 0] y=[0, -84] j=225 unit vectors=[2, 1, 2, 0, 0, 0, 0, 0, 0, 0]~;[2, 1, 1, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[-45, 0] y=[0, 84] j=225 unit vectors=[2, 1, 1, 0, 0, 0, 0, 0, 0, 0]~;[1, 2, 1, 0, 0, 0, 0, 0, 0, 0]~
+Recovered K point s=[45, 0] y=[0, 84] j=225 unit vectors=[2, 1, 1, 0, 0, 0, 0, 0, 0, 0]~;[2, 1, 2, 0, 0, 0, 0, 0, 0, 0]~
+Valid ordered unit pairs 8
+Recovered j list [225]
+UNIT INVERSE COMPLETE for stated finite radius (not global rational-point completeness)

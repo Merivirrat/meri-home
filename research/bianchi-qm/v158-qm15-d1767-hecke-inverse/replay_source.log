@@ -1,0 +1,6 @@
+verified pinned Git blob 00b47fa611191f0402dd58e6e6e91314d62ee1d7 line 5, label 2.0.1767.1 9.1 a stored 26 optional v68 probes 0
+verified pinned Git blob 00b47fa611191f0402dd58e6e6e91314d62ee1d7 line 5, label 2.0.1767.1 9.1 a stored 26 optional v68 probes 4
+source_26.log: byte-identical
+source_only.log: byte-identical
+source_inverse.log: byte-identical
+Recovered j list [225]

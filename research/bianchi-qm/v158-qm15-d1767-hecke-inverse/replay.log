@@ -1,0 +1,5 @@
+sign.log: byte-identical
+cubic.log: byte-identical
+geometry_field.log: byte-identical
+unit_inverse.log: byte-identical
+level3.log and level3.csv: byte-identical

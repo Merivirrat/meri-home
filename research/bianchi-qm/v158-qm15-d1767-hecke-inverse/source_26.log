@@ -1,0 +1,19 @@
+SOURCE SIGN rank 6 rows 34 solution [0, 1, 0, 0, 1, 0]~
+sign pivot [7, 2, 1, 1, 0] [1, 1, 0, 0, 0, 0] bit 1
+sign pivot [7, 2, 1, 1, 0] [1, 1, 1, 0, 0, 1] bit 1
+sign pivot [11, 4, 1, 2, -18] [0, 0, 1, 0, 1, 0] bit 1
+sign pivot [13, 0, 1, 1, 2] [0, 1, 1, 1, 1, 1] bit 0
+sign pivot [13, 0, 1, 1, 2] [0, 1, 0, 1, 1, 1] bit 0
+sign pivot [19, 9, 1, 1, -4] [1, 1, 1, 1, 1, 1] bit 0
+d Mod(427/148*y^3 + 861229/148, y^4 - y^3 + 148*y^2 + 147*y + 21609)
+M x^8 - 17*x^6 + 364*x^4 + 1275*x^2 + 5625 certified 1
+anti [10, 4] [2, 0, 0, 0; 1, 0, 0, 0; 0, 1, 0, 0; 0, 0, 0, 0; 0, 0, 0, 0; 0, 0, 0, 0; 0, 0, 2, 0; 0, 0, 0, 2; 0, 0, 1, 0; 0, 0, 0, 1]
+SOURCE SPLIT 28 rank 2 kernel [1, 0; 0, 1; 0, 0; 0, 0]
+SOURCE NONSPLIT 16
+split pivot [5, 0, 2, 1, -10] [0, 0, 2, 0]
+split pivot [5, 0, 2, 1, -10] [0, 0, 0, 2]
+line [1, 0] excluded by [19, 9, 1, 1, -4] row [0, 2, 1, 2]
+line [0, 1] excluded by [19, 9, 1, 1, -4] row [2, 0, 2, 2]
+line [1, 1] excluded by [13, 0, 1, 1, 2] row [1, 2, 0, 2]
+line [1, 2] excluded by [13, 0, 1, 1, 2] row [1, 1, 1, 0]
+final anti kernel [2, 0; 1, 0; 0, 1; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0]

@@ -1,0 +1,6 @@
+quartic Galois [8, -1, 1, "D(4)"]
+M reduced polynomial x^8 - 17*x^6 + 364*x^4 + 1275*x^2 + 5625 disc 9748688599521 class [4, 2]
+t=Mod(-101/7800*x^7 + 9/104*x^6 - 29/150*x^5 - 107/150*x^3 - 209/104*x - 329/104, x^8 - 17*x^6 + 364*x^4 + 1275*x^2 + 5625)
+i3=Mod(-17/13650*x^6 + 2/75*x^4 - 34/75*x^2 - 107/182, x^8 - 17*x^6 + 364*x^4 + 1275*x^2 + 5625)
+tunit=[-1, 1, 0, 1]~ tprimeunit=[1, 1, 0, 5]~
+exact identities PASS; cubic independent residue vectors separately in level3.log
