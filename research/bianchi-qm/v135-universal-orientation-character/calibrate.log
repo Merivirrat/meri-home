@@ -1,0 +1,15 @@
+p 5 C,D [-1, 0, 0, 0, 1, 0] [1, 0, 0, 1, 0, 1] lines [(1, 0, 0), (1, 2, 3)]
+  H factors [1/4, 1, -6, 13, 1, 39] mod [4, 1, 4, 3, 1, 4] N factors [1/4, -23/4, -1, -14, 9/16] mod [4, 3, 4, 1, 4] product 4
+  f 1 irreducible coefficients (0,) affine/infinity (-1, 1) S 0
+  f 2 irreducible coefficients (1, 1) affine/infinity (-79, -1) S -80
+  f 3 irreducible coefficients (1, 0, 1) affine/infinity (-1, 1) S 0
+  f 4 irreducible coefficients (1, 0, 1, 1) affine/infinity (201, -1) S 200
+  e0,...,e4 [1, 0, 40, 0, 750] nonzero middle => det+
+p 7 C,D [-1, 0, 0, 0, 1, 0] [4, 1, 3, 1, 6, 3] lines [(1, 1, 1), (1, 1, 3)]
+  H factors [1/4, -45/2, -4, 16, 36, 300] mod [2, 2, 3, 2, 1, 6] N factors [-3/4, -11/4, 9, 24, 37881/32] mod [1, 6, 2, 3, 1] product 4
+  f 1 irreducible coefficients (0,) affine/infinity (3, 2) S 5
+  f 2 irreducible coefficients (1, 0) affine/infinity (-85, -2) S -87
+  f 3 irreducible coefficients (1, 0, 1) affine/infinity (312, 2) S 314
+  f 4 irreducible coefficients (1, 0, 0, 1) affine/infinity (-5561, -2) S -5563
+  e0,...,e4 [1, 5, 56, 343, 3430] nonzero middle => det+
+constant square modulo 5 and 7; among ±1,±2 uniquely +1

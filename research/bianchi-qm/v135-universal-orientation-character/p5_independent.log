@@ -1,0 +1,10 @@
+all regularity checks pass, quartic T**4 - 2*T**3 + T**2 + 2*T - 1
+f 1 polynomial coefficients (4,)
+affine/infinity -1 -1 S -2
+f 2 polynomial coefficients (4, 3)
+affine/infinity 35 9 S 44
+f 3 polynomial coefficients (4, 4, 4)
+affine/infinity -277 -1 S -278
+f 4 polynomial coefficients (4, 4, 4, 4)
+affine/infinity -1413 -51 S -1464
+all four traces exact
