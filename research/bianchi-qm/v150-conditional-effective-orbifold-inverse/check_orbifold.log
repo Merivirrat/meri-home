@@ -1,0 +1,4 @@
+D=6, e=[2, 4, 6], gap=1/12, genus=3, height coefficient=24
+D=10, e=[3, 2, 2, 2], gap=1/6, genus=5, height coefficient=12
+D=14, e=[2, 2, 2, 4], gap=1/4, genus=7, height coefficient=8
+branch gaps, genus check, quartic expansions and Newton slope tests passed
