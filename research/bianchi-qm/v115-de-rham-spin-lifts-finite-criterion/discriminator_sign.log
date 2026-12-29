@@ -1,0 +1,12 @@
+(-1, 0, 0) 0x1c003f1c7e3f007e3f1c0
+(2, 0, 0) 0x1c0000fffff81f8007007
+(5, 0, 0) 0x1c003803fe00fc71f8e38
+(7, 0, 0) 0x1ff1c00000381c0ff8007
+(43, 0, 0) 0x1f81c703f007e3fe07e38
+(0, 1, -1) 0x12b5720b472761dbab3bc
+(0, 1, 0) 0x822173281ac8db9f2a59
+(0, 1, 2) 0x1f94b25782d1ad644c98f
+(0, 3, -1) 0x12d574642dd4ba861ef4a
+(1, -1, 0) 0x11dc9df799a1efc5fc99
+(-3, 0, 0) 0x1fffc7e38e3f038fffe3f
+places 81 rank 11 kernel precisely span(-19)
