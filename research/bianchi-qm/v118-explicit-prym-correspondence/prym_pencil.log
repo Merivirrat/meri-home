@@ -1,0 +1,5 @@
+lambda N/D -A*B*t**2 + A*C*t + B*D*t - C*D A*C*t - A*D*t - B*C*t + B*D*t critical discriminant A**2*C**2*l**2 - 2*A**2*C**2*l + A**2*C**2 - 2*A**2*C*D*l**2 + 2*A**2*C*D*l + A**2*D**2*l**2 - 2*A*B*C**2*l**2 + 2*A*B*C**2*l + 4*A*B*C*D*l**2 - 4*A*B*C*D*l - 2*A*B*C*D - 2*A*B*D**2*l**2 + 2*A*B*D**2*l + B**2*C**2*l**2 - 2*B**2*C*D*l**2 + 2*B**2*C*D*l + B**2*D**2*l**2 - 2*B**2*D**2*l + B**2*D**2
+b 5679 a roots [5234, 3324, 3535] slopes [(1057, 5077), (414, 5127), (3636, 3954)] u± [805, 2814] critical -2474*l**2 + 373*l + 2150 E -2474*l**4 - 1828*l**3 - 2294*l**2 + 39*l - 1911 regular
+b 4818 a roots [5234, 3324, 3535] slopes [(2804, 4951), (5570, 5095), (4544, 2803)] u± [4319, 5757] critical -2516*l**2 + 1703*l + 1705 E -2516*l**4 - 2152*l**3 - 2663*l**2 + 244*l - 1265 regular
+b 1597 a roots [5234, 3324, 3535] slopes [(171, 3690), (1131, 1922), (2005, 5308)] u± [1873, 3947] critical 2680*l**2 + 532*l - 281 E 2680*l**4 - 1855*l**3 + 836*l**2 - 2943*l - 1266 regular
+all three conjugates admit the same paired-line pencil and satisfy the inverse-Prym open conditions

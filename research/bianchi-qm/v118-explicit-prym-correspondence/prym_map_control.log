@@ -1,0 +1,10 @@
+z check True y check True
+y ratio (44 mod 137/44 mod 137)+(0 mod 137)v
+given point choices cross ratio exact? True squareclass root? False
+ratio a degree 15 13 b degree 14 14
+Q (37, 36) cross ratio exact True square root False
+Q (37, 101) cross ratio exact True square root False
+Q (100, 38) cross ratio exact True square root False
+Q (100, 99) cross ratio exact True square root False
+geometric square witness FOUND [(6, 22), (21, 46), (117, 69), (92, 132)] (37, 36) factor 3 ((38 mod 137*t**8 + 64 mod 137*t**7 + 134 mod 137*t**6 + 57 mod 137*t**5 + 21 mod 137*t**4 + 16 mod 137*t**3 + 89 mod 137*t**2 + 2 mod 137*t)/(t**7 + 113 mod 137*t**6 + 121 mod 137*t**5 + 82 mod 137*t**4 + 14 mod 137*t**3 + 71 mod 137*t + 88 mod 137))+((109 mod 137*t**6 + 62 mod 137*t**5 + 53 mod 137*t**4 + 5 mod 137*t**3 + 7 mod 137*t**2 + 78 mod 137*t)/(81 mod 137*t**7 + 111 mod 137*t**6 + 74 mod 137*t**5 + 66 mod 137*t**4 + 38 mod 137*t**3 + 134 mod 137*t + 4 mod 137))v
+tested 1 choices
