@@ -1,0 +1,13 @@
+prime [2, [1, 1]~, 2, 1, [1, -1; 1, 1]] representatives=[1, y, y + 1, y - 1, y + 2, 2*y - 1, 3*y + 1, y - 3, -y + 2, 2*y + 1, y + 3, 3*y - 1, 5, 5*y, 5*y + 5, 5*y - 5] Kummer basis=[0, 0, 0, 0, 25, 38, 96, 144] witness=[[-32*y + 105, 144], [-510*y + 172, 137]]
+prime [5, [-2, 1]~, 1, 1, [2, -1; 1, 2]] representatives=[1, y, -y + 2, 2*y + 1] Kummer basis=[1, 2, 0, 0] witness=[[-4239/125*y + 12748/125, 2], [-4261/125*y + 12752/125, 1]]
+prime [5, [2, 1]~, 1, 1, [-2, -1; 1, -2]] representatives=[1, y, y + 2, 2*y - 1] Kummer basis=[0, 0, 7, 12] witness=[]
+prime [17, [-4, 1]~, 1, 1, [4, -1; 1, 4]] representatives=[1, y + 1, -y + 4, 3*y + 5] Kummer basis=[0, 0, 6, 8] witness=[]
+prime [17, [4, 1]~, 1, 1, [-4, -1; 1, -4]] representatives=[1, y + 1, y + 4, 5*y + 3] Kummer basis=[0, 3, 0, 12] witness=[]
+Selmer size=8
+[[0, 0], [0, 54], [15, 23], [15, 33], [54, 4], [54, 50], [57, 19], [57, 37]]
+reduction p=13 i=Mod(8, 13) #E=16 orderQ=4
+reduction p=13 i=Mod(5, 13) #E=16 orderQ=8
+reduction p=29 i=Mod(17, 29) #E=36 orderQ=6
+reduction p=29 i=Mod(12, 29) #E=24 orderQ=12
+reduction p=37 i=Mod(31, 37) #E=48 orderQ=12
+reduction p=37 i=Mod(6, 37) #E=48 orderQ=6

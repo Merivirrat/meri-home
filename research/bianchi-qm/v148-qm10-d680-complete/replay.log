@@ -1,0 +1,4 @@
+independent_gaussian_local.log: byte-identical
+independent_rank56.log: byte-identical
+independent_chabauty.log: byte-identical
+Complete Gaussian assignment, rank-one, Chabauty and 3-sieve checks passed.

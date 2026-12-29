@@ -1,0 +1,13 @@
+p=29 i=[12, -12] counts=[24, 36] Q normalized logs=[2, 13]
+u=7 y residues=[[1, 28], [6, 23]]
+  y=[1, 6] F offset0=0 slope=13
+  y=[1, 23] F offset0=6 slope=3
+  y=[28, 6] F offset0=23 slope=26
+  y=[28, 23] F offset0=0 slope=16
+survivors=[[7, [1, 6], 0], [7, [1, 23], 27], [7, [28, 6], 27], [7, [28, 23], 0]]
+3-primary image of Q, embedding 1 = [Mod(4, 29), Mod(16, 29)] order 3
+3-primary image of Q, embedding 2 = [Mod(22, 29), Mod(13, 29)] order 3
+3-sieve [7, [1, 6], 0] allowed coeff mod3 [2]
+3-sieve [7, [1, 23], 27] allowed coeff mod3 []
+3-sieve [7, [28, 6], 27] allowed coeff mod3 []
+3-sieve [7, [28, 23], 0] allowed coeff mod3 [1]
