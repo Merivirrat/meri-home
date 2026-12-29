@@ -1,0 +1,32 @@
+factor base 197
+residue test 100
+integral correction generators verified by monic char polys
+verified exact Kummer class 1 terms 1
+verified exact Kummer class 2 terms 2
+verified exact Kummer class 3 terms 3
+verified exact Kummer class 4 terms 1
+verified exact Kummer class 5 terms 22
+verified exact Kummer class 6 terms 19
+independent Kummer classes rank6; exact unique norm dets 26
+quadratic pivot 1 53 52 8 [0, 1, 0, 1, 1, 0] N 2
+quadratic pivot 2 227 196 4 [2, 1, 2, 0, 0, 0] N 2
+quadratic pivot 3 257 58 35 [1, 0, 2, 1, 0, 1] N 2
+quadratic pivot 4 269 67 65 [0, 2, 1, 0, 1, 2] N 1
+quadratic pivot 5 281 210 123 [1, 1, 1, 0, 2, 2] N 1
+quadratic pivot 6 293 30 33 [2, 0, 1, 2, 1, 0] N 2
+quadratic pivot 7 317 313 128 [0, 1, 2, 2, 2, 2] N 1
+quadratic pivot 8 383 162 31 [2, 0, 0, 0, 0, 1] N 2
+quadratic pivot 9 401 68 137 [0, 0, 1, 1, 1, 0] N 1
+quadratic pivot 10 431 129 47 [1, 1, 1, 1, 2, 1] N 2
+quadratic pivot 11 449 375 195 [2, 2, 0, 2, 1, 0] N 0
+quadratic pivot 12 509 352 129 [2, 0, 1, 0, 1, 0] N 0
+quadratic pivot 13 521 49 183 [1, 2, 2, 0, 1, 0] N 1
+quadratic pivot 14 563 284 131 [2, 2, 1, 1, 1, 0] N 1
+quadratic pivot 15 569 343 98 [1, 1, 2, 0, 0, 2] N 1
+quadratic pivot 16 599 472 145 [1, 0, 2, 2, 0, 1] N 2
+quadratic pivot 17 641 557 121 [1, 0, 1, 0, 2, 0] N 2
+quadratic pivot 18 659 216 235 [0, 1, 0, 0, 0, 1] N 1
+quadratic pivot 19 677 581 96 [2, 1, 1, 1, 2, 2] N 2
+quadratic pivot 20 683 446 48 [2, 0, 2, 0, 0, 2] N 2
+quadratic pivot 21 743 676 135 [0, 1, 2, 2, 1, 0] N 1
+inert test rank 21 /21, linear 6 /6, places 34 skip [(29, 10), (41, 2), (59, 4), (71, 22), (89, 36), (107, 64), (113, 75), (167, 138), (173, 48), (179, 150)]
