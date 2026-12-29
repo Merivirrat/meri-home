@@ -1,0 +1,24 @@
+prime=[2, [0, -1, 0]~, 2, 1, [1, 14, 3; 1, 2, 11; 1, 0, -1]] local classes generated=16 Kummer images=16 fixed witness=[[3389623/686, -6784987/686, 60/343], [-1594/49, 236/49, 33/49]]
+prime=[2, [0, 0, 1]~, 1, 1, [1, 11, -8; 0, 2, 10; 1, -1, 0]] local classes generated=8 Kummer images=8 fixed witness=[[4893, -9848, -56], [-138439/4, 69220, 6]]
+prime=[5, [-4, 1, 2]~, 1, 1, [0, 20, 25; 3, 1, 13; 1, 2, -4]] local classes generated=4 Kummer images=4 fixed witness=[]
+prime=[5, [2, -1, 1]~, 1, 1, [1, 23, 36; 4, 2, 14; 1, 3, -4]] local classes generated=4 Kummer images=4 fixed witness=[]
+prime=[5, [4, 0, 2]~, 1, 1, [4, 11, -8; 0, 5, 10; 1, -1, 3]] local classes generated=4 Kummer images=4 fixed witness=[]
+prime=[7, [0, 3, 0]~, 1, 1, [-2, 28, 6; 2, 0, 22; 2, 0, -6]] local classes generated=4 Kummer images=4 fixed witness=[]
+prime=[7, [-2, 2, 2]~, 1, 2, [0, 9, 33; 3, 0, 3; 0, 3, -3]] local classes generated=4 Kummer images=4 fixed witness=[[-34664, 69475, 56]]
+prime=[23, [-6, 10, 0]~, 1, 1, [-4, 85, -75; -1, 4, 79; 8, -9, -11]] local classes generated=4 Kummer images=4 fixed witness=[]
+prime=[23, [8, 10, 0]~, 2, 1, [-1, 79, -97; -3, 7, 77; 8, -11, -6]] local classes generated=4 Kummer images=4 fixed witness=[[-18095, 92542, 6152]]
+prime=[43, [-21, 10, 0]~, 1, 1, [-8, 181, -13; 9, 6, 149; 14, -5, -31]] local classes generated=4 Kummer images=4 fixed witness=[]
+prime=[43, [-6, 10, 0]~, 2, 1, [-4, 118, -244; -12, 10, 128; 14, -26, -6]] local classes generated=4 Kummer images=4 fixed witness=[[-138911, 98542, 14388]]
+constraint rank after place 1 = 4
+constraint rank after place 2 = 7
+constraint rank after place 3 = 9
+constraint rank after place 4 = 11
+constraint rank after place 5 = 13
+constraint rank after place 6 = 15
+constraint rank after place 7 = 17
+constraint rank after place 8 = 19
+constraint rank after place 9 = 21
+constraint rank after place 10 = 22
+constraint rank after place 11 = 23
+global GF2 rank with real place 23 Selmer dimension 3
+Rank upper1; seed nonzero logarithm proves equality.

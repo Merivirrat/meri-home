@@ -1,0 +1,7 @@
+independent_rank_2over3.log: byte-identical
+chabauty_2over3.log: byte-identical
+rank_scan.log: byte-identical
+rank_scan_rat.log: byte-identical
+rank_independent.log: byte-identical
+chabauty.log: byte-identical
+j=2/5 exact rank and 496-chart Chabauty passed.
