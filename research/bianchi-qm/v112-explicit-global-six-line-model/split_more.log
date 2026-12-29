@@ -1,0 +1,18 @@
+target 389 (-160, -164158, 353916)
+b 105 r [105, 322, 358] beta [152, 101, 90] split pairs 1 S1 938 S2 656558 t2 353916 match square? True axis_sum options [2] FFT err 0.0
+target 457 (80, -227586, 461572)
+b 108 r [408, 182, 354] beta [194, 275, 60] split pairs 1 S1 834 S2 879270 t2 461572 match square? True axis_sum options [2] FFT err 0.0
+target 643 (112, -659718, 1331980)
+b 257 r [291, 228, 192] beta [55, 199, 511] split pairs 1 S1 1398 S2 2158878 t2 1331980 match square? True axis_sum options [2] FFT err 0.0
+target 653 (80, 194594, -382788)
+b 297 r [207, 246, 391] beta [206, 341, 308] split pairs 1 S1 1226 S2 470030 t2 -382788 match square? True axis_sum options [2] FFT err 0.0
+target 727 (-4, -1051242, 2102500)
+b 392 r [119, 321, 194] beta [571, 88, 433] split pairs 3 S1 1458 S2 3159558 t2 2102500 match square? True axis_sum options [2] FFT err 0.0
+target 809 (-320, -778258, 1658916)
+b 232 r [552, 631, 704] beta [516, 171, 285] split pairs 1 S1 1298 S2 2967878 t2 1658916 match square? True axis_sum options [2] FFT err 0.0
+target 881 (1408, 1055438, -128412)
+b 55 r [671, 174, 482] beta [275, 763, 224] split pairs 3 S1 3170 S2 1423910 t2 -128412 match square? True axis_sum options [2] FFT err 0.0
+target 919 (-972, 1288438, -1632092)
+b 210 r [112, 393, 622] beta [805, 560, 742] split pairs 1 S1 866 S2 57030 t2 -1632092 match square? True axis_sum options [2] FFT err 0.0
+target 947 (160, -1456486, 2938572)
+b 360 r [248, 732, 412] beta [717, 163, 129] split pairs 1 S1 2054 S2 4732190 t2 2938572 match square? True axis_sum options [2] FFT err 0.0

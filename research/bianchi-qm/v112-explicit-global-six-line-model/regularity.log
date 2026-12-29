@@ -1,0 +1,3 @@
+triple diagonal degeneracy product: -65536*(226*k**2 - 732*k + 243)
+absolute norm factorization: {2: 48, 3: 10, 7: 2, 19: 1}
+all regular outside {2,3,5,7,19,43} (including denominators and coordinate determinant)
