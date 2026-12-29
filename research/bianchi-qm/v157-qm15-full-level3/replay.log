@@ -1,0 +1,18 @@
+All dual-isogeny candidates: [(-328, 1296), (56, 10000), (272, 4096)]
+Dual isogeny, translation, bidegree (6,6) equation verified
+Separable quotient genera: [3, 2, 1, 5, 3, 2]
+p=13, wK=1, w3=6, #C=10, a=2, xbase=12, signs=[-1, -1, 1], desired=1
+p=13, wK=1, w3=7, #C=10, a=2, xbase=11, signs=[-1, -1, 1], desired=1
+p=13, wK=12, w3=6, #C=10, a=2, xbase=11, signs=[-1, -1, 1], desired=1
+p=13, wK=12, w3=7, #C=10, a=2, xbase=12, signs=[-1, -1, 1], desired=1
+p=157, wK=66, w3=25, #C=138, a=10, xbase=34, signs=[1, 1, 1], desired=1
+p=157, wK=66, w3=132, #C=138, a=10, xbase=1, signs=[1, 1, 1], desired=1
+p=157, wK=91, w3=25, #C=138, a=10, xbase=1, signs=[1, 1, 1], desired=1
+p=157, wK=91, w3=132, #C=138, a=10, xbase=34, signs=[1, 1, 1], desired=1
+p=241, wK=99, w3=31, #C=278, a=-18, xbase=234, signs=[-1, 1, -1], desired=-1
+p=241, wK=99, w3=210, #C=278, a=-18, xbase=48, signs=[-1, 1, -1], desired=-1
+p=241, wK=142, w3=31, #C=278, a=-18, xbase=48, signs=[-1, 1, -1], desired=-1
+p=241, wK=142, w3=210, #C=278, a=-18, xbase=234, signs=[-1, 1, -1], desired=-1
+Actual sigma3 dual-isogeny kernel: {-18}
+p=7 compact-type trace zero and calibration (-) checked
+ALL EXACT CHECKS PASS
