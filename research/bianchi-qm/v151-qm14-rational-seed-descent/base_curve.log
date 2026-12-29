@@ -1,0 +1,9 @@
+E0=[1, 0, 1, -11, 12] conductor=14 rank=[0, 0, 0, []] torsion=[6, [6], [[0, 3]]]
+Delta=-53 rank=[2, 2, 0, [[-390, 136], [794, 728]]] torsion=[2, [2], [[-389, 0]]]
+Delta=-1187 rank=[1, 1, 0, [[-66777755/29584, 18792312865/5088448]]] torsion=[2, [2], [[-8705/4, 8705/8]]]
+t0=-4 quartic group=[24, -1, 1, "S4"] disc=-13568
+cubic disc=-13568 field disc=-212
+seed minpoly=x^3 - 4*x^2 + 2*x - 4
+t0=-9 quartic group=[24, -1, 1, "S4"] disc=-170928
+cubic disc=-170928 field disc=-4748
+seed minpoly=x^3 - 6*x^2 + 2*x - 6
