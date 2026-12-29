@@ -1,0 +1,15 @@
+# v139 — Intrinsic Schur-index decision from exact Bianchi Hecke data
+
+30 December 2026. New relative to v31 and v138: **the candidate-prime reciprocity test applies to the Galois trace algebra itself, prior to any geometric realization**. It uses the published prime-to-coefficient local-global compatibility theorem of Varma, rationality of the local inertial Weil traces, and classical Serre rational abelian representation/automorphic self-twist arguments. It neither assumes the new equal-prime p-adic result nor the new height/Mumford–Tate conjectural inputs.
+
+The independent audit proves:
+
+1. Every rational cuspidal Bianchi system as specified there is absolutely irreducible at every coefficient prime; non-dihedrality gives connected projective PGL2.
+2. The residue character of an intrinsic division quaternion Schur algebra has twelfth power unramified outside the coefficient prime. Principal-idèle reciprocity gives v138's explicit split/inert/ramified gcd and reduced-exponent restrictions intrinsically. The inert scan terminates. The exact candidate set is then filtered by nonzero square discriminants.
+3. A **terminating exact projective-only local decision** recovers four projective traces and two determinant squareclasses from one initial bounded-degree field enumeration (maximum degree (ell+1)ell²) followed by maximal elementary ell-extensions. The denominator-free Hilbert pair of §3.1 determines the actual local Schur algebra. This substantially simplifies the earlier v31 approach; no matrix candidate elimination or repeated giant field enumeration is needed. Still very inefficient and no uniform fixed precision asserted.
+4. Fresh independent byte-identical replay of the pinned v138 catalogue: of the 3,640 bc=cm=0 rational Q(sqrt(-19)) rows with conductor norm≤15,000, **3,638 have empty intrinsic nonsplit prime sets**, the only other two being the previously realized conjugate QM6 systems, with exactly {2,3}. This classifies the actual local Schur indices, not the existence of their geometric realizations. All 3,640 have nonzero gcd. The 8 zero-gcd rows in the broader 3,983-row input are not in this subcatalogue.
+5. A higher-degree tensor resultant extends the finite candidate test to totally imaginary fields, with effective scan termination under independence of conjugate projective systems; see the explicit hypotheses in the separate note. At real places the cyclotomic determinant of complex conjugation precludes degree-two division.
+
+The prior precise data and reproducible pinned input are in [v137–v138](../v137-v138-qm-certificates/). The `local_filters.py` and CSV are optional classical geometric/slope checks and not needed for the intrinsic theorem. Recent Xue superspecial-prime result (hexagon:2612.05851, 22 Dec 2026) is discussed in the proposal, but its conjugate-isogeny hypothesis does not apply directly to the genuinely independent QM systems here.
+
+All proofs and caveats are in `independent-audit.md`; the global reverse Eichler–Shimura conjecture remains open. The results are new within the project and do not carry a worldwide first-discovery claim.
