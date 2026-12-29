@@ -1,0 +1,19 @@
+D 109
+p=7 N=50 a=0 eta=1 epsilon=-1 b_p²=-14
+p=13 N=146 a=12 eta=I epsilon=I b_p²=14*I
+p=17 N=246 a=22 eta=I epsilon=-I b_p²=-56*I
+p=31 N=974 a=-6 eta=1 epsilon=1 b_p²=56
+p=37 N=1250 a=60 eta=-I epsilon=-I b_p²=-14*I
+p=41 N=1518 a=82 eta=-I epsilon=-I b_p²=0
+p=43 N=1770 a=40 eta=1 epsilon=1 b_p²=126
+p=53 N=2710 a=50 eta=-I epsilon=-I b_p²=-56*I
+p=71 N=5298 a=-128 eta=1 epsilon=1 b_p²=14
+D 989
+p=17 N=330 a=-20 eta=-1 epsilon=-1 b_p²=-14
+p=19 N=398 a=-18 eta=-1 epsilon=1 b_p²=56
+p=29 N=846 a=-2 eta=1 epsilon=1 b_p²=56
+p=31 N=1058 a=-48 eta=-1 epsilon=-1 b_p²=-14
+p=47 N=2050 a=80 eta=1 epsilon=-1 b_p²=-14
+p=53 N=2626 a=92 eta=1 epsilon=-1 b_p²=-14
+p=59 N=3358 a=62 eta=1 epsilon=-1 b_p²=-56
+p=73 N=5594 a=-132 eta=1 epsilon=1 b_p²=14

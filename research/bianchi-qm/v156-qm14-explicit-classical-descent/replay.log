@@ -1,0 +1,5 @@
+minimize.log: byte-identical
+inert_traces.log: byte-identical
+classical_table.csv: byte-identical
+classical_table.log: byte-identical
+Minimal conductor, character identities, and inert coefficient fields replayed.
