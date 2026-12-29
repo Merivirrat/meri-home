@@ -1,0 +1,4 @@
+p,a,b,delta,running gcd 199 -10 4 -27415928040480 5455769680055520
+p,a,b,delta,running gcd 947 -16 -10 -897132800889468000 4320
+p,a,b,delta,running gcd 73 -4 -5 -12438017856 864
+gcd 864 radical 6; candidate-specific reduced exponents at 2 and 3 pass

@@ -1,0 +1,15 @@
+records 460 gcd0 27 finite but survives all full division tests 14
+{'label': '2.0.1767.1-9.1-a', 'bc': -15, 'cm': 0, 'gcd': 4181760, 'gcdSplit': 0, 'factors': [2, 3, 5, 11], 'afterNorm': [2, 3, 5, 11], 'afterSquare': [3, 5]}
+{'label': '2.0.1767.1-9.1-b', 'bc': -15, 'cm': 0, 'gcd': 4181760, 'gcdSplit': 0, 'factors': [2, 3, 5, 11], 'afterNorm': [2, 3, 5, 11], 'afterSquare': [3, 5]}
+{'label': '2.0.1767.1-9.1-c', 'bc': -15, 'cm': 0, 'gcd': 4181760, 'gcdSplit': 0, 'factors': [2, 3, 5, 11], 'afterNorm': [2, 3, 5, 11], 'afterSquare': [3, 5]}
+{'label': '2.0.1767.1-9.1-d', 'bc': -15, 'cm': 0, 'gcd': 4181760, 'gcdSplit': 0, 'factors': [2, 3, 5, 11], 'afterNorm': [2, 3, 5, 11], 'afterSquare': [3, 5]}
+{'label': '2.0.183.1-9.1-a', 'bc': -15, 'cm': 0, 'gcd': 34560, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3, 5], 'afterSquare': [3, 5]}
+{'label': '2.0.183.1-9.1-b', 'bc': -15, 'cm': 0, 'gcd': 34560, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3, 5], 'afterSquare': [3, 5]}
+{'label': '2.0.183.1-16.1-a', 'bc': -15, 'cm': 0, 'gcd': 34560, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3, 5], 'afterSquare': [3, 5]}
+{'label': '2.0.183.1-16.1-b', 'bc': -15, 'cm': 0, 'gcd': 34560, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3, 5], 'afterSquare': [3, 5]}
+{'label': '2.0.183.1-16.5-a', 'bc': -15, 'cm': 0, 'gcd': 34560, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3, 5], 'afterSquare': [3, 5]}
+{'label': '2.0.183.1-16.5-b', 'bc': -15, 'cm': 0, 'gcd': 34560, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3, 5], 'afterSquare': [3, 5]}
+{'label': '2.0.1731.1-9.1-a', 'bc': -6, 'cm': 0, 'gcd': 17280, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3], 'afterSquare': [2, 3]}
+{'label': '2.0.1731.1-9.1-b', 'bc': -6, 'cm': 0, 'gcd': 17280, 'gcdSplit': 0, 'factors': [2, 3, 5], 'afterNorm': [2, 3], 'afterSquare': [2, 3]}
+{'label': '2.0.19.1-1849.1-a', 'bc': 0, 'cm': 0, 'gcd': 864, 'gcdSplit': 864, 'factors': [2, 3], 'afterNorm': [2, 3], 'afterSquare': [2, 3]}
+{'label': '2.0.19.1-1849.3-a', 'bc': 0, 'cm': 0, 'gcd': 864, 'gcdSplit': 864, 'factors': [2, 3], 'afterNorm': [2, 3], 'afterSquare': [2, 3]}
