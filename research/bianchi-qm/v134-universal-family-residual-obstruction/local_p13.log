@@ -1,0 +1,16 @@
+p 13 quadratic nonsquare 2
+possible algebraic normalized trace pairs [(-4, 4), (-3, 1), (-2, -2), (-2, 0), (-2, 4), (-1, -3), (-1, -1), (-1, 1), (0, -4), (0, -2), (0, 0), (0, 2), (0, 4), (1, -3), (1, -1), (1, 1), (2, -2), (2, 0), (2, 4), (3, 1), (4, 4)]
+lambda 0 regular 8750 S1 accepted 1279 S2 accepted 119
+lambda 1 regular 8792 S1 accepted 1235 S2 accepted 126
+lambda 2 regular 8875 S1 accepted 1311 S2 accepted 124
+lambda 3 regular 8876 S1 accepted 1276 S2 accepted 138
+lambda 4 regular 8876 S1 accepted 1409 S2 accepted 134
+lambda 5 regular 8834 S1 accepted 1259 S2 accepted 141
+lambda 6 regular 8792 S1 accepted 1357 S2 accepted 136
+lambda 7 regular 8918 S1 accepted 1320 S2 accepted 142
+lambda 8 regular 8918 S1 accepted 1282 S2 accepted 133
+lambda 9 regular 8749 S1 accepted 1327 S2 accepted 117
+lambda 10 regular 8792 S1 accepted 1307 S2 accepted 128
+lambda 11 regular 8918 S1 accepted 1320 S2 accepted 142
+lambda 12 regular 8875 S1 accepted 1363 S2 accepted 136
+TOTAL 114965 17045 1716

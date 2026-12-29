@@ -1,0 +1,14 @@
+conic determinants [1/4, -50620*b**2/729 - 48316*b/243 - 9122206/729]
+conic intersection discriminant [130604150554624*b**2/531441 + 124661291548672*b/177147 + 23534813675782144/531441]
+line-conic dual tangency tests [3/4, 23/4, -52348*b**2/729 - 50044*b/243 - 9435703/729, -208960*b**2/729 - 199744*b/243 - 37674097/729]
+line-conic intersection resultants [542308*b**2/729 + 517972*b/243 + 97726261/729, 3297280*b**2/243 + 3149824*b/81 + 594293440/243]
+line-pair point values [-3, 16*b**2/27 + 16*b/9 + 2977/27]
+quartic discriminant 130604150554624*b**2/531441 + 124661291548672*b/177147 + 23534813675782144/531441 exact square root 815104*b**2/729 + 778240*b/243 + 146870272/729
+branch model: -x**2*(4*b**2/9 + 4*b/3 + 742/9) + x*z*(40*b**2/27 + 40*b/9 + 7240/27) + y**2 + z**2*(-4*b**2/9 - 4*b/3 - 715/9) lines [Matrix([
+[1],
+[1],
+[1]]), Matrix([
+[1],
+[2],
+[3]])]
+Regular exact model with Z(T) intersection. No Picard18 or Galois match is asserted.

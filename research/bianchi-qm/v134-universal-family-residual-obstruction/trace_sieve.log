@@ -1,0 +1,7 @@
+line directions 145 lambda 21 total 219240
+p,b 13 12 input 219240 bad 106114 mismatch 96201 survivors 16925
+p,b 29 10 input 16925 bad 1868 mismatch 14045 survivors 1012
+p,b 31 29 input 1012 bad 175 mismatch 788 survivors 49
+p,b 37 15 input 49 bad 15 mismatch 30 survivors 4
+p,b 41 2 input 4 bad 0 mismatch 4 survivors 0
+survivors []
