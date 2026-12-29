@@ -1,0 +1,6 @@
+target C points=148 a=11 square=121
+bad q=2 reason=zero
+bad q=11 reason=zero
+infinity S=627 trace=289
+p=13 good=168 bad=2 pass=0
+-315:12 -177:12 -127:12 -105:12 -33:12 3:12 9:6 17:6 45:12 125:12 231:12 255:12 289:18 363:12 441:6 
