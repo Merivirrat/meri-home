@@ -1,0 +1,42 @@
+J
+[ 0.3032271246844     1.01739931952    0.3934012838437  0.2130529655251]
+[ -1.050103966726  -0.6966284085281   -0.2130529655251  0.3934012838437]
+[ 0.3934012838437    1.230452285045  -0.09017415915926   -1.44350525057]
+[-0.8370510012013  -0.3934012838437    0.6239980356761  0.4835754430029]
+E0 positivity [0.4017484067]
+[0.6849771803]
+[ 1.058390278]
+[ 3.433395958]
+small solutions 350 numeric nullity 4
+relation [-2, 0, 1, 1, 0, 0] residual 2.0202e-63
+relation [-1, -1, 0, 0, 1, 0] residual 2.3614e-63
+relation [1, 0, -1, 0, 0, 1] residual 2.0392e-63
+NS candidates [Matrix([
+[ 0, -2, 0, 1],
+[ 2,  0, 1, 0],
+[ 0, -1, 0, 0],
+[-1,  0, 0, 0]]), Matrix([
+[0, -1, -1, 0],
+[1,  0,  0, 1],
+[1,  0,  0, 0],
+[0, -1,  0, 0]]), Matrix([
+[ 0, 1,  0, -1],
+[-1, 0,  0,  0],
+[ 0, 0,  0,  1],
+[ 1, 0, -1,  0]])]
+degree36 forms 9 smallest (4, 22, (np.int64(3), np.int64(-1), np.int64(4)), Matrix([
+[ 0, -1,  1, -1],
+[ 1,  0,  3, -1],
+[-1, -3,  0,  4],
+[ 1,  1, -4,  0]]))
+kernel type Smith? <module 'sympy.matrices.normalforms' from '/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/matrices/normalforms.py'>
+column counts [4, 4, 4, 4]
+polarized order4 [Matrix([
+[ 0,  0, -1, 1],
+[-1, -1,  1, 1],
+[ 0, -1,  0, 1],
+[-1, -1,  0, 1]]), Matrix([
+[0, 0,  1, -1],
+[1, 1, -1, -1],
+[0, 1,  0, -1],
+[1, 1,  0, -1]])]

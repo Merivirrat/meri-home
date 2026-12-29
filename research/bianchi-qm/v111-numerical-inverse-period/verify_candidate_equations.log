@@ -1,0 +1,14 @@
+equations degrees 8 24
+f1 fact -48*l*(2*b**2*l**3*z**4 + 8*b**2*l**3*z**3 + 12*b**2*l**3*z**2 + 8*b**2*l**3*z + 2*b**2*l**3 - 2*b**2*l**2*z**4 - 4*b**2*l**2*z**3 - 8*b**2*l**2*z**2 - 12*b**2*l**2*z - 6*b**2*l**2 + 2*b**2*l*z**4 + 12*b**2*l*z**2 + 6*b**2*l - 2*b**2*z**2 + 4*b**2*z - 2*b**2 + 10*b*l**3*z**4 + 40*b*l**3*z**3 + 60*b*l**3*z**2 + 40*b*l**3*z + 10*b*l**3 - 10*b*l**2*z**4 - 20*b*l**2*z**3 - 40*b*l**2*z**2 - 60*b*l**2*z - 30*b*l**2 + 10*b*l*z**4 + 60*b*l*z**2 + 30*b*l - 10*b*z**2 + 20*b*z - 10*b - 75*l**3*z**4 - 300*l**3*z**3 - 450*l**3*z**2 - 300*l**3*z - 75*l**3 + 75*l**2*z**4 + 150*l**2*z**3 + 300*l**2*z**2 + 450*l**2*z + 225*l**2 - 75*l*z**4 + 2364*l*z**2 - 225*l + 75*z**2 - 150*z + 75)
+deg l 3 9 deg z 4 12
+G basis degrees [(3, 3, 2), (0, 4, 2), (0, 0, 3)]
+exact coefficient 4 1 zero? True
+exact coefficient 4 2 zero? True
+exact coefficient 4 3 zero? True
+exact coefficient 4 4 zero? True
+exact coefficient 6 1 zero? True
+exact coefficient 6 2 zero? True
+exact coefficient 6 3 zero? True
+exact coefficient 6 4 zero? True
+exact coefficient 6 5 zero? True
+exact coefficient 6 6 zero? True
