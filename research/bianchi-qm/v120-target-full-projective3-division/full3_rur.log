@@ -1,0 +1,18 @@
+H=h3+ 0 h2
+deg 4 u0 maxlen 23
+deg 4 u1 maxlen 20
+deg 4 c maxlen 23
+deg 4 h0/H maxlen 30
+deg 4 h1/H maxlen 30
+deg 4 h2/H maxlen 27
+deg 4 h3/H maxlen 20
+deg 4 Hsq maxlen 25
+deg 36 u0 maxlen 192
+deg 36 u1 maxlen 189
+deg 36 c maxlen 196
+deg 36 h0/H maxlen 308
+deg 36 h1/H maxlen 308
+deg 36 h2/H maxlen 306
+deg 36 h3/H maxlen 190
+deg 36 Hsq maxlen 197
+all rational univariate representation numerators recovered

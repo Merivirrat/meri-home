@@ -1,0 +1,19 @@
+degree 4 coordinate and normalization identities PASS
+degree 4 coefficient 0 exact identity PASS
+degree 4 coefficient 1 exact identity PASS
+degree 4 coefficient 2 exact identity PASS
+degree 4 coefficient 3 exact identity PASS
+degree 4 coefficient 4 exact identity PASS
+degree 4 coefficient 5 exact identity PASS
+degree 4 coefficient 6 exact identity PASS
+degree 4 nonzero c,H² and separable u PASS
+degree 36 coordinate and normalization identities PASS
+degree 36 coefficient 0 exact identity PASS
+degree 36 coefficient 1 exact identity PASS
+degree 36 coefficient 2 exact identity PASS
+degree 36 coefficient 3 exact identity PASS
+degree 36 coefficient 4 exact identity PASS
+degree 36 coefficient 5 exact identity PASS
+degree 36 coefficient 6 exact identity PASS
+degree 36 nonzero c,H² and separable u PASS
+all 40 projective division classes certified by exact rational univariate identities

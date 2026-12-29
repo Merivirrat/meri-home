@@ -1,0 +1,121 @@
+# v120 — Exact complete projective 3-division data of the known QM6 target
+
+30 December 2026. Independent computational complement to v119.
+The target is the explicit genus-two curve from v36,
+over K=Q(w), w²=−19, with equation y²=2F(x) and the
+sixth-degree polynomial documented there. We calculate the
+complete set of 40 nonzero 3-torsion sign classes, and certify
+their exact characteristic-zero rational univariate
+representations. This concerns a known target, not a new
+Bianchi form. It does not itself prove comparison with the K3
+source; that is the separate v121 candidate proof.
+
+## 1. Find all residues at a carefully chosen prime
+
+The target has full quaternionic multiplication B6, with
+maximal order O3 of the local division algebra and prime
+ideal P3, P3²=3O3. If the half-trace of a good degree-one
+Frobenius is a, reduced norm of Frob−1 is p+1−a. Its
+divisibility by 9 implies Frob−1∈P3², so all A[3]
+is rational over that residue field (and one may twist the
+sextic locally by a nonsquare if the same holds for −a).
+
+The split prime p=2791, w=1308 has a=−79, and
+p+1−a=2871=9·319. In the other embedding w=1483,
+a=−83, so p+1+a=2709=9·301; twist by nonsquare3.
+Both residue sextics then have all 3-torsion rational.
+Change affine coordinate x=1/z, y'=y z³, using the
+reversed sextic F_rev.
+
+For u=z²+u1 z+u0 monic, look for
+    F_rev(z)=h(z)²+c u(z)³.
+Enumerate all p² choices of u; solve h mod u by the
+quadratic-algebra square-root formula, then lift h mod u²
+using the inverse 2h mod u. Check the seven
+coefficients of the polynomial identity exactly.
+The compiled C++ program full3_modp.cpp does this at
+p2791 (and reproduces the four sign classes over the
+smaller v110 test at p73). It enumerates exactly 40
+pairs ±h in each p2791 embedding. The residue files
+store one representative for each; the prime-to-residue
+torsion count is exactly (3⁴−1)/2=40.
+
+## 2. Exact lift and univariate data
+
+Choose q=u0+3u1, which separates all 40 residues in
+both embeddings. Lift the seven coefficient equations
+by their invertible Jacobians and lift the two roots
+of w²+19 p-adically. Use 1000 digits of base2791,
+then rational reconstruction in basis (1,w), combining
+the two embeddings for each coefficient. The polynomial
+R(q) has degree40 and factors over K as irreducible
+factors of degrees4 and36. Exact factor multiplication
+and rational coefficient data are included.
+
+Direct interpolation of u_i as a polynomial in q
+gives huge denominators. Instead, on each irreducible
+factor P(q), recover the numerator polynomials of the
+rational univariate representation
+    U_i(q)=A_i(q)/D(q),   D=P'(q).
+For a datum y_j at root q_j this numerator is
+sum_j y_j P(q)/(q−q_j), which avoids division by the
+large cross differences. Apply likewise to c and to
+the ratios h_i/H (H=h3 here, nonzero in both residue
+enumerations) and H². Divide c and H² in the second
+embedding by its nonsquare twist3, so both embeddings
+give the original untwisted target data.
+The complete RUR coefficients are in
+full3_rur_index.json and sixteen numerator JSON files.
+They are verified using exact arithmetic over K[q]/P.
+Raw 1000-digit lift data are not bundled; regenerate
+with full3_reconstruct.py 1000 (uses p3_lift_lib.py),
+then full3_rur.py (writes the monolithic RUR from
+which the compact split JSON files were made).
+
+## 3. Exact certificate — not only numerical data
+
+In each degree d=4,36 algebra, let A0,A1,C0 be the
+RUR numerators of u0,u1,c. Let B0,..,B3 be the
+numerators of h_i/H, and G the numerator of H².
+The verifier checks
+    A0+3 A1=q D,  B3=D,
+and every coefficient of the exact identity
+    F_rev D⁴
+      = D G (sum B_i z^i)²
+          + C0 (D z²+A1 z+A0)³
+in K[q]/P. It also verifies nonzero c,H² and
+discriminant of u. All fourteen coefficients and
+both coordinate/normalization identities are
+zero exactly, not just modulo p or to high precision.
+See verify_full3_rur.log. Since the target sextic is
+squarefree, the identity implies h and u are coprime
+(otherwise a common root is a repeated root of F_rev).
+Adjoin a square root of H² to recover h itself.
+
+Each of the resulting 40 distinct q-values thus
+gives a genuine nonzero 3-torsion sign class: the
+divisor of y'−h is 3(P+Q−D_infinity), with distinct
+finite x coordinates and no hyperelliptic pair, and
+c nonzero ensures the pole order at each infinity
+is as required. The degree-two Abel map has unique
+effective representative away from the hyperelliptic
+pencil. Distinct q's give distinct sign classes.
+The total is the full set of 80 nonzero points modulo
+sign. The degree4 orbit is the nonzero P3 sign classes
+(v110), and the degree36 orbit is the primitive
+sign classes in O3/P3². Irreducibility of the degree36
+factor gives transitivity on the 36 primitive sign
+classes. The projective unit group on O3/P3² has order
+36 (=9·4); hence the projective Galois image is full,
+and the primitive orbit is regular. The degree36
+field generated by one root is therefore already the
+Galois splitting field of the complete projective
+3-division data, with group F9⋊C4. Its degree4
+quotient is the v110 residual quartic over K.
+This supplies an independent characteristic-zero
+check of the target first radical image used in v119.
+
+All algebraic identities apply to user-authorized public
+project data. This is an independently useful explicit
+projective 3-division certificate even if an unrelated
+candidate comparison proof needs further review.
