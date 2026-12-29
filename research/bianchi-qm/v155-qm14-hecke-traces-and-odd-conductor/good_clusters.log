@@ -1,0 +1,9 @@
+D=109 splitting degree=24
+field disc=102719495051871559463182994302026022649856
+root embeddings 6
+D109 p5 w=1 component 1 poly=3*X^4 + 2*X^3 + X^2 + 2 #=3 trace=3
+D109 p5 w=1 component 2 poly=4*X^3 + X + 2 #=3 trace=3
+D=989 splitting degree=24
+field disc=14691813107252313553931954744462111445876736000000000000
+root embeddings 6
+D989 p7 inert poly=(6*x + 3)*X^6 + (x + 4)*X^3 + (x + 4) #=22 trace=14

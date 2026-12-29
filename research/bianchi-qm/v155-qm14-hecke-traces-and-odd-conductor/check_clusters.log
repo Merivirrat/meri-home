@@ -1,0 +1,8 @@
+109 3 inert root e 2 lc valuation 0 depths (Fraction(1, 1), Fraction(3, 2), Fraction(3, 2)) principal nu () rank2 conductor 2
+109 5 1 root e 1 lc valuation 0 depths (Fraction(2, 1), Fraction(4, 1)) principal nu (Fraction(12, 1), Fraction(18, 1)) rank2 conductor 0
+109 5 4 root e 1 lc valuation 3 depths (Fraction(1, 1), Fraction(3, 1)) principal nu (Fraction(9, 1), Fraction(15, 1)) rank2 conductor 2
+989 3 1 root e 1 lc valuation 3 depths (Fraction(-1, 1), Fraction(1, 1)) principal nu (Fraction(-3, 1), Fraction(3, 1)) rank2 conductor 2
+989 3 2 root e 1 lc valuation 3 depths (Fraction(-1, 1), Fraction(1, 1)) principal nu (Fraction(-3, 1), Fraction(3, 1)) rank2 conductor 2
+989 5 1 root e 2 lc valuation 0 depths (Fraction(2, 1), Fraction(5, 2), Fraction(7, 2)) principal nu () rank2 conductor 2
+989 5 4 root e 2 lc valuation 1 depths (Fraction(2, 1), Fraction(5, 2), Fraction(5, 2)) principal nu () rank2 conductor 2
+989 7 inert root e 1 lc valuation 0 depths (Fraction(1, 1),) principal nu (Fraction(6, 1),) rank2 conductor 0
