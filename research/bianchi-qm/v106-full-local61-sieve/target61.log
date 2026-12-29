@@ -1,0 +1,6 @@
+a, #C, half-trace: 8 32 15
+a, #C, half-trace: 54 68 -3
+target t,e2,t2 -45 6832 -11639
+target X**4 + 45*X**3 + 6832*X**2 + 167445*X + 13845841
+reciprocal quadratic discriminator 4465 nonintegral normalized trace -45/61
+all 24 matching points: non-scalar x and P != R, so smooth trace–norm lift
