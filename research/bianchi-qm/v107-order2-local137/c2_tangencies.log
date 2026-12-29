@@ -1,0 +1,13 @@
+co4 [-2*d*u1 + 2*d*v1 + th*(-2*u0 + 2*v0), th*(-v1 - 1) - v0, 2*th] co5 [th*(u1 - 1) + u0, 1, -1] co6 [-2*d*u1 + 2*d*v1 + th*(-2*u0*v1 + 2*u1*v0), -2*th*v1, th*(v1 + 1) - v0]
+invariant -4*d*v1*(th*u1 - th*v1 + u0 - v0)
+invariant (th*u1 - th + u0)*(-d*v1**2 - 2*d*v1 - d + v0**2)
+invariant -4*d*(th*u1 - th*v1 + u0*v1 - u1*v0)
+invariant -2*(4*d*th*u1*v1 + 2*d*th*u1 - 2*d*th*v1**2 - 4*d*th*v1 + d*u0*v1**2 + 4*d*u0*v1 + d*u0 - d*u1*v0*v1 - d*u1*v0 - d*v0*v1 - d*v0 + th*u0*v0*v1 - th*u0*v0 - th*u1*v0**2 + th*v0**2)
+rational 4*d*(d*v1**2 - 2*d*v1 + d + v0**2)*(4*d*u1*v1 + 4*d*u1 - 4*d*v1 + u0**2*v1**2 + 2*u0**2*v1 + u0**2 - 2*u0*u1*v0*v1 - 2*u0*u1*v0 + 2*u0*v0*v1 - 2*u0*v0 + u1**2*v0**2 - 2*u1*v0**2 + v0**2)
+imag 8*d*v0*(v1 - 1)*(4*d*u1*v1 + 4*d*u1 - 4*d*v1 + u0**2*v1**2 + 2*u0**2*v1 + u0**2 - 2*u0*u1*v0*v1 - 2*u0*u1*v0 + 2*u0*v0*v1 - 2*u0*v0 + u1**2*v0**2 - 2*u1*v0**2 + v0**2)
+rational 4*d*(d*v1**2 - 2*d*v1 + d + v0**2)*(-4*d*u1**2*v1 + 4*d*u1*v1**2 + 4*d*u1*v1 + u0**2*v1**2 + 2*u0**2*v1 + u0**2 - 2*u0*u1*v0*v1 + 2*u0*u1*v0 - 2*u0*v0*v1 - 2*u0*v0 + u1**2*v0**2 - 2*u1*v0**2 + v0**2)
+imag 8*d*v0*(v1 - 1)*(-4*d*u1**2*v1 + 4*d*u1*v1**2 + 4*d*u1*v1 + u0**2*v1**2 + 2*u0**2*v1 + u0**2 - 2*u0*u1*v0*v1 + 2*u0*u1*v0 - 2*u0*v0*v1 - 2*u0*v0 + u1**2*v0**2 - 2*u1*v0**2 + v0**2)
+f-g -4*(u1 - v1)*(-d*u1*v1 - d + u0*v0)
+sub product elimination -(u1 - v1)*(-d*u1*v1 - d + u0*v0)
+resultant in u0 16*(u1 - v1)**2*(v1 + 1)**2*(d**2*u1**2*v1**4 + 2*d**2*u1**2*v1**3 + d**2*u1**2*v1**2 + 2*d**2*u1*v1**3 + 4*d**2*u1*v1**2 + 2*d**2*u1*v1 + d**2*v1**2 + 2*d**2*v1 + d**2 - 2*d*u1**2*v0**2*v1**2 - 2*d*u1**2*v0**2*v1 + 2*d*u1*v0**2*v1**2 + 2*d*u1*v0**2 - 2*d*v0**2*v1 - 2*d*v0**2 + u1**2*v0**4 - 2*u1*v0**4 + v0**4)
+signed branch numerator -4*(th*v1 - th + v0)*(-d*u1*v1 - d + u0*v0)

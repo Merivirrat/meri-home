@@ -1,0 +1,4 @@
+12 106 16
+126 170 -16
+target -256 32606 324 (x + 137)**2*(x**2 - 18*x + 18769)
+smooth among first-trace hits 128
