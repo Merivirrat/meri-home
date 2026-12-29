@@ -1,0 +1,11 @@
+P=y^6+2*y^5+y^4-188*y^3-169*y^2+190*y+9311;
+bn=bnfinit(P,1);if(!bnfcertify(bn),error("class"));nf=bn.nf;
+S=concat(idealprimedec(nf,2),idealprimedec(nf,3));su=bnfsunit(bn,S);gens=concat([bn.tu[2]],concat(bn.fu,su[1])); if(#gens!=5,error("gens"));
+gvals=vector(32,k,Mod(prod(i=1,5,if(bittest(k-1,i-1),gens[i],1)),P));
+eps=nfbasistoalg(nf,[-4,1,-2,0,-1,1]~);
+Q=apply(v->nfbasistoalg(nf,v),[[48/5,-122/25,154/25,-16/25,43/25,-23/25]~,[1109/125,563/25,-1669/125,1144/125,1768/125,-2452/125]~]);
+E=ellinit([0,2*eps,0,-3*eps^2,0],nf);if(!ellisoncurve(E,Q),error("Q"));
+mask(x0)={for(k=1,#gvals,if(#nfroots(nf,x^2-x0/gvals[k]),return(k-1)));error("mask")};
+T1=[mask(-3),mask(-eps)];T2=[mask(eps),0];QQ=[mask(Q[1]),mask(Q[1]-eps)];
+Tor=[T1,T2,apply(v->bitxor(v[1],v[2]),[[T1[1],T2[1]],[T1[2],T2[2]]]),[0,0]];
+print("torsion classes=",Tor," Q=",QQ," Q nondivisible mod tors=",!setsearch(Set(Tor),QQ));

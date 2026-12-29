@@ -1,0 +1,15 @@
+P=y^3+y^2+15*y-1;bn=bnfinit(P,1);if(!bnfcertify(bn),error("class"));nf=bn.nf;d=Mod(y,P);q=-53*d;
+S=concat(idealprimedec(nf,2),concat(idealprimedec(nf,7),idealprimedec(nf,53)));su=bnfsunit(bn,S);gens=concat([bn.tu[2]],concat(bn.fu,su[1]));if(#gens!=8,error("gens"));
+gs=vector(256,k,Mod(prod(i=1,8,if(bittest(k-1,i-1),gens[i],1)),P));
+e2=q;e3=-7*q;A=ellinit([0,-3*q,0,4*q^2,0],nf);Q=[212,371*d^2-1060*d+3233];if(!ellisoncurve(A,Q),error("Q"));
+E=ellinit([0,-e2-e3,0,e2*e3,0],nf);R=[Q[2]^2/Q[1]^2,Q[2]*(1-4*q^2/Q[1]^2)];if(!ellisoncurve(E,R),error("isogeny"));
+mask(x0)={for(k=1,#gs,if(#nfroots(nf,x^2-x0/gs[k]),return(k-1)));error("mask")};
+T1=[mask(e2*e3),mask(-e2)];T2=[mask(e2),mask(e2*(e2-e3))];RR=[mask(R[1]),mask(R[1]-e2)];
+Tor=[T1,T2,[bitxor(T1[1],T2[1]),bitxor(T1[2],T2[2])],[0,0]];
+print("torsion classes=",Tor," R=",RR," R nondivisible mod tors if no additional torsion=",!setsearch(Set(Tor),RR));
+print("torsion=",elltors(E));
+for(p=5,11,if(!isprime(p),next);rr=polrootsmod(P,p);for(k=1,#rr,EE=ellinit(apply(v->subst(lift(v),y,rr[k]),E[1..5]));if(#EE==0,next);print("p=",p," #=",ellcard(EE))));
+print("A Q alpha=",mask(Q[1])," A T alpha=",mask(A.a4));
+print("E' first T x-mask=",mask(e2*e3)," other T x-mask=",mask(e2)," R x-mask=",mask(R[1]));
+print("A torsion=",elltors(A)," q or -7q squares? ",nfroots(nf,x^2-q)," ",nfroots(nf,x^2+7*q));
+for(p=5,11,if(!isprime(p),next);rr=polrootsmod(P,p);for(k=1,#rr,EE=ellinit(apply(v->subst(lift(v),y,rr[k]),A[1..5]));if(#EE==0,next);print("A p=",p," #=",ellcard(EE))));
