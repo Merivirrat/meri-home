@@ -1,0 +1,8 @@
+compact chart {A: 1} zero or empty [Poly(B + 1, B, C, modulus=101), Poly(C - 41, B, C, modulus=101)]
+compact chart {A: 0, B: 1} zero or empty [Poly(1, C, modulus=101)]
+remaining vertex admissible? False
+(0, 1, 2) zero-dimensional True Groebner [Poly(z - 32, z, B, C, modulus=101), Poly(B + 1, z, B, C, modulus=101), Poly(C - 41, z, B, C, modulus=101)]
+compact chart {A: 1} zero or empty [Poly(B + 1, B, C, modulus=101), Poly(C + 37, B, C, modulus=101)]
+compact chart {A: 0, B: 1} zero or empty [Poly(1, C, modulus=101)]
+remaining vertex admissible? False
+(3, 4, 5) zero-dimensional True Groebner [Poly(z + 30, z, B, C, modulus=101), Poly(B + 1, z, B, C, modulus=101), Poly(C + 37, z, B, C, modulus=101)]
