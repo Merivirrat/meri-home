@@ -1,0 +1,18 @@
+f=y^3+y^2+15*y-1;bn=bnfinit(f,1);nf=bn.nf;d=Mod(y,f);q=-53*d;
+if(!bnfcertify(bn)||bn.no!=1,error("field"));
+a=5*q;b=8*q^2;
+A=ellinit([0,a,0,b,0],nf);B=ellinit([0,-2*a,0,a^2-4*b,0],nf);
+Q=[53/2*(d+1)^2,1007/2*d^2+2173*d-53/2];
+Pdual=[-5/2*d^2+11*d-3/2,361/2*d^2-508*d+47/2];
+R=[Pdual[2]^2/(4*Pdual[1]^2),Pdual[2]*(1-(a^2-4*b)/Pdual[1]^2)/8];
+if(!ellisoncurve(A,Q)||!ellisoncurve(B,Pdual)||!ellisoncurve(A,R),error("points"));
+S=concat(idealprimedec(nf,2),concat(idealprimedec(nf,7),idealprimedec(nf,53)));
+gens=concat([bn.tu[2]],concat(bn.fu,bnfsunit(bn,S)[1]));
+gs=vector(256,k,prod(i=1,8,if(bittest(k-1,i-1),gens[i],1)));
+mask(xx)={for(m=1,#gs,if(#nfroots(nf,x^2-xx/gs[m]),return(m-1)));return(-1)};
+print("Q=",Q," alpha=",mask(Q[1]));
+print("dual P=",Pdual," alpha=",mask(Pdual[1]));
+print("dual-image R=",R," alpha=",mask(R[1]));
+print("E torsion alpha=",mask(b)," E' torsion alpha=",mask(a^2-4*b));
+if([mask(Q[1]),mask(Pdual[1]),mask(R[1]),mask(b),mask(a^2-4*b)]!=[68,1,0,6,48],error("masks"));
+print("Q,R,T independent in E/2E (isogeny argument in proof), exact rank2 by v146 upper bound.");

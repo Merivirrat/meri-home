@@ -1,0 +1,26 @@
+class=1 S class=1 gens=[[-1, 0, 0]~, [-1, 2, 0]~, [1, -1, 0]~, [0, 1, 0]~, [-2, 0, 1]~, [0, -2, -3]~, [-1, 0, 2]~, [4, 2, 3]~]
+local p=2 e=1 f=1 unit quotient=[2, 2] dim Kummer=3 pi=[2, 0, 0]~
+torsion local rank=1
+local witness p=2 rank=2 x=[-1477/4, 744, 7/2]~ code=32 tries=9
+local witness p=2 rank=3 x=[-271, 662, 48]~ code=54 tries=33
+local basis p=2 rank=3 basis=[0, 0, 0, 10, 22, 32]
+local p=2 e=2 f=1 unit quotient=[2, 2, 2] dim Kummer=4 pi=[0, 1, 0]~
+torsion local rank=2
+local witness p=2 rank=3 x=[-390, 839, -7]~ code=12 tries=33
+local witness p=2 rank=4 x=[-755/2, 1473/2, -9]~ code=64 tries=61
+local basis p=2 rank=4 basis=[0, 0, 0, 12, 0, 36, 100, 128]
+local p=7 e=1 f=1 unit quotient=[2] dim Kummer=2 pi=[7, 0, 0]~
+torsion local rank=1
+local witness p=7 rank=2 x=[-18153/49, 36336/49, -22/49]~ code=2 tries=84
+local basis p=7 rank=2 basis=[0, 2, 0, 11]
+local p=7 e=1 f=2 unit quotient=[2] dim Kummer=2 pi=[7, 0, 0]~
+torsion local rank=2
+local basis p=7 rank=2 basis=[0, 2, 0, 9]
+local p=53 e=1 f=1 unit quotient=[2] dim Kummer=2 pi=[53, 0, 0]~
+torsion local rank=2
+local basis p=53 rank=2 basis=[0, 0, 4, 9]
+local p=53 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[18, 2, 0]~
+torsion local rank=2
+local basis p=53 rank=2 basis=[0, 2, 0, 8]
+surviving squareclass pairs=[[0, 0], [0, 66], [48, 2], [48, 64], [65, 6], [65, 68], [113, 4], [113, 70]]
+Selmer dim upper=3 rank upper=1

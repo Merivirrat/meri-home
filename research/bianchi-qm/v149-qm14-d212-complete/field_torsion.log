@@ -1,0 +1,5 @@
+quartic Galois [24, -1, 1, "S4"] disc=-13568 cubic disc=-212
+untwist 1 counts at p5,11=[8, 8]
+untwist 1 torsion via exact checks = C2
+untwist 2 counts at p5,11=[2, 12]
+untwist 2 torsion via exact checks = C2

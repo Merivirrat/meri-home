@@ -1,0 +1,5 @@
+Q=[Mod(53/2*y^2 + 53*y + 53/2, y^3 + y^2 + 15*y - 1), Mod(1007/2*y^2 + 2173*y - 53/2, y^3 + y^2 + 15*y - 1)] alpha=68
+dual P=[Mod(-5/2*y^2 + 11*y - 3/2, y^3 + y^2 + 15*y - 1), Mod(361/2*y^2 - 508*y + 47/2, y^3 + y^2 + 15*y - 1)] alpha=1
+dual-image R=[Mod(-47*y^2 - 143*y + 46, y^3 + y^2 + 15*y - 1), Mod(-1949/2*y^2 - 9153*y + 887/2, y^3 + y^2 + 15*y - 1)] alpha=0
+E torsion alpha=6 E' torsion alpha=48
+Q,R,T independent in E/2E (isogeny argument in proof), exact rank2 by v146 upper bound.

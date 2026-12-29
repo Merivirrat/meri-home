@@ -1,0 +1,7 @@
+field_torsion.log: byte-identical
+A_dual_full2.log: byte-identical
+independent_A_dual_rank.log: byte-identical
+A_chabauty.log: byte-identical
+independent_A_chabauty.log: byte-identical
+independent_B_rank.log: byte-identical
+D212 exact torsion, rank-one A, two independent Chabauty checks and rank-two B all passed.

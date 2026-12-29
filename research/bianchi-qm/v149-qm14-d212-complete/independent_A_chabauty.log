@@ -1,0 +1,7 @@
+p=31 d=[6, 7, 17]~ #E=[40, 24, 40]
+Q log/p=[19, 25, 26] normal=[25, -19, 0; 26, 0, -19]
+fully split t tests=[6, 13, 27] total sign charts=48
+nonempty affine rows=2
+ROW [27, [25, 8, 10], [26, 26, 26], [1, 20, 10], [30], [21, 26]~]
+ROW [27, [25, 8, 10], [26, 26, 26], [30, 11, 21], [30], [10, 5]~]
+known Q has t=-4 and reaches exactly the two sign charts with -Q.
