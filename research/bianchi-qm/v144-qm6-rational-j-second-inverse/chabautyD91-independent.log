@@ -1,0 +1,54 @@
+good reduction: degree=8 gcd degree=0
+p=59 w=26 z residues=[25, 48, 45] m residues=[56, 39, 23] M=[56, 56, 56]
+q valuations=[1, 1, 1] normalized MW log line=[17, 39, 49]
+disc 1,4,5 lifts=[5, 6] scaled logs=[[45, 51, 18], [16, 21, 48]] intercept=[13, 24, 45] deriv=[30, 29, 30] residues=[] transverse=1
+disc 1,4,54 lifts=[5, 6] scaled logs=[[14, 8, 41], [43, 38, 11]] intercept=[46, 35, 14] deriv=[29, 30, 29] residues=[] transverse=1
+disc 1,7,2 lifts=[5, 6] scaled logs=[[37, 30, 1], [5, 43, 16]] intercept=[20, 24, 44] deriv=[27, 13, 15] residues=[] transverse=1
+disc 1,7,57 lifts=[5, 6] scaled logs=[[22, 29, 58], [54, 16, 43]] intercept=[39, 35, 15] deriv=[32, 46, 44] residues=[] transverse=1
+disc 1,8,4 lifts=[5, 6] scaled logs=[[0, 16, 39], [6, 31, 14]] intercept=[29, 0, 46] deriv=[6, 15, 34] residues=[] transverse=1
+disc 1,8,55 lifts=[5, 6] scaled logs=[[0, 43, 20], [53, 28, 45]] intercept=[30, 0, 13] deriv=[53, 44, 25] residues=[] transverse=1
+disc 1,20,14 lifts=[5, 6] scaled logs=[[14, 51, 18], [4, 41, 28]] intercept=[5, 42, 27] deriv=[49, 49, 10] residues=[] transverse=1
+disc 1,20,45 lifts=[5, 6] scaled logs=[[45, 8, 41], [55, 18, 31]] intercept=[54, 17, 32] deriv=[10, 10, 49] residues=[] transverse=1
+disc 1,21,29 lifts=[5, 6] scaled logs=[[8, 55, 26], [27, 37, 55]] intercept=[31, 27, 58] deriv=[19, 41, 29] residues=[] transverse=1
+disc 1,21,30 lifts=[5, 6] scaled logs=[[51, 4, 33], [32, 22, 4]] intercept=[28, 32, 1] deriv=[40, 18, 30] residues=[] transverse=1
+disc 1,23,16 lifts=[5, 6] scaled logs=[[50, 28, 52], [53, 8, 51]] intercept=[35, 10, 57] deriv=[3, 39, 58] residues=[] transverse=1
+disc 1,23,43 lifts=[5, 6] scaled logs=[[9, 31, 7], [6, 51, 8]] intercept=[24, 49, 2] deriv=[56, 20, 1] residues=[] transverse=1
+disc 1,25,13 lifts=[5, 6] scaled logs=[[57, 19, 15], [45, 50, 52]] intercept=[58, 41, 7] deriv=[47, 31, 37] residues=[] transverse=1
+disc 1,25,46 lifts=[5, 6] scaled logs=[[2, 40, 44], [14, 9, 7]] intercept=[1, 18, 52] deriv=[12, 28, 22] residues=[] transverse=1
+disc 1,26,6 lifts=[5, 6] scaled logs=[[3, 48, 25], [34, 15, 37]] intercept=[25, 36, 24] deriv=[31, 26, 12] residues=[] transverse=1
+disc 1,26,53 lifts=[5, 6] scaled logs=[[56, 11, 34], [25, 44, 22]] intercept=[34, 23, 35] deriv=[28, 33, 47] residues=[] transverse=1
+disc 1,27,18 lifts=[5, 6] scaled logs=[[18, 2, 36], [31, 5, 41]] intercept=[12, 46, 11] deriv=[13, 3, 5] residues=[] transverse=1
+disc 1,27,41 lifts=[5, 6] scaled logs=[[41, 57, 23], [28, 54, 18]] intercept=[47, 13, 48] deriv=[46, 56, 54] residues=[] transverse=1
+disc 1,28,1 lifts=[5, 6] scaled logs=[[4, 34, 48], [51, 13, 52]] intercept=[5, 21, 28] deriv=[47, 38, 4] residues=[] transverse=1
+disc 1,28,58 lifts=[5, 6] scaled logs=[[55, 25, 11], [8, 46, 7]] intercept=[54, 38, 31] deriv=[12, 21, 55] residues=[] transverse=1
+disc 1,29,13 lifts=[5, 6] scaled logs=[[32, 8, 40], [44, 39, 3]] intercept=[31, 30, 48] deriv=[12, 31, 22] residues=[] transverse=1
+disc 1,29,46 lifts=[5, 6] scaled logs=[[27, 51, 19], [15, 20, 56]] intercept=[28, 29, 11] deriv=[47, 28, 37] residues=[] transverse=1
+disc 1,31,22 lifts=[5, 6] scaled logs=[[43, 6, 50], [36, 29, 53]] intercept=[19, 9, 35] deriv=[52, 23, 3] residues=[] transverse=1
+disc 1,31,37 lifts=[5, 6] scaled logs=[[16, 53, 9], [23, 30, 6]] intercept=[40, 50, 24] deriv=[7, 36, 56] residues=[] transverse=1
+disc 1,33,5 lifts=[5, 6] scaled logs=[[14, 31, 22], [40, 21, 26]] intercept=[2, 22, 2] deriv=[26, 49, 4] residues=[] transverse=1
+disc 1,33,54 lifts=[5, 6] scaled logs=[[45, 28, 37], [19, 38, 33]] intercept=[57, 37, 57] deriv=[33, 10, 55] residues=[] transverse=1
+disc 1,35,2 lifts=[5, 6] scaled logs=[[41, 1, 56], [14, 47, 12]] intercept=[58, 7, 40] deriv=[32, 46, 15] residues=[] transverse=1
+disc 1,35,57 lifts=[5, 6] scaled logs=[[18, 58, 3], [45, 12, 47]] intercept=[1, 52, 19] deriv=[27, 13, 44] residues=[] transverse=1
+disc 1,36,19 lifts=[5, 6] scaled logs=[[34, 47, 57], [0, 22, 32]] intercept=[27, 54, 5] deriv=[25, 34, 34] residues=[] transverse=1
+disc 1,36,40 lifts=[5, 6] scaled logs=[[25, 12, 2], [0, 37, 27]] intercept=[32, 5, 54] deriv=[34, 25, 25] residues=[] transverse=1
+disc 1,39,4 lifts=[5, 6] scaled logs=[[52, 48, 29], [38, 46, 54]] intercept=[4, 58, 22] deriv=[45, 57, 25] residues=[] transverse=1
+disc 1,39,55 lifts=[5, 6] scaled logs=[[7, 11, 30], [21, 13, 5]] intercept=[55, 1, 37] deriv=[14, 2, 34] residues=[] transverse=1
+disc 1,40,20 lifts=[5, 6] scaled logs=[[9, 46, 36], [24, 2, 51]] intercept=[52, 30, 20] deriv=[15, 15, 15] residues=[19] transverse=1
+disc 1,40,39 lifts=[5, 6] scaled logs=[[50, 13, 23], [35, 57, 8]] intercept=[7, 29, 39] deriv=[44, 44, 44] residues=[19] transverse=1
+disc 1,41,7 lifts=[5, 6] scaled logs=[[20, 56, 36], [38, 54, 42]] intercept=[48, 7, 6] deriv=[18, 57, 6] residues=[] transverse=1
+disc 1,41,52 lifts=[5, 6] scaled logs=[[39, 3, 23], [21, 5, 17]] intercept=[11, 52, 53] deriv=[41, 2, 53] residues=[] transverse=1
+disc 1,44,14 lifts=[5, 6] scaled logs=[[40, 21, 33], [29, 57, 12]] intercept=[36, 18, 20] deriv=[48, 36, 38] residues=[] transverse=1
+disc 1,44,45 lifts=[5, 6] scaled logs=[[19, 38, 26], [30, 2, 47]] intercept=[23, 41, 39] deriv=[11, 23, 21] residues=[] transverse=1
+disc 1,46,19 lifts=[5, 6] scaled logs=[[26, 1, 25], [28, 29, 48]] intercept=[16, 38, 28] deriv=[2, 28, 23] residues=[] transverse=1
+disc 1,46,40 lifts=[5, 6] scaled logs=[[33, 58, 34], [31, 30, 11]] intercept=[43, 21, 31] deriv=[57, 31, 36] residues=[] transverse=1
+disc 1,52,16 lifts=[5, 6] scaled logs=[[51, 18, 27], [54, 38, 28]] intercept=[36, 36, 22] deriv=[3, 20, 1] residues=[] transverse=1
+disc 1,52,43 lifts=[5, 6] scaled logs=[[8, 41, 32], [5, 21, 31]] intercept=[23, 23, 37] deriv=[56, 39, 58] residues=[] transverse=1
+disc 1,56,6 lifts=[5, 6] scaled logs=[[45, 47, 47], [5, 16, 43]] intercept=[9, 25, 8] deriv=[19, 28, 55] residues=[] transverse=1
+disc 1,56,53 lifts=[5, 6] scaled logs=[[14, 12, 12], [54, 43, 16]] intercept=[50, 34, 51] deriv=[40, 31, 4] residues=[] transverse=1
+disc 1,58,20 lifts=[5, 6] scaled logs=[[6, 34, 11], [52, 29, 13]] intercept=[12, 0, 1] deriv=[46, 54, 2] residues=[] transverse=1
+disc 1,58,39 lifts=[5, 6] scaled logs=[[53, 25, 48], [7, 30, 46]] intercept=[47, 0, 58] deriv=[13, 5, 57] residues=[] transverse=1
+disc 2,0,21 lifts=[5, 6] scaled logs=[[15, 35, 53], [22, 47, 33]] intercept=[39, 34, 35] deriv=[7, 12, 39] residues=[] transverse=1
+disc 2,0,38 lifts=[5, 6] scaled logs=[[44, 24, 6], [37, 12, 26]] intercept=[20, 25, 24] deriv=[52, 47, 20] residues=[] transverse=1
+records 48 possible [[1, 40, 20, 1, 1, [19]], [1, 40, 39, 1, 1, [19]]]
+known u=40 v=39 offset=19
+two possible discs; verify known point residues and transversality.
