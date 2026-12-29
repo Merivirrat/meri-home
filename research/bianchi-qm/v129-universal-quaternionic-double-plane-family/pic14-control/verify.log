@@ -1,0 +1,7 @@
+conic intersection polynomial (degree4 and squarefree) t**4 + t**3 + 3*t**2 + 3*t + 3
+dual tangency test 3
+dual tangency test 6
+dual tangency test 4
+dual tangency test 2
+all 13 branch intersections geometrically distinct; smooth K3 resolution at 7
+Frobenius polynomial X**8 - 5*X**7 + 56*X**6 - 343*X**5 + 3430*X**4 - 16807*X**3 + 134456*X**2 - 588245*X + 5764801 ; normalized no cyclotomic factor; geometric Picard=14

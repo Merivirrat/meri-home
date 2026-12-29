@@ -1,0 +1,6 @@
+universal conics determinants 1/4 1
+quartic restriction u**4 + u**2*v**2 + v**4 discriminant 144
+line tangency tests [23/4, 14, 14, 38] resultants excluding common conic intersections [39, 273] line-pair point evaluations [-2, 3]
+d5 smooth cubic x*y**2 + z*(-x**2 + y*z) restriction u**5*v line discriminants (-3, -23)
+d7 cubics -x**3 + x*z**2 + y**2*z - z**3 -x**3 + 2*x*z**2 + y**2*z - z**3 difference x*z**2 restricted linear divisor x=0: z*(y - z)*(y + z)
+all rational regularity controls PASS

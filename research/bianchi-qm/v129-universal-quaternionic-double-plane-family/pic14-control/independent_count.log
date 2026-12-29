@@ -1,0 +1,6 @@
+mod7 regularity 2 2 u**4 + u**3 + 3*u**2 + 3*u + 3 [6, 1, 5, 4] [1, 6] [3, 2]
+f 1 affine/infinity (3, 2) S 5
+f 2 affine/infinity (-85, -2) S -87
+f 3 affine/infinity (312, 2) S 314
+f 4 affine/infinity (-5561, -2) S -5563
+Euler polynomial X**8 - 5*X**7 + 56*X**6 - 343*X**5 + 3430*X**4 - 16807*X**3 + 134456*X**2 - 588245*X + 5764801 normalized cyclotomic gcd orders []
