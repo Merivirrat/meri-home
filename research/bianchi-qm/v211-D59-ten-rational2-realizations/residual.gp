@@ -1,0 +1,5 @@
+default(parisizemax,4000000000);
+B=bnfinit(y^2-y+15,1);if(!bnfcertify(B)||B.no%2==0,error("base class"));a=Mod(y,B.pol);J=[idealhnf(B,-30+4*a),idealhnf(B,30+12*a,-60+14*a),idealhnf(B,60,20*a)];PL=[[7,19,29],[7,17,29],[7,17,19]];
+rank3(C,ps)={my(M=matid(poldegree(C.pol)),S=idealprimedec(C,2),Rt,ix,W=List());for(i=1,#S,M=idealmul(C,M,S[i]));Rt=bnrinit(C,M,1);ix=select(i->Rt.cyc[i]%3==0,vector(#Rt.cyc,i,i));if(#ix==0,return([0,0,0]));for(i=1,#ps,my(PQ=idealprimedec(C,ps[i]));for(j=1,#PQ,my(v=bnrisprincipal(Rt,PQ[j],0));listput(W,vecextract(v,ix)));if(matrank(Mat(Vec(W))*Mod(1,3))==#ix,return([#ix,#ix,i])));[#ix,matrank(Mat(Vec(W))*Mod(1,3)),#ps]};
+for(k=1,3,S=Set(concat(idealfactor(B,J[k])[,1]~,idealprimedec(B,2)));G=concat(apply(z->Mod(z,B.pol),bnfsunit(B,S)[1]),[-1]);if(#G!=5,error("S rank"));ps=PL[k];z=rank3(B,ps);print("base ",[k,z]);if(z[1]!=z[2],error("cyclic case rank"));for(m=1,2^#G-1,d=prod(i=1,#G,G[i]^bittest(m,i-1));C=bnfinit(polredabs(rnfequation(B,x^2-d)),1);if(!bnfcertify(C),error("BNF"));z=rank3(C,ps);if(z[1]!=z[2],error("S3 case rank"));print([k,m,z,C.disc])));
+print("PASS");
