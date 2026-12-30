@@ -1,0 +1,5 @@
+default(parisizemax,4000000000);
+read("data.gp");
+for(k=1,#LL,E=ellinit(MODELS[k],B);J=JJ[k];if(ellglobalred(E)[1]!=J,error("conductor",LL[k]));if(vector(100,i,ellap(E,A[i][3]))!=TR[k],error("trace",LL[k]));print(LL[k]," conductor ",J," signed100/100 exact");S=Set(concat(idealfactor(B,J)[,1]~,idealprimedec(B,2)));G=concat(apply(g->Mod(g,B.pol),bnfsunit(B,S)[1]),[-1]);print("basis ",G);for(i=1,100,Q=A[i][3];if(Q.p!=2&&idealval(B,J,Q)==0,if(TR[k][i]%2!=0,error("odd trace"));F=nfmodprinit(B,Q);nq=A[i][1];v=vector(#G,j,if(nfmodpr(B,G[j],F)^((nq-1)/2)==1,0,1));print([k,nq,A[i][2],TR[k][i],v]))));
+for(k=1,#LL,if(k==2||k==5||k==6,J=JJ[k];E=ellinit(MODELS[k],B);P=idealprimedec(B,3);Q=select(Q->idealhnf(B,Q)[1,2]==0,P)[1];if(idealval(B,J,Q)!=1,error("bad exponent"));S=Set(concat(idealfactor(B,J)[,1]~,idealprimedec(B,2)));G=concat(apply(g->Mod(g,B.pol),bnfsunit(B,S)[1]),[-1]);F=nfmodprinit(B,Q);v=vector(#G,j,if(nfmodpr(B,G[j]/3^idealval(B,G[j],Q),F)==1,0,1));U=ellap(E,Q);idx=select(i->A[i][3]==Q,vector(100,i,i))[1];if(abs(U)!=1||TR[k][idx]!=U,error("local Hecke"));print("local ",[k,3,0,4*U,v])));
+print("PASS");
