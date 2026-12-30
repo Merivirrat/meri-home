@@ -1,0 +1,2 @@
+D=1590;sg=[1,-1,-1,-1];P=Vec(factor(D)[,1]);W=select(m->prod(j=1,#P,if(m%P[j]==0,sg[j],1))==1,divisors(D));print(W);
+for(i=1,#divisors(D),m=divisors(D)[i];if(setsearch(Set(W),m),next);ds=if(m==2,[-4,-8],if(m%4==3,[-m,-4*m],[-4*m]));pr=Vec(factor(D/m)[,1]);for(j=1,#ds,d=ds[j];Dk=coredisc(d);c=sqrtint(d/Dk);n=qfbclassno(d)*prod(k=1,#pr,if(c%pr[k]==0,0,1-kronecker(Dk,pr[k])));if(n,print([m,d,n/8,kronecker(Dk,11)]))));

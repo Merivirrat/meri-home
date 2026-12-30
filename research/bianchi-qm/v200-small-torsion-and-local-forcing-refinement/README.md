@@ -1,0 +1,44 @@
+# v200 — Six more discriminants, a small-torsion lemma, and the two possible direct local forcing fields
+
+**Scope.** This adds six new discriminants D=215,314,1326,1410,1590,1770 to the 67 of v198, thus 73 of the 85 level-one discriminants with genus-zero star quotient in the cited candidate list. The theorem is about exclusion of arbitrary-order full division QM geometric realizations as in v195, not unrestricted generalized Eichler–Shimura. A new geometric elementary argument handles odd torsion without needing to exclude it. The final part strengthens the v199 local Brauer discussion using already published all-place temperedness. Exact modular-symbol and CM computations have been independently replayed.
+
+## 1. Small torsion on a hyperelliptic quotient
+
+Let Y=X_D/W be hyperelliptic of genus g≥2 with involution h induced by a nonidentity residual Atkin–Lehner coset. Let H be the hyperelliptic degree-two fiber class over an algebraic closure, rational as a Picard-scheme class. Suppose E=P+P^c is the trace divisor of a quadratic point of Y and T=[E−H] is rational of torsion order n.
+
+**Lemma.** If n≤g, then E is invariant under h. In particular T is 2-torsion; if n is odd, T=0 and E is in the hyperelliptic pencil. The earlier exponent-two criterion in v198 also implies invariance outside the hyperelliptic pencil by uniqueness (and invariance inside it).
+
+Proof: over an algebraic closure let pi:Y→P¹ be the hyperelliptic map, H=pi^*O(1). Since pi_*O_Y=O⊕O(−g−1), for n≤g all sections of O_Y(nH) are pulled back from H⁰(P¹,O(n)). The torsion relation gives nE linearly equivalent to nH, so the effective divisor nE is the pullback of a degree-n divisor and invariant under h. Hence E itself is invariant; h acts by −1 on Jac(Y), giving T=−T. If n is odd and exact, n=1. No assumption about a rational origin or split base conic is needed because this equivalence of effective divisors is over an algebraic closure. Consequently, if the entire rational Jacobian is finite with largest element order ≤g, or killed by 2, then every non-CM quadratic point upstairs has rational star image, as in v198. This is a simple linear-system strengthening of the earlier criterion, avoiding a potentially difficult odd torsion exclusion.
+
+Apply the JL sign and finite Hecke determinant method of v198. For D215 and D314, the sign (−,+) yields a hyperelliptic quotient of genus 6 and rank-zero Jacobian with rational torsion order dividing 3. The exact nonzero central-symbol vectors are [0,0,0,−2,0,0] and [0,−10,4,−2,6,2]. The independent script smalltors.gp/log supplies good order data and prime-specific torsion bound 3. Thus any trace has n≤3≤g, proving the assertion for both D without proving torsion trivial.
+
+## 2. Three more JL sign certificates
+
+With increasing prime order and the same exact method:
+|D|sign character|g(Y)|torsion upper bound|
+|---:|---|---:|---:|
+|1326|−,−,+,−|2|1|
+|1410|−,−,−,+|2|2|
+|1770|−,−,+,−|2|1|
+
+All three have nonzero exact central modular symbol, zero full star differential space, and good Frobenius determinant bounds as recorded in scan.gp/log. They satisfy the genus≥2 criterion of v198, and no equation is required.
+
+## 3. D1590: CM branch orbit without equations
+
+The character (+,−,−,−) gives genus 2, two rank-zero new factors with central symbols 6 and −14. Its good reduction order at 11 is 14*10=140, and prime-specific bounds (products of the factor orders in the exact log) give rational torsion upper bound 4. The Ogg fixed-point computation, checked in d1590blocks.gp, gives nonempty branch blocks: orders of discriminants −3 and −795, both singleton, and −6360, size four. The last is a quotient of the CM class group for the fundamental discriminant −6360, order 32, by the subgroup of W ramified-prime classes of size 8. The kernel W (product divisors) is [1,2,15,30,159,265,318,530]; the reduced corresponding quadratic forms are explicitly listed in d1590.log. The quadratic class group is C4²×C2, and 11 is split. The form Qfb(11,8,146) at 11 is not in that subgroup but has square Qfb(15,0,106) inside it. Hence Frobenius translates by an order-two element of the four-element quotient, acting by two two-cycles. The two singleton branch points are fixed, so the full branch cycle type at 11 is (1,1,2,2).
+
+The Artin action uses the classical CM reciprocity and AL ramified-ideal action of González–Rotger Theorem 5.8 and Lemma 5.9 (as in v198). Three disjoint finite-residue Galois-stable pairs yield a rank-two subgroup of J(F11)[2]; since v2(140)=2 it is the entire finite 2-primary group. Rational 2-torsion injects into that group and there is no odd torsion by the global good-prime bound. Thus J(Q) is killed by2 and v198 applies. These CM computations were independently replayed.
+
+## 4. Refined equal-characteristic local Schur forcing (conditional only on same-p input)
+
+v199 deliberately separated the equal-residual-characteristic isocrystal proof from published Varma local–global compatibility. Its additional concern about purity and integrality at bad principal-series places can be discharged using published inputs: [Boxer–Calegari–Gee–Newton–Thorne, Theorem A and Theorem 7.1.1](https://arxiv.org/pdf/2309.15880#page=68) establishes temperedness for **all finite places** of a parallel-weight algebraic cusp form over an imaginary CM field. For the arithmetic weight-two normalized principal-series Weil parameter, both Frobenius eigenvalues have complex absolute value sqrt(q_v), also at bad places. At an auxiliary coefficient prime l≠p, Varma's published theorem identifies the semisimple WD parameter with the automorphic one. Thus its Frobenius eigenvalues are algebraic units at all finite primes away from p (compact continuous Galois representation and determinant). Rational trace applies to every Weil element by the all-embeddings argument in v195.
+
+In a nonscalar principal-series parameter chi1⊕chi2, take a Weil element w with distinct eigenvalues. Solving the two rational linear equations for traces of g and wg expresses the two character values for every g in the same quadratic or split algebra E_v. At the coefficient prime p, suppose both Newton slopes are 1/2 and E_v⊗Q_p is nontrivial split. The centralizer Brauer formula of v199 forces C_p division. At residue degree one each eigenvalue of the local Frobenius has p-valuation 1/2, hence cannot be in Q_p; so this condition requires residue degree two, i.e. inert p for our imaginary quadratic K. Now q_v=p² and both p-adic Frobenius roots have valuation 1. The normalized roots alpha/p, beta/p are algebraic integer units everywhere and have absolute value 1 in every complex embedding by the foregoing published inputs. Kronecker makes them roots of unity. Inertia values are finite-order roots of unity as well. All lie in the same algebra E_v of degree two (or split). In the rational split case the finite inertia characters would both be equal because they have values ±1 and determinant 1, and rational Frobenius roots ±p also equal by determinant q=p². This would make the parameter scalar, excluded. Thus the nonscalar fields can only be Q(i) or Q(sqrt(−3)), since nontrivial quadratic roots of unity have orders 3,4,6. Neither field splits at rational p=2 or3.
+
+**At most two direct forcing primes.** If distinct p,r both force division by this mechanism through the same imaginary quadratic field E, the local Weil algebra at the place over p already contains E. At coefficient prime r≠p this algebra must embed in or act through the semisimple WD parameter inside C_r (division implies no monodromy and Frobenius semisimplicity for nonscalar elements), whereas E is split at r by the forcing hypothesis. That is incompatible with C_r division. Therefore at most one prime per field can be forced; the directly forced set has cardinality at most two.
+
+This does NOT say the full Schur support has at most two primes or even parity. The condition is sufficient for division only with same-characteristic compatibility, for which v199 explicitly uses the assertion of the A’Campo–Hevesi–Thorne–Whitmore 2026 preprint or actual geometric p-adic comparison. No new unverified bad purity hypothesis is needed for the rational system because BCGNT and Varma are published. This tightens the local forcing statement, not the unknown global appearance.
+
+## Verification and attribution
+
+All new sign/CM/rank/torsion examples and finite field bounds were reproduced by independent PARI/GP and sourced from the same classical JL, Ogg, Shimura reciprocity inputs as v198. The geometric small-torsion lemma is elementary using the split pushforward of a hyperelliptic double cover in characteristic zero. No global novelty or unrestricted existence claim. The finite-star candidate set comes from the pinned Padurariu–Saia list described in v197–198; we independently check the all-plus genus-zero condition by modular symbols.
