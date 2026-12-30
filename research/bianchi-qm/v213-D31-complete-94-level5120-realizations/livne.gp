@@ -1,0 +1,2 @@
+B=bnfinit(y^2-y+8,1);Q2=idealprimedec(B,2);Q5=idealprimedec(B,5);P=List();forprime(p=2,1000,Q=idealprimedec(B,p);for(i=1,#Q,pr=Q[i];H=idealhnf(B,pr);listput(P,[idealnorm(B,pr),H[1,2],pr])));P=vecsort(Vec(P),[1,2]);P=P[1..100];
+for(k=1,2,S=Set(concat(Q2,[Q5[k]]));G=concat(apply(z->Mod(z,B.pol),bnfsunit(B,S)[1]),[-1]);for(r=1,100,pr=P[r][3];if(setsearch(S,pr),next);mp=nfmodprinit(B,pr);bits=vector(4,j,t=nfmodpr(B,G[j],mp)^((pr.p^pr.f-1)/2);if(t==1,0,if(t==-1,1,error("not unit"))));print([k,r,pr.p,P[r][2],bits])));

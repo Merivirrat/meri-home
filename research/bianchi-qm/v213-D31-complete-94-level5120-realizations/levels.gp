@@ -1,0 +1,11 @@
+K=bnfinit(y^2-y+8,1);a=Mod(y,K.pol);
+J=idealhnf(K,64+24*a,-128+32*a);print("5120.7 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,64+8*a);print("5120.8 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,-64+16*a);print("5120.9 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,-64+32*a,-128-16*a);print("5120.10 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,32+32*a,-128+32*a);print("5120.11 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,-64+32*a,-96-32*a);print("5120.12 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,32+32*a,-144+16*a);print("5120.13 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,48+16*a);print("5120.14 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,-72+8*a);print("5120.15 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));
+J=idealhnf(K,-88+24*a,-96-32*a);print("5120.16 ",J," p5 ",vector(2,i,idealval(K,J,idealprimedec(K,5)[i]))," p2 ",vector(2,i,idealval(K,J,idealprimedec(K,2)[i])));

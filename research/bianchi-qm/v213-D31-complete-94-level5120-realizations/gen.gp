@@ -1,0 +1,1 @@
+K=bnfinit(y^2-y+8,1);a=Mod(y,K.pol);if(!bnfcertify(K),error("class"));print("class ",K.cyc);Q2=idealprimedec(K,2);Q5=idealprimedec(K,5);for(i=1,2,S=Set(concat(Q2,[Q5[i]]));G=concat(apply(z->Mod(z,K.pol),bnfsunit(K,S)[1]),[-1]);print("support ",vector(#S,k,[S[k].p,idealhnf(K,S[k])[1,2]]));print("G ",G);print("vals ",matrix(#S,#G,k,j,idealval(K,G[j],S[k]))));
