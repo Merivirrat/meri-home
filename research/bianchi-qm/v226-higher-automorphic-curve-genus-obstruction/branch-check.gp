@@ -1,0 +1,3 @@
+default(parisizemax,2000000000);
+for(i=1,2,m=if(i==1,8,7);P=polcyclo(m,y);K=nfinit(P);a=Mod(y,P);if(m==8,A=1153153189+414452520*a+1418822671*a^2-246368998*a^3;B=1044699336-1015408674*a-608066859*a^2+259032825*a^3,A=-192582563480+255109369806*a-93857771582*a^2+287804324518*a^3-150400870896*a^4-246290604339*a^5;B=-38207310291+175460034173*a-260357038343*a^2+68646704763*a^3-249224026564*a^4+114209763078*a^5);ex=select(e->gcd(e,m)==1,vector(m-1,j,j));F=vector(#ex,j,x^3+subst(lift(A),y,a^ex[j])*x+subst(lift(B),y,a^ex[j]));N=0;for(j=1,#F,if(poldegree(gcd(F[j],deriv(F[j],x)))!=0,error("singular"));for(k=j+1,#F,if(poldegree(gcd(F[j],F[k]))!=0,error("common branch"));N++));print([m,#F,N,1+2^(#F-2)*(3*#F-3)]));
+print("PASS");

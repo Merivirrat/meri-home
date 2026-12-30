@@ -1,0 +1,3 @@
+default(parisizemax,2000000000);
+for(i=1,2,m=if(i==1,8,7);K=bnfinit(polcyclo(m,y),1);a=Mod(y,K.pol);d=poldegree(K.pol);if(m==8,A=1153153189+414452520*a+1418822671*a^2-246368998*a^3;B=1044699336-1015408674*a-608066859*a^2+259032825*a^3;PS=[17,41,73,241,281],A=-192582563480+255109369806*a-93857771582*a^2+287804324518*a^3-150400870896*a^4-246290604339*a^5;B=-38207310291+175460034173*a-260357038343*a^2+68646704763*a^3-249224026564*a^4+114209763078*a^5;PS=[29,43,71,113,211,281]);E=ellinit([0,0,0,A,B],K);for(j=1,#PS,p=PS[j];Q=idealprimedec(K,p);if(#Q!=d,error("not split"));if(sum(k=1,#Q,idealval(K,E.disc,Q[k]))!=0,error("bad reduction"));T=vector(d,k,ellap(E,Q[k]));P=prod(k=1,d,1-T[k]*x+p*x^2);print([m,p,T,P])););
+print("PASS");
