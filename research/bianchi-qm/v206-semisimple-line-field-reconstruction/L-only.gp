@@ -1,0 +1,11 @@
+default(parisizemax,8000000000);
+P=x^16-8*x^15-12*x^14+112*x^13+826*x^12-2520*x^11-11088*x^10+8282*x^9+127091*x^8+39244*x^7-615776*x^6-248850*x^5-933534*x^4+895860*x^3+16132465*x^2-61107038*x+140191945;
+if(!polisirreducible(P),error("P reducible"));
+B=bnfinit(P,1);S=idealprimedec(B,7);U=bnfsunit(B,S);G=concat(U[1],concat(B.fu,[B.tu[2]]));if(matrix(#S,#G,i,j,idealval(B,G[j],S[i]))!=matrix(2,10,i,j,i==j),error("S basis"));
+Ksub=nfsubfields(B,2)[1];ii=Mod((2*Ksub[2]+polcoef(Ksub[1],1))/sqrtint(-poldisc(Ksub[1])),P);if(ii^2!=-1,error("K"));print("norms ",apply(v->nfeltnorm(B,v),G));print("i ",ii);
+p=11;Pp=P*Mod(1,p);if(poldisc(P)%p==0,error("bad reduction"));Gp=vector(#G,j,Mod(lift(G[j])*Mod(1,p),Pp));ip=Mod(lift(ii)*Mod(1,p),Pp);k=poldegree(lift(ip));if(k<1,error("i collapsed"));PW=vector(#G,j,vector(6,a,Gp[j]^(a-3)));
+W=List();tested=0;
+for(a=0,2,for(j=0,3^7-1,m=digits(j,3);m=concat(vector(7-#m),m)-vector(7,k,1);for(c=0,3,v=concat([a,2-a],concat(m,[c]));tested++;u=prod(r=1,#G,PW[r][v[r]+3]);jj=(u^2+13*u+49)*(u^2+5*u+1)^3/u;bb=polcoef(lift(jj),k)/polcoef(lift(ip),k);if(poldegree(lift(jj-bb*ip))<=0,listput(W,v)))));
+W=Vec(W);print("tested ",tested," survivors ",W);if(#W!=1,error("not unique"));
+h=prod(j=1,#G,G[j]^W[1][j]);jj=(h^2+13*h+49)*(h^2+5*h+1)^3/h;
+r=poldegree(lift(ii));beta=polcoef(lift(jj),r)/polcoef(lift(ii),r);alpha=lift(jj-beta*ii);if(poldegree(alpha)>0,error("not in K"));print("h ",h," norm ",nfeltnorm(B,h));print("j = ",alpha," + ",beta," * i; polynomial ",minpoly(jj));if(alpha!=-793||abs(beta)!=2826,error("unexpected j"));print("PASS");

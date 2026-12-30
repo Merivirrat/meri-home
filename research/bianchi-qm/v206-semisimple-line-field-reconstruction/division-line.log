@@ -1,0 +1,4 @@
+  ***   Warning: new maximum stack size = 8000000000 (7629.395 Mbytes).
+  *** minpoly: Warning: increasing stack size to 16000000.
+absolute field y^16 - 8*y^15 - 12*y^14 + 112*y^13 + 826*y^12 - 2520*y^11 - 11088*y^10 + 8282*y^9 + 127091*y^8 + 39244*y^7 - 615776*y^6 - 248850*y^5 - 933534*y^4 + 895860*y^3 + 16132465*y^2 - 61107038*y + 140191945
+PASS
