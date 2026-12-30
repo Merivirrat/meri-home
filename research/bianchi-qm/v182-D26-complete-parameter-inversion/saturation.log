@@ -1,0 +1,24 @@
+target -89 disc -356 comp y^6 - 2*y^5 - y^4 + 10*y^3 + 82*y^2 - 8*y + 16 point order 0
+v polynomial 4*x^3 - 5*x^2 - 2*x - 1
+p 7 E order 10
+ residue 2 legv 1 order point 10
+ residue 5 legv 0 order point 5
+ residue 3 legv 0 order point 5
+p 41 E order 48
+ residue 26 legv 0 order point 4
+p 359 E order 330
+ residue 177 legv 0 order point 165
+ residue 137 legv 0 order point 55
+ residue 136 legv 1 order point 6
+target -1259 disc -5036 comp y^6 + 64*y^4 + 1024*y^2 + 5036 point order 0
+v polynomial 25*x^3 + 37*x^2 + 19*x - 1
+p 7 E order 10
+ residue 2 legv 1 order point 10
+ residue 3 legv 0 order point 5
+ residue 5 legv 0 order point 5
+p 41 E order 48
+ residue 36 legv 1 order point 24
+p 167 E order 162
+ residue 51 legv 0 order point 81
+ residue 84 legv 1 order point 162
+ residue 104 legv 0 order point 81
