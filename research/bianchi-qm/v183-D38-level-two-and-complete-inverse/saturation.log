@@ -1,0 +1,20 @@
+F disc -9260 field y^6 + 88*y^4 + 1936*y^2 + 37040 minpoly x x^3 - 23*x^2 - 5*x - 1 order 0
+p 5 cardinal 7
+x residue 4 order 7
+x residue 2 order 7
+p 7 cardinal 11
+x residue 1 order 11
+x residue 3 order 11
+x residue 5 order 11
+p 29 cardinal 32
+x residue 11 order 32
+x residue 23 order 32
+x residue 18 order 16
+p 59 cardinal 54
+x residue 18 order 27
+x residue 9 order 27
+x residue 55 order 27
+p 307 cardinal 296
+x residue 233 order 296
+x residue 169 order 74
+x residue 235 order 296

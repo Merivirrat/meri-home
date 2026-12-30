@@ -1,0 +1,12 @@
+P0=x^3-23*x^2-5*x-1; E0=[0,-7,0,-5,-1];
+res(z)=lift(Mod(lift(z),p));
+logpt(P)={my(R,v);R=ellmul(E,P,M);if(#R==1,return(0));if(valuation(R[1],p)>=0,error("not kernel"));v=(-R[1]/R[2])/p/M;if(valuation(v,p)<0||padicprec(v,p)<1,error("precision"));return(res(v))};
+makeP(v,j)=[v,2*j*v];
+setup(pp)={p=pp;prec=75;E=ellinit(E0+vector(5,i,0+O(p^prec)));M=ellcard(ellinit(E0,p));if(M%p==0,error("M modp"));rr=polrootspadic(P0,p,prec);if(#rr!=3,error("not split"));gv=vector(3,i,logpt(makeP(rr[i],-2)));print("p ",p," M ",M," seed v ",vector(3,i,res(rr[i]))," log line ",gv);if(gv==[0,0,0],error("allzero"))};
+roots(j)=polrootspadic(x^3-(7+4*j^2)*x^2-5*x-1,p,prec);
+cross(v)={my(j=1);while(!gv[j],j++);return(vector(3,i,(v[i]*gv[j]-gv[i]*v[j])%p))};
+ev(j0,T,k)={my(j=j0+p*k+817*p^2+O(p^prec),rv=roots(j),Z);if(#rv!=3,error("lift fail",j0));Z=vector(3,i,select(t->res(t)==T[i],rv)[1]);return(cross(vector(3,i,logpt(makeP(Z[i],j)))))};
+scan()={my(total=0,nmw=0,surv=List(),T,L0,L1,D,sol,f,rs,Efp,PV,MW,mt);
+ Efp=ellinit(E0,p);PV=vector(3,i,apply(x->Mod(res(x),p),makeP(rr[i],-2)));MW=Set(vector(M,n,vector(3,i,ellmul(Efp,PV[i],n-1))));
+ if(kronecker(-1,p)!=-1||kronecker(-19,p)!=-1||kronecker(-2315,p)!=1,error("boundary"));for(j=1,p-1,f=-16*j^6-59*j^4-82*j*j-19;if(f%p==0,error("branch"));if(kronecker(f,p)!=1,next);rs=polrootsmod(x^3-(7+4*j*j)*x^2-5*x-1,p);if(#rs!=3,next);rs=lift(rs);for(i=1,6,T=vecextract(rs,numtoperm(3,i-1));total++;mt=vector(3,i,apply(x->Mod(x,p),makeP(T[i],j)));if(!setsearch(MW,mt),next);nmw++;L0=ev(j,T,0);L1=ev(j,T,1);D=(L1-L0)%p;L2=ev(j,T,2);if((L2-L1-D)%p!=[0,0,0],error("nonlinear modp"));sol=select(k->(L0+k*D)%p==[0,0,0],vector(p,i,i-1));if(#sol,listput(surv,[j,T,sol,D]);print("surv ",[j,T,sol,D]))));print("total ",total," MW ",nmw," survivors ",#surv)};
+setup(307);scan();
