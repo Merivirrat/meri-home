@@ -1,0 +1,11 @@
+P2=(x+16)^3;
+P3=(x+27)*(x+3)^3;
+P5=(x^2+10*x+5)^3;
+P7=(x^2+13*x+49)*(x^2+5*x+1)^3;
+P13=(x^2+5*x+13)*(x^4+7*x^3+20*x^2+19*x+1)^3;
+for(i=1,5,l=[2,3,5,7,13][i];P=[P2,P3,P5,P7,P13][i];if(poldegree(P)!=l+1||pollead(P)!=1||polcoef(P,l)==0,error("bad formula"));C=sum(k=0,l,abs(polcoef(P,k)));print("ell=",l," P=",P," N=",polcoef(P,0)," next=",polcoef(P,l)," C=",C," R sufficient=",4*C));
+S=vector(6);for(k=1,6,S[k]=-k*polcoef(P7,8-k)-sum(i=1,k-1,polcoef(P7,8-i)*S[k-i]));print("Newton sums ",S);
+r=Mod(z,z^2+3);a=(1+r)/2;b=(1-r)/2;t=x;h=(t^3-8*t^2+5*t+1)/(t*(t-1));w=(t-a)/(t-b);hp=3*a-8;hm=3*b-8;
+if(simplify(w^3-(h-hp)/(h-hm))!=0,error("cube identity"));if(simplify(subst(w,x,(x-1)/x)/w)!=(-1-r)/2,error("diamond action"));if(simplify(h^2+13*h+49-(h-hp)*(h-hm))!=0,error("quadratic factors"));print("three exact cubic identities PASS");
+PL=x^16-8*x^15-12*x^14+112*x^13+826*x^12-2520*x^11-11088*x^10+8282*x^9+127091*x^8+39244*x^7-615776*x^6-248850*x^5-933534*x^4+895860*x^3+16132465*x^2-61107038*x+140191945;
+for(i=1,2,v=[[37,6,15,16],[61,50,55,27]][i];p=v[1];ii=Mod(v[2],p);h0=Mod(v[3],p);r0=Mod(v[4],p);if(ii^2!=-1||r0^2!=-3||subst(PL,x,h0+4)!=0||subst(deriv(PL),x,h0+4)==0,error("prime embeddings"));jp=(-13-6*ii)^3;if(subst(P7,x,h0)/h0!=jp && subst(P7,x,h0)/h0!=conj(jp),error("j identity"));d=(h0-(-13+3*r0)/2)/(h0-(-13-3*r0)/2);if(d^((p-1)/3)==1,error("cube"));S=Mod(1,p)*(x^3-(h0+8)*x^2+(h0+5)*x+1);if(!polisirreducible(S),error("cubic not irreducible"));print("p=",p," j=",lift(jp)," h=",lift(h0)," d=",lift(d)," power=",lift(d^((p-1)/3))," cubic=",lift(S)));

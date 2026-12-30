@@ -1,0 +1,9 @@
+ell=2 P=x^3 + 48*x^2 + 768*x + 4096 N=4096 next=48 C=4912 R sufficient=19648
+ell=3 P=x^4 + 36*x^3 + 270*x^2 + 756*x + 729 N=729 next=36 C=1791 R sufficient=7164
+ell=5 P=x^6 + 30*x^5 + 315*x^4 + 1300*x^3 + 1575*x^2 + 750*x + 125 N=125 next=30 C=4095 R sufficient=16380
+ell=7 P=x^8 + 28*x^7 + 322*x^6 + 1904*x^5 + 5915*x^4 + 8624*x^3 + 4018*x^2 + 748*x + 49 N=49 next=28 C=21608 R sufficient=86432
+ell=13 P=x^14 + 26*x^13 + 325*x^12 + 2548*x^11 + 13832*x^10 + 54340*x^9 + 157118*x^8 + 333580*x^7 + 509366*x^6 + 534820*x^5 + 354536*x^4 + 124852*x^3 + 15145*x^2 + 746*x + 13 N=13 next=26 C=2101247 R sufficient=8404988
+Newton sums [-28, 140, -616, 1820, 3332, -117208]
+three exact cubic identities PASS
+p=37 j=11 h=15 d=28 power=26 cubic=x^3 + 14*x^2 + 20*x + 1
+p=61 j=37 h=55 d=2 power=47 cubic=x^3 + 59*x^2 + 60*x + 1
