@@ -1,0 +1,2 @@
+D=183;M=msinit(D,2,1);S=mssplit(M,msnew(M));P=factor(D)[,1];for(i=1,#S,d=matsize(S[i][1])[2];sg=vector(#P,j,-msatkinlehner(M,P[j],S[i])[1,1]);E=vector(d,j,mseval(M,S[i][1][,j],[0,oo]));print([i,d,sg,E]);if(sg==[-1,1],Q=select(q->D%q,primes([3,43]));N=vector(#Q,j,matdet((Q[j]+1)*matid(d)-mshecke(M,Q[j],S[i])));print(Mat([Q~,N~]))));
+for(i=1,2,dd=[-183,-732][i];C=quadclassunit(dd);q=qfbprimeform(dd,11);r=qfbprimeform(dd,61);print([dd,C,q,qfbpow(q,4),qfbpow(q,8),r,qfbcomp(r,r)]));
