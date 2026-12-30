@@ -1,0 +1,99 @@
+==== isogeny ====
+cert=1 Cl=3 Sclass=1 gens=[[1, -1, 0, 0, 0, 0]~, [-3, 2, 2, -2, 2, 0]~, [-1, 4, -2, 2, -2, 2]~, [2, 0, 0, 0, 0, 0]~, [1, -1, 0, 0, 0, 1]~, [2, -1, -1, 1, -1, 0]~, [1, -2, 1, -1, 1, -1]~, [5, 0, 0, 0, 0, 0]~]
+dt=[-1, 2, 0, 0, 0, -2]~
+NORM
+local p=2 e=3 f=2 dims=3,5 witnesses=[[1, [14295, -906, -594, 138, 6456, -4410]~, 160], [1, [1727, -1716, -1016, 688, -2182, 658]~, 112], [2, [-1411252, 263264, 534048, -668416, 674552, -273384]~, 128], [2, [135564, 14608, 1144, 10688, 51528, -32576]~, 184], [2, [-475292, -383752, 96544, -354096, 262240, -241712]~, 232], [2, [25802220, -7169528, -17015048, 4273256, 4322592, -7135736]~, 160], [1, [14309, 54080, -26904, 20924, -472, 9756]~, 240]]
+local p=3 e=2 f=1 dims=1,1 witnesses=[]
+local p=3 e=2 f=1 dims=1,1 witnesses=[]
+local p=3 e=2 f=1 dims=1,1 witnesses=[]
+local p=5 e=1 f=6 dims=2,0 witnesses=[[1, [35, -5, 195, 110, -160, -120]~, 3]]
+Masks [0, 2, 4, 6, 128, 130, 132, 134] / [0, 1, 2, 3, 4, 5, 6, 7] ranks upper 4
+PAIR
+local p=2 e=3 f=2 dims=6,2 witnesses=[[1, [901/54, 167/27, 10/27, -329/27, -31/18, 215/54]~, 32], [1, [284, 168, -758, -68, -1996, 340]~, 211], [1, [1410, 366, -396, -258, -720, -174]~, 139], [1, [-48, -192, -522, -276, -1008, -228]~, 155], [2, [2607, 38, 11462, 418, 10992, 470]~, 160], [1, [20695/78732, 145711/78732, -5105/39366, -18961/19683, -874/2187, -14077/19683]~, 240], [2, [2397, -6326, 1726, 4106, 762, 2620]~, 32]]
+local p=3 e=2 f=1 dims=1,1 witnesses=[[2, [261, 50, -11, -331, 67, -456]~, 2]]
+local p=3 e=2 f=1 dims=1,1 witnesses=[[2, [4996, -2788, 1723, -1240, 1073, -1452]~, 2]]
+local p=3 e=2 f=1 dims=1,1 witnesses=[[2, [14, 57, 32, 11, 6, 61]~, 2]]
+local p=5 e=1 f=6 dims=0,2 witnesses=[[2, [-425, -7600, 650, 1825, 875, 1375]~, 2], [2, [-130, 10, -5, -35, 75, -155]~, 1]]
+Masks [0, 1, 2, 3, 4, 5, 6, 7] / [0, 6, 128, 134] ranks upper 3
+
+==== full2 ====
+cert=1 Cl=3 Sclass=1 gens=[[1, -1, 0, 0, 0, 0]~, [-3, 2, 2, -2, 2, 0]~, [-1, 4, -2, 2, -2, 2]~, [2, 0, 0, 0, 0, 0]~, [1, -1, 0, 0, 0, 1]~, [2, -1, -1, 1, -1, 0]~, [1, -2, 1, -1, 1, -1]~, [5, 0, 0, 0, 0, 0]~]
+dt=[-1, 2, 0, 0, 0, -2]~
+local p=2 e=3 f=2 unit quotient=[2, 2, 2, 2, 2, 2, 2] dim Kummer=8 pi=[1, 0, -1, 0, 0, 0]~
+torsion local rank=2
+local witness p=2 rank=3 x=[-229, 13, -85, 51, 104, -25]~ code=41168 tries=98
+local witness p=2 rank=4 x=[-1880, 212, -290, -204, -512, 196]~ code=45139 tries=154
+local witness p=2 rank=5 x=[23, -15, -21, 25, 26, 13]~ code=41104 tries=188
+local witness p=2 rank=6 x=[410, -184, -213, 140, -145, 27]~ code=8352 tries=366
+local witness p=2 rank=7 x=[-142, 70, -49, 4, 1, 15]~ code=8288 tries=480
+local witness p=2 rank=8 x=[-790, 1354, -424, 210, -64, 206]~ code=57403 tries=919
+local basis p=2 rank=8 basis=[0, 0, 0, 0, 16, 48, 64, 224, 0, 0, 0, 0, 4227, 8368, 24667, 32864]
+local p=3 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[-1, 0, 0, 0, 0, 1]~
+torsion local rank=2
+local basis p=3 rank=2 basis=[0, 2, 0, 10]
+local p=3 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[1, 0, 1, 0, 0, -1]~
+torsion local rank=2
+local basis p=3 rank=2 basis=[0, 2, 0, 10]
+local p=3 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[1, 0, 1, 0, 0, 0]~
+torsion local rank=2
+local basis p=3 rank=2 basis=[0, 2, 0, 10]
+local p=5 e=1 f=6 unit quotient=[2] dim Kummer=2 pi=[5, 0, 0, 0, 0, 0]~
+torsion local rank=1
+local witness p=5 rank=2 x=[-48, -59, 115, 40, 45, -26]~ code=12 tries=12
+local basis p=5 rank=2 basis=[0, 0, 4, 12]
+surviving squareclass pairs=[[0, 0], [0, 6], [0, 128], [0, 134], [1, 0], [1, 6], [1, 128], [1, 134], [2, 0], [2, 6], [2, 128], [2, 134], [3, 0], [3, 6], [3, 128], [3, 134], [4, 0], [4, 6], [4, 128], [4, 134], [5, 0], [5, 6], [5, 128], [5, 134], [6, 0], [6, 6], [6, 128], [6, 134], [7, 0], [7, 6], [7, 128], [7, 134]]
+Selmer dim upper=5 rank upper=3
+
+==== cassels ====
+cert=1 Cl=3 Sclass=1 gens=[[1, -1, 0, 0, 0, 0]~, [-3, 2, 2, -2, 2, 0]~, [-1, 4, -2, 2, -2, 2]~, [2, 0, 0, 0, 0, 0]~, [1, -1, 0, 0, 0, 1]~, [2, -1, -1, 1, -1, 0]~, [1, -2, 1, -1, 1, -1]~, [5, 0, 0, 0, 0, 0]~]
+dt=[-1, 2, 0, 0, 0, -2]~
+local p=2 e=3 f=2 unit quotient=[2, 2, 2, 2, 2, 2, 2] dim Kummer=8 pi=[1, 0, -1, 0, 0, 0]~
+torsion local rank=2
+local witness p=2 rank=3 x=[-229, 13, -85, 51, 104, -25]~ code=41168 tries=98
+local witness p=2 rank=4 x=[-1880, 212, -290, -204, -512, 196]~ code=45139 tries=154
+local witness p=2 rank=5 x=[23, -15, -21, 25, 26, 13]~ code=41104 tries=188
+local witness p=2 rank=6 x=[410, -184, -213, 140, -145, 27]~ code=8352 tries=366
+local witness p=2 rank=7 x=[-142, 70, -49, 4, 1, 15]~ code=8288 tries=480
+local witness p=2 rank=8 x=[-790, 1354, -424, 210, -64, 206]~ code=57403 tries=919
+local basis p=2 rank=8 basis=[0, 0, 0, 0, 16, 48, 64, 224, 0, 0, 0, 0, 4227, 8368, 24667, 32864]
+local p=3 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[-1, 0, 0, 0, 0, 1]~
+torsion local rank=2
+local basis p=3 rank=2 basis=[0, 2, 0, 10]
+local p=3 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[1, 0, 1, 0, 0, -1]~
+torsion local rank=2
+local basis p=3 rank=2 basis=[0, 2, 0, 10]
+local p=3 e=2 f=1 unit quotient=[2] dim Kummer=2 pi=[1, 0, 1, 0, 0, 0]~
+torsion local rank=2
+local basis p=3 rank=2 basis=[0, 2, 0, 10]
+local p=5 e=1 f=6 unit quotient=[2] dim Kummer=2 pi=[5, 0, 0, 0, 0, 0]~
+torsion local rank=1
+local witness p=5 rank=2 x=[-48, -59, 115, 40, 45, -26]~ code=12 tries=12
+local basis p=5 rank=2 basis=[0, 0, 4, 12]
+surviving squareclass pairs=[[0, 0], [0, 6], [0, 128], [0, 134], [1, 0], [1, 6], [1, 128], [1, 134], [2, 0], [2, 6], [2, 128], [2, 134], [3, 0], [3, 6], [3, 128], [3, 134], [4, 0], [4, 6], [4, 128], [4, 134], [5, 0], [5, 6], [5, 128], [5, 134], [6, 0], [6, 6], [6, 128], [6, 134], [7, 0], [7, 6], [7, 128], [7, 134]]
+Selmer dim upper=5 rank upper=3
+p=2 F vals=[-1, -2] errors=[12, 11] Hilbert=[1, -1]
+p=3 F vals=[2, 2] errors=[18, 19] Hilbert=[1, 1]
+p=3 F vals=[-1, -1] errors=[15, 15] Hilbert=[-1, -1]
+p=3 F vals=[2, 6] errors=[19, 18] Hilbert=[1, 1]
+p=5 F vals=[0, 0] errors=[16, 16] Hilbert=[1, 1]
+pair product=-1
+
+==== chabauty ====
+branch product squarefree; discr Mod(102, 103)
+e,d [89, 40, 77] [62, 60, 43] disc [8, 13, 8] U0modp2 4369
+p 103 a 57 u0 43 y0 [36, 48, 62] M [108, 108, 100] logs [43, 21, 37]
+surv [43, [36, 48, 62], [42], [0, 6, 94]]
+surv [43, [67, 55, 41], [42], [0, 6, 94]]
+total 80 branch 0 infty 0 survivors 2
+branch product squarefree; discr Mod(179, 193)
+e,d [18, 14, 161] [97, 119, 73] disc [28, 139, 134] U0modp2 23464
+p 193 a 109 u0 111 y0 [181, 178, 126] M [180, 208, 180] logs [35, 10, 52]
+surv [111, [12, 15, 67], [121], [0, 115, 78]]
+surv [111, [181, 178, 126], [121], [0, 115, 78]]
+total 128 branch 8 infty 0 survivors 2
+branch product squarefree; discr Mod(102, 103)
+e,d [89, 40, 77] [62, 60, 43] disc [8, 13, 8] U0modp2 4369
+p 103 a 57 u0 43 y0 [36, 48, 62] M [108, 108, 100] logs [43, 21, 37]
+surv [43, [36, 48, 62], [42], [0, 6, 94]]
+surv [43, [67, 55, 41], [42], [0, 6, 94]]
+total 80 branch 0 infty 0 survivors 2

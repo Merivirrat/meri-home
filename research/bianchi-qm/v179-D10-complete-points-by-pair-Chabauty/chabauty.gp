@@ -1,0 +1,30 @@
+P=y^6-2*y^5-19*y^4+4*y^3+119*y^2+154*y+67;
+T=Mod(y,P);a=(-T^5+T^4+20*T^3-2*T^2-103*T-59)/36;w=a-1;
+e0global=5-7*a+(4-2*a)*T+(a-1)*T^2;d=(-5+16*a+(-6+12*a)*T+(2-4*a)*T^2)/3;u0=(-3-2*a)/38;YY=((-13-15*a)+(2+14*a)*T+(-3+17*a)*T^2)/38;
+Q(z)=z^2+4*z+1;
+evalat(z,rt)=subst(lift(z),y,rt);
+res(z)=lift(Mod(lift(z),p));
+logpt(E,M,P)={my(R,v);if(#P==1,return(0));R=ellmul(E,P,M);if(#R==1,return(0));if(valuation(R[1],p)>=0,error("not kernel",R));v=(-R[1]/R[2])/p/M;if(valuation(v,p)<0||padicprec(v,p)<1,error("noninteger/low precision log"));return(res(v))};
+rootwith(v,c)={my(r=sqrt(v));if(res(r)==c,return(r));if(res(-r)==c,return(-r));error("bad sqrt sign")};
+setup(pp,pprec,pert)={
+ p=pp;prec=pprec;perturb=pert;rt=polrootspadic(P,p,prec);if(#rt!=6,error("not split"));
+ aa=evalat(a,rt[1]);ww=aa-1;U0=evalat(u0,rt[1]);ee0=evalat(e0global,rt[1]);rts=vector(3,i,select(t->res(evalat(a,t))==res(aa)&&res(evalat(e0global,t))==res(ee0*ww^(i-1)),rt)[1]);
+ ee=vector(3,i,evalat(e0global,rts[i]));dd=vector(3,i,evalat(d,rts[i]));YY0=vector(3,i,evalat(YY,rts[i]));
+ ffprod=Mod(1,p);for(i=1,3,ffprod*=Q(Mod(res(ee[i]),p)*x)/Mod(res(dd[i]),p));
+ if(poldegree(ffprod)!=6||poldegree(gcd(ffprod,deriv(ffprod)))!=0,error("branch nonsmooth"));
+ print("branch product squarefree; discr ",poldisc(ffprod));
+ qv=vector(3);zv=vector(3);av=vector(3);bv=vector(3);cv=vector(3);dv=vector(3);Ev=vector(3);Mv=vector(3);gv=vector(3);
+ for(i=1,3,j=i%3+1;zv[i]=U0*ee[i];qv[i]=YY0[i]*YY0[j];ff=Q(x)*Q(ww*x)/(dd[i]*dd[j]);qs=subst(ff,x,x+zv[i]);av[i]=polcoef(qs,4);bv[i]=polcoef(qs,3);cv[i]=polcoef(qs,2);dv[i]=polcoef(qs,1);q=qv[i];A=av[i];B=bv[i];C=cv[i];D=dv[i];coeff=[0,C,0,B*D-4*q^2*A,q^2*B^2+A*D^2-4*q^2*A*C];Ev[i]=ellinit(coeff);Mv[i]=ellcard(ellinit(vector(5,j,res(coeff[j])),p));X=D^2/(4*q^2)-C;Y=-(D*X+2*q^2*B)/(2*q);if(valuation(Y^2-(X^3+C*X^2+coeff[4]*X+coeff[5]),p)<4,error("base mate off curve"));gv[i]=logpt(Ev[i],Mv[i],[X,Y]));
+ if(sum(i=1,3,valuation(qv[i],p)!=0||valuation(Ev[i].disc,p)!=0||sum(j=1,5,valuation(Ev[i][j],p)<0)||Mv[i]%p==0)>0,error("bad model"));print("e,d ",vector(3,i,res(ee[i]))," ",vector(3,i,res(dd[i]))," disc ",vector(3,i,res(Ev[i].disc))," U0modp2 ",lift(Mod(lift(U0),p^2)));
+ print("p ",p," a ",res(aa)," u0 ",res(U0)," y0 ",vector(3,i,res(YY0[i]))," M ",Mv," logs ",gv);if(gv==[0,0,0],error("bad normalization"));
+};
+logs(U,Ys)={my(o=vector(3),s,yy,q,A,B,C,D,X,Y,j);for(i=1,3,j=i%3+1;s=ee[i]*U-zv[i];yy=Ys[i]*Ys[j];q=qv[i];A=av[i];B=bv[i];C=cv[i];D=dv[i];if(valuation(s,p)>20,error("too near basepoint"));X=(2*q*(yy+q)+D*s)/s^2;Y=((X^2-4*q^2*A)*s-D*X-2*q^2*B)/(2*q);o[i]=logpt(Ev[i],Mv[i],[X,Y]));return(o)};
+liftchart(r,Yres,k)={my(U,Ys=vector(3),j=0,t,v,inf=r==p);
+ if(inf,t=p*k+perturb*p^2+O(p^prec);U=1/t;for(i=1,3,Ys[i]=rootwith((ee[i]^2+4*ee[i]*t+t^2)/dd[i],Yres[i])/t),
+ for(i=1,3,if(Yres[i]==0,j=i;break));if(j,t=p*k+perturb*p^2+O(p^prec);Ys[j]=t;U=(rootwith(3+dd[j]*t^2,(res(ee[j])*r+2)%p)-2)/ee[j],U=r+p*k+perturb*p^2+O(p^prec));for(i=1,3,if(i!=j,Ys[i]=rootwith(Q(ee[i]*U)/dd[i],Yres[i]))));return(logs(U,Ys))};
+cross(v)={my(j=1);while(!gv[j],j++);return(vector(3,i,(v[i]*gv[j]-gv[i]*v[j])%p))};
+scan()={my(total=0,branch=0,infty=0,surv=List(),T,yr,ys,L0,L1,diff,sol);
+ for(r=0,p,yr=vector(3,i,if(r==p,res(ee[i]^2/dd[i]),res(Q(ee[i]*r)/dd[i])));if(sum(i=1,3,kronecker(yr[i],p)<0),next);ys=vector(3,i,if(!yr[i],[0],my(rt=lift(sqrt(Mod(yr[i],p))));[rt,p-rt]));
+ for(i=1,#ys[1],for(j=1,#ys[2],for(k=1,#ys[3],T=[ys[1][i],ys[2][j],ys[3][k]];total++;if(r==p,infty++);if(vecmin(T)==0,branch++);L0=cross(liftchart(r,T,0));L1=cross(liftchart(r,T,1));diff=(L1-L0)%p;sol=select(c->(L0+c*diff)%p==[0,0,0],vector(p,i,i-1));if(#sol,listput(surv,[r,T,sol,diff]);print("surv ",[r,T,sol,diff])))));
+ );print("total ",total," branch ",branch," infty ",infty," survivors ",#surv)};
+setup(103,40,123);scan();setup(193,40,123);scan();setup(103,80,432);scan();
