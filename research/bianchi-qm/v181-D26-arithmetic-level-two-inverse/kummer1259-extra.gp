@@ -1,0 +1,15 @@
+P=y^6+64*y^4+1024*y^2+5036;B=bnfinit(P,1);if(!bnfcertify(B),error("cert"));nf=B.nf;T=Mod(y,P); a=(1+(T^3+32*T)/2)/2;print("a² ",a*a," Cl ",B.clgp[1]," disc ",nf.disc);
+G=nfgaloisconj(nf);Gk=select(g->Mod(subst(lift(a),y,g),P)==a,G);print("sigma ",Gk);
+siga(u)=Mod(subst(lift(u),y,Gk[2]),P);
+S=concat(idealprimedec(nf,2),select(pr->nfeltval(nf,a,pr)>0,idealprimedec(nf,3)));print("S=",vector(#S,i,[S[i].p,S[i].e,S[i].f]));
+S0=S;S=concat(S,idealprimedec(nf,13));su=bnfsunit(B,S);print("Sclass ",su[5][1]," gens ",vector(#su[1],i,nfalgtobasis(nf,su[1][i])));
+rows=[[3,0,3,0],[3,1,3,-1],[2,-1,4,-4],[5,0,5,0],[5,1,5,0],[7,0,7,2],[7,1,7,2],[17,11,17,-1],[17,7,17,1],[23,18,23,-1],[23,6,23,1],[37,22,37,-4],[37,16,37,-4],[43,35,43,1],[43,9,43,1],[53,46,53,-7],[53,8,53,7],[61,37,61,-9],[61,25,61,-9],[67,63,67,-7],[67,5,67,-7],[71,58,71,-13],[71,14,71,13],[73,55,73,12],[73,19,73,12],[79,50,79,-5],[107,105,107,-14],[109,106,109,10],[11,-1,121,4],[167,111,167,-6],[353,54,353,0],[19,-1,361,12],[367,196,367,14],[367,172,367,14],[419,258,419,-2],[419,162,419,2],[619,547,619,8],[809,505,809,-12]];
+Gens=concat([B.tu[2]],concat(B.fu,su[1])); gvs=vector(2^#Gens,k,prod(i=1,#Gens,if(bittest(k-1,i-1),Gens[i],1)));
+anti=select(i->(nfeltissquare(nf,gvs[i+1]*siga(gvs[i+1])*siga(siga(gvs[i+1])))&&sum(j=#S0+1,#S,nfeltval(nf,gvs[i+1],S[j])%2)==0),vector(#gvs,i,i-1));
+print("anti ",anti);
+scmask(g)= {for(i=1,#gvs,if(nfeltissquare(nf,g/gvs[i]),return(i-1)));error("not found")};
+orbit(m)=vecsort([m,scmask(siga(gvs[m+1])),scmask(siga(siga(gvs[m+1])))]);
+orbs=Set(vector(#anti-1,i,orbit(anti[i+1])));print("orbs ",orbs);
+mis=vector(#orbs); counted=0;
+for(i=1,#rows,p=rows[i][1];r=rows[i][2];N=rows[i][3];tr=rows[i][4];if(p==2||(p==3&&r==0)||tr%2,next);prs=idealprimedec(nf,p);ps=if(r==-1,prs,select(q->nfeltval(nf,a-r,q)>0,prs));if(#ps!=3,error("not split",p,r,#ps));true0=(1-tr+N)%4==0;for(k=1,#orbs,g=gvs[orbs[k][1]+1];sp=1;for(j=1,#ps,rp=ps[j];if(!issquare(nfmodpr(nf,g,nfmodprinit(nf,rp))),sp=0));if(sp!=true0,mis[k]++));counted++);
+print("even rows ",counted," mismatch ",mis);
