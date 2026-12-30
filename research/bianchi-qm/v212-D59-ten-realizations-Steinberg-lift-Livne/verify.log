@@ -1,0 +1,11 @@
+1071.3-a 100/100; residual probes even
+1071.3-b 100/100; residual probes even
+1071.6-a 100/100; residual probes even; local U at P3 b= 0 = -1
+1071.6-b 100/100; residual probes even; local U at P3 b= 0 = -1
+1143.3-a 100/100; residual probes even; local U at P3 b= 0 = 1
+1071.10-a 100/100; residual probes even
+1071.10-b 100/100; residual probes even
+1071.7-a 100/100; residual probes even; local U at P3 b= 2 = -1
+1071.7-b 100/100; residual probes even; local U at P3 b= 2 = -1
+1143.4-a 100/100; residual probes even; local U at P3 b= 2 = 1
+PASS

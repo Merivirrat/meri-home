@@ -1,0 +1,6 @@
+case 2 basis [Mod(2, y^2 - y + 15), Mod(-y + 4, y^2 - y + 15), Mod(3, y^2 - y + 15), Mod(-y - 2, y^2 - y + 15), Mod(y - 2, y^2 - y + 15), -1] val 1
+case 3 basis [Mod(2, y^2 - y + 15), Mod(-y + 4, y^2 - y + 15), Mod(3, y^2 - y + 15), Mod(-5*y - 1, y^2 - y + 15), -1] val 1
+model 1 local 1 U -1 v(j) -6
+model 2 local 1 U -1 v(j) -1
+model 3 local 1 U 1 v(j) -11
+PASS: all local lifts can choose (x1,x2,x3)=(1,0,0)

@@ -1,0 +1,3 @@
+K=bnfinit(y^2-y+15,1);a=Mod(y,K.pol);
+AA=[(-12625*a+53875)/432,(1415855*a-2268197)/432,(-20027*a+29105)/16,(329860*a+2085989)/784,5960*a-480287/16];BB=[(-851875*a-1115000)/144,(-49620157*a+61073913)/16,(-7589548*a-133538855)/16,(67025561*a+126258136)/112,(-457109401*a+4650532009)/16];L=["1071.3-a","1071.3-b","1071.6-a","1071.6-b","1143.3-a"];
+for(i=1,5,E=ellinit([0,AA[i],0,BB[i],0],K);H=ellglobalred(E)[1];ok=0;forprime(p=3,127,Q=idealprimedec(K,p);if(#Q==2,for(r=1,2,if(idealval(K,H,Q[r])==1&&idealval(K,H,Q[3-r])==0&&idealval(K,E.j,Q[r])<0,print(L[i]," witness ",p," place ",r," v(j) ",idealval(K,E.j,Q[r]));ok=1))));if(!ok,error("not witnessed")));
