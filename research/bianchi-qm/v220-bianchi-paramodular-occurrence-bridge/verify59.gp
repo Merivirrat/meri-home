@@ -1,0 +1,2 @@
+K=bnfinit(y^2-y+15,1);a=Mod(y,K.pol);read("data-59.gp");P=List();forprime(p=2,1000,Q=idealprimedec(K,p);for(i=1,#Q,pr=Q[i];H=idealhnf(K,pr);listput(P,[idealnorm(K,pr),H[1,2],pr])));P=vecsort(Vec(P),[1,2]);P=P[1..100];print("prime labels ",vector(100,i,[P[i][1],P[i][2]]));
+for(i=1,#Labs,E=ellinit(Models[i],K);H=ellglobalred(E)[1];T=vector(100,j,ellap(E,P[j][3]));if(H!=Jv[i]||T!=Traces[i],print("FAIL ",Labs[i]," H ",H," expected ",Jv[i]," mismatch ",sum(j=1,100,T[j]!=Traces[i][j]));error("verification"));print(Labs[i]," H ",H," 100/100 exact"));print("PASS ",#Labs);
