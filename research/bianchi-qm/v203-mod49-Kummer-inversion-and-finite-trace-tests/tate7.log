@@ -1,0 +1,4 @@
+slope t**2 - 1 A2 t*(t - 1)**2 A3 t**3*(t - 1)**2 u t**2 bnew -(t - 1)**2/t**3 cnew -(t - 1)/t**2 tnew (t - 1)/t
+Delta t**7*(t - 1)**7*(t**3 - 8*t**2 + 5*t + 1) c4 (t**2 - t + 1)*(t**6 - 11*t**5 + 30*t**4 - 15*t**3 - 10*t**2 + 5*t + 1)
+checked degree 8 17 1 1
+X0 trace and j formulas checked

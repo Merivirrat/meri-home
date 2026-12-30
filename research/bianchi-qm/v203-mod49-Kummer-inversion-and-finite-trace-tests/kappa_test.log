@@ -1,0 +1,8 @@
+29 {'unipotent nontrivial class': 24}
+43 {'scalar': 8, 'unipotent nontrivial class': 24, 'unipotent trivial class': 6}
+71 {'unipotent nontrivial class': 66}
+113 {'unipotent nontrivial class': 84, 'scalar': 12, 'unipotent trivial class': 12}
+127 {'unipotent nontrivial class': 108, 'scalar': 8, 'unipotent trivial class': 6}
+197 {'unipotent nontrivial class': 120, 'unipotent trivial class': 36, 'scalar': 36}
+211 {'unipotent nontrivial class': 150, 'unipotent trivial class': 24, 'scalar': 32}
+total {'unipotent nontrivial class': 576, 'scalar': 96, 'unipotent trivial class': 84}

@@ -1,0 +1,3 @@
+K=nfinit(y*y+1);j=Mod(-793-2826*y,y*y+1);t=x;h=(x^3-8*x^2+5*x+1)/(x*(x-1));C4=(x^2-x+1)*(x^6-11*x^5+30*x^4-15*x^3-10*x^2+5*x+1);Delta=x^7*(x-1)^7*(x^3-8*x^2+5*x+1);
+P_h=(x*x+13*x+49)*(x*x+5*x+1)^3-j*x;P_t=C4^3-j*Delta;
+FH=nffactor(K,P_h);FT=nffactor(K,P_t);print([poldegree(P_h),#FH[,1],poldegree(P_t),#FT[,1],subst(P_t,x,0),subst(P_t,x,1)]);if(#FH[,1]!=1||#FT[,1]!=1,error("not irreducible"));print(P_h);F=Mod(1,29)*subst(lift(P_t),y,17);print(polrootsmod(F,29));for(i=1,#polrootsmod(F,29),r=polrootsmod(F,29)[i];b=r^2*(r-1);c=r*(r-1);E=ellinit([1-c,-b,-b,0,0]);print([lift(r),lift((r*(r-1)^2)^4),30-ellcard(E)]));
