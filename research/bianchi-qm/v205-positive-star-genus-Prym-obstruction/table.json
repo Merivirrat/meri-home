@@ -1,0 +1,715 @@
+[
+  {
+    "D": 201,
+    "gstar": 1,
+    "gAnti": 3,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        201,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 235,
+    "gstar": 1,
+    "gAnti": 2,
+    "r": 4,
+    "N": 1,
+    "blocks": [
+      [
+        235,
+        4
+      ]
+    ],
+    "method": "gonality"
+  },
+  {
+    "D": 253,
+    "gstar": 3,
+    "gAnti": 3,
+    "r": 2,
+    "N": 1,
+    "blocks": [
+      [
+        253,
+        2
+      ]
+    ],
+    "method": "gonality"
+  },
+  {
+    "D": 274,
+    "gstar": 1,
+    "gAnti": 3,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        274,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 309,
+    "gstar": 1,
+    "gAnti": 3,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        309,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 335,
+    "gstar": 1,
+    "gAnti": 9,
+    "r": 18,
+    "N": 3,
+    "blocks": [
+      [
+        335,
+        18
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 341,
+    "gstar": 2,
+    "gAnti": 8,
+    "r": 14,
+    "N": 3,
+    "blocks": [
+      [
+        341,
+        14
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 346,
+    "gstar": 1,
+    "gAnti": 3,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        346,
+        5
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 381,
+    "gstar": 1,
+    "gAnti": 5,
+    "r": 10,
+    "N": 1,
+    "blocks": [
+      [
+        381,
+        10
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 391,
+    "gstar": 3,
+    "gAnti": 9,
+    "r": 14,
+    "N": 3,
+    "blocks": [
+      [
+        391,
+        14
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 394,
+    "gstar": 2,
+    "gAnti": 4,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        394,
+        5
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 415,
+    "gstar": 2,
+    "gAnti": 6,
+    "r": 10,
+    "N": 1,
+    "blocks": [
+      [
+        415,
+        10
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 417,
+    "gstar": 2,
+    "gAnti": 4,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        417,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 453,
+    "gstar": 2,
+    "gAnti": 4,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        453,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 454,
+    "gstar": 2,
+    "gAnti": 5,
+    "r": 8,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        454,
+        7
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 458,
+    "gstar": 1,
+    "gAnti": 7,
+    "r": 14,
+    "N": 3,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        458,
+        13
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 469,
+    "gstar": 6,
+    "gAnti": 9,
+    "r": 8,
+    "N": 2,
+    "blocks": [
+      [
+        469,
+        8
+      ]
+    ],
+    "method": "gonality"
+  },
+  {
+    "D": 489,
+    "gstar": 4,
+    "gAnti": 8,
+    "r": 10,
+    "N": 1,
+    "blocks": [
+      [
+        489,
+        10
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 497,
+    "gstar": 3,
+    "gAnti": 8,
+    "r": 12,
+    "N": 2,
+    "blocks": [
+      [
+        497,
+        12
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 502,
+    "gstar": 2,
+    "gAnti": 5,
+    "r": 8,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        502,
+        7
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 517,
+    "gstar": 6,
+    "gAnti": 8,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        517,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 535,
+    "gstar": 3,
+    "gAnti": 9,
+    "r": 14,
+    "N": 1,
+    "blocks": [
+      [
+        535,
+        14
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 538,
+    "gstar": 2,
+    "gAnti": 4,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        538,
+        5
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 553,
+    "gstar": 7,
+    "gAnti": 8,
+    "r": 4,
+    "N": 2,
+    "blocks": [
+      [
+        553,
+        4
+      ]
+    ],
+    "method": "gonality"
+  },
+  {
+    "D": 565,
+    "gstar": 6,
+    "gAnti": 9,
+    "r": 8,
+    "N": 2,
+    "blocks": [
+      [
+        5,
+        2
+      ],
+      [
+        565,
+        6
+      ]
+    ],
+    "method": "gonality"
+  },
+  {
+    "D": 566,
+    "gstar": 2,
+    "gAnti": 9,
+    "r": 16,
+    "N": 3,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        566,
+        15
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 586,
+    "gstar": 2,
+    "gAnti": 6,
+    "r": 10,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        1
+      ],
+      [
+        586,
+        9
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 597,
+    "gstar": 3,
+    "gAnti": 5,
+    "r": 6,
+    "N": 1,
+    "blocks": [
+      [
+        597,
+        6
+      ]
+    ],
+    "method": "ramification"
+  },
+  {
+    "D": 214,
+    "gstar": 1,
+    "gAnti": 2,
+    "r": 4,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        214,
+        -856,
+        3
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 262,
+    "gstar": 1,
+    "gAnti": 2,
+    "r": 4,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        262,
+        -1048,
+        3
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 278,
+    "gstar": 1,
+    "gAnti": 4,
+    "r": 8,
+    "N": 3,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        278,
+        -1112,
+        7
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 298,
+    "gstar": 1,
+    "gAnti": 2,
+    "r": 4,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        -8,
+        1
+      ],
+      [
+        298,
+        -1192,
+        3
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 321,
+    "gstar": 2,
+    "gAnti": 7,
+    "r": 12,
+    "N": 4,
+    "blocks": [
+      [
+        3,
+        -3,
+        1
+      ],
+      [
+        3,
+        -12,
+        1
+      ],
+      [
+        321,
+        -1284,
+        10
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 326,
+    "gstar": 1,
+    "gAnti": 6,
+    "r": 12,
+    "N": 3,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        326,
+        -1304,
+        11
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 334,
+    "gstar": 2,
+    "gAnti": 5,
+    "r": 8,
+    "N": 2,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        2,
+        -8,
+        1
+      ],
+      [
+        334,
+        -1336,
+        6
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 358,
+    "gstar": 2,
+    "gAnti": 3,
+    "r": 4,
+    "N": 1,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        358,
+        -1432,
+        3
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 362,
+    "gstar": 1,
+    "gAnti": 5,
+    "r": 10,
+    "N": 3,
+    "blocks": [
+      [
+        2,
+        -8,
+        1
+      ],
+      [
+        362,
+        -1448,
+        9
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 386,
+    "gstar": 2,
+    "gAnti": 6,
+    "r": 10,
+    "N": 3,
+    "blocks": [
+      [
+        386,
+        -1544,
+        10
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 482,
+    "gstar": 2,
+    "gAnti": 6,
+    "r": 10,
+    "N": 3,
+    "blocks": [
+      [
+        482,
+        -1928,
+        10
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 515,
+    "gstar": 4,
+    "gAnti": 9,
+    "r": 12,
+    "N": 3,
+    "blocks": [
+      [
+        515,
+        -515,
+        3
+      ],
+      [
+        515,
+        -2060,
+        9
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 526,
+    "gstar": 4,
+    "gAnti": 7,
+    "r": 8,
+    "N": 2,
+    "blocks": [
+      [
+        2,
+        -4,
+        1
+      ],
+      [
+        2,
+        -8,
+        1
+      ],
+      [
+        526,
+        -2104,
+        6
+      ]
+    ],
+    "method": "partition"
+  },
+  {
+    "D": 554,
+    "gstar": 3,
+    "gAnti": 8,
+    "r": 12,
+    "N": 3,
+    "blocks": [
+      [
+        2,
+        -8,
+        1
+      ],
+      [
+        554,
+        -2216,
+        11
+      ]
+    ],
+    "method": "partition"
+  }
+]
