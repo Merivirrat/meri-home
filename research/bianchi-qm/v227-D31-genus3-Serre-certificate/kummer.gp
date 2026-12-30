@@ -1,0 +1,11 @@
+K=bnfinit(y^2-y+8,1);a=Mod(y,K.pol);A=-3645*a+3861;B=48114*a+457758;r=-27*a+51;
+if(3*r^4+6*A*r^2+12*B*r-A^2!=0,error("3-division"));d=r^3+A*r+B;
+S=nfroots(K,x^2-d);if(#S!=2,error("line nonsquare"));print("rational point ",[r,S[1],d]);
+a1=3*r^2+A;a3=2*d^2;z=a1^3-27*a3;
+u=-73/281;delta=2/281;b=(u^3-delta)/27;
+if(u^3-27*b!=delta,error("Tate parameter"));
+if(!ispower(norm(z)*delta,3),error("norm obstruction"));
+print("E normal ",[a1,a3,z,norm(z),factor(norm(z)),norm(z)*delta,ispower(norm(z)*delta,3,&v),v]);
+M=3*281;print("F integral ",[M*u,0,M^3*b,0,0]);
+Ef=ellinit([u,0,b,0,0]);print("F j ",Ef.j," short ",[-Ef.c4/48,-Ef.c6/864]," line ",u^2/12);
+print("PASS");
