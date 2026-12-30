@@ -1,0 +1,4 @@
+p=3;PP=List();for(i=0,3^5-1,f=Mod(1,p)*x^5+Pol(digits(i,3))*Mod(1,p);if(polisirreducible(f),listput(PP,lift(f))));PP=Vec(PP);print(#PP);
+T=x^8+5*x^6+4*x^5+13*x^4+12*x^3+45*x^2+81;V=List();for(i=1,#PP,for(j=i+1,#PP,for(c=1,2,f=Mod(c,p)*PP[i]*PP[j];if(hyperellcharpoly(f)==T,listput(V,Vecrev(lift(f)))))));F1=apply(v->Polrev(v)*Mod(1,p),Vec(V));print(#F1);print(Vec(V));
+B=List();for(i=0,3^3-1,f=Mod(1,p)*x^3+Pol(digits(i,3))*Mod(1,p);if(polisirreducible(f),for(j=0,3,for(c=1,2,g=Mod(c,p)*f*if(j==3,1,x-j);if(hyperellcharpoly(g)==x^2+x+3,listput(B,g))))));B=Vec(B);print(#B);
+T2=x^12-3*x^11+7*x^10-12*x^9+28*x^8-64*x^7+124*x^6-192*x^5+252*x^4-324*x^3+567*x^2-729*x+729;W=List();for(i=1,#F1,for(j=1,#B,f=F1[i]*B[j];if(hyperellcharpoly(f)==T2,listput(W,[i,Vecrev(lift(B[j]))]))));print(#W);print(Vec(W));
