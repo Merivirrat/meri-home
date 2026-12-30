@@ -1,0 +1,3 @@
+K=bnfinit(y^2-y+15,1);a=Mod(y,K.pol);P=List();forprime(p=2,1000,Q=idealprimedec(K,p);for(i=1,#Q,pr=Q[i];H=idealhnf(K,pr);listput(P,[idealnorm(K,pr),H[1,2],pr])));P=vecsort(Vec(P),[1,2]);P=P[1..100];
+print("prime labels ",vector(100,i,[P[i][1],P[i][2]]));
+for(c=0,1,aa=if(c,1-a,a);A=[-2349*aa-918,19472*aa-89328,-769*aa-3414];B=[-173016*aa-286686,3613184*aa-7625856,28192*aa+47694];L=if(c,["1088.2-a","1156.3-a","1156.2-b","1156.2-e"],["1088.1-a","1156.1-a","1156.2-a","1156.2-d"]);for(i=1,4,E=if(i<=3,ellinit([A[i],B[i]],K),ellinit([aa,2*aa+1,aa+1,-4*aa+3,7],K));H=ellglobalred(E)[1];print(L[i]," cond ",H," j ",E.j);print(vector(100,r,ellap(E,P[r][3])))));

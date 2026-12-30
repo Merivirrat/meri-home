@@ -1,0 +1,6 @@
+1 good rows 158 quadratic rank 45 expected 45 type1+2 147 zero 0 type111 1 zero 0
+1 aug rows 164 quadratic rank 45 expected 45 type1+2 147 zero 0 type111 1 zero 0
+2 good rows 158 quadratic rank 45 expected 45 type1+2 147 zero 0 type111 1 zero 0
+2 aug rows 158 quadratic rank 45 expected 45 type1+2 147 zero 0 type111 1 zero 0
+3 good rows 155 quadratic rank 76 expected 78 type1+2 1275 zero 1 type111 15 zero 0
+3 aug rows 167 quadratic rank 78 expected 78 type1+2 1275 zero 0 type111 15 zero 0

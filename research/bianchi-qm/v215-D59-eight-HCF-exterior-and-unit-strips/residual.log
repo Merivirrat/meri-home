@@ -1,0 +1,17 @@
+1088.1-a ray [72] sign exclusions [1, 2, 1, 1, 4, 1, 2]
+1088.2-a ray [72] sign exclusions [1, 2, 1, 1, 4, 1, 2]
+1156.1-a ray [72] sign exclusions [1, 2, 1, 1, 4, 1, 2]
+1156.2-a ray [144, 8] sign exclusions [1, 2, 1, 2, 1, 4, 1, 1, 4, 1, 2, 1, 2, 1, 6]
+1156.2-b ray [144, 8] sign exclusions [1, 2, 1, 2, 1, 4, 1, 1, 4, 1, 2, 1, 2, 1, 6]
+1156.2-d ray [144, 8] sign exclusions [1, 2, 1, 2, 1, 4, 1, 1, 4, 1, 2, 1, 2, 1, 6]
+1156.2-e ray [144, 8] sign exclusions [1, 2, 1, 2, 1, 4, 1, 1, 4, 1, 2, 1, 2, 1, 6]
+1156.3-a ray [72] sign exclusions [1, 2, 1, 1, 4, 1, 2]
+1088.1-a HCF parity good 98
+1088.2-a HCF parity good 98
+1156.1-a HCF parity good 98
+1156.2-a HCF parity good 97
+1156.2-b HCF parity good 97
+1156.2-d HCF parity good 97
+1156.2-e HCF parity good 97
+1156.3-a HCF parity good 98
+PASS

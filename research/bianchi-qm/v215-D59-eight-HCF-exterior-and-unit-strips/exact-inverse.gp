@@ -1,0 +1,3 @@
+default(realprecision,80);
+read("vectors.gp");P=x^6+12*x^4+36*x^2+59;L=bnfinit(P,1);aa=Mod((x^3+6*x+1)/2,P);S2=idealprimedec(L,2);S17=idealprimedec(L,17);Sa=select(Q->idealval(L,aa+1,Q)>0,S17);
+for(k=1,2,S=concat(S2,if(k==1,Sa,S17));G=concat(bnfsunit(L,S)[1],concat(L.fu,[L.tu[2]]));Jv=List();n=0;for(i=1,#VV[k],ex=VV[k][i];h=prod(j=1,#G,G[j]^ex[j]);if(nfelttrace(L,h)!=-96||nfelttrace(L,aa*h)!=-48||poldegree(minpoly(h))<=2,next);jj=(h+16)^3/h;r=poldegree(lift(aa));beta=polcoef(lift(jj),r)/pollead(lift(aa));alpha=lift(jj-beta*aa);if(poldegree(alpha)>0,next);n++;listput(Jv,[alpha,beta]);print("hit ",k," ",ex," j ",[alpha,beta]));print("GROUP ",k," exact h ",n," distinct j ",Set(Vec(Jv))));
