@@ -1,0 +1,6 @@
+Independent root check of 6.2 derivation:
+- Pairing indices checked for H=M as well as H/M quadratic. G_L fixes exactly the two CM blocks, while the nontrivial coset swaps them. Faltings applies to endomorphism spaces after finite restriction. The kernel criterion is exact, does not assume a chosen E0 twist descends.
+- Determinants give inverse ratio characters for rational omega, and off-diagonal induced matrices prove the square of the nontrivial coset is killed by all ratios.
+- Independently counted E0(F5)=8 and E0(F17)=16, traces −2 and 2; 3^4 mod13=3. Checked primary alpha and residue ratios. LMFDB source verifies both minimal polynomials, CM self twist 4.b, level 5408, degree2.
+- Cubic discriminant calculation −4(−26)^3−27(−52)^2=−2704. At 2 Hensel for 2u³−13u−13 has derivative odd at 1; cubic extension of Q(i) is therefore locally split at 2. Ray-class 3-part C3² and conjugation swap force unique anti-line. At 13 both Gaussian factors ramify because of conjugation. Since the ray character mod13 is nontrivial at 17, field has order3 after restriction to L. Model is a known modular quotient, not an independently constructed explicit genus-two equation.
+- No unconditional claim for non-CM Bianchi, no first-priority claim. Classical CM construction and prior descent work suffice.
