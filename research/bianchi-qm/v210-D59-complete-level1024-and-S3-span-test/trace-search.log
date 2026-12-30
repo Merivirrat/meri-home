@@ -1,0 +1,61 @@
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+automorphisms fixing K [Mod(x, x^6 - 3*x^5 + 10*x^4 - 15*x^3 + 21*x^2 - 14*x + 4), Mod(1/2*x^5 - 3/2*x^4 + 5*x^3 - 13/2*x^2 + 19/2*x - 3, x^6 - 3*x^5 + 10*x^4 - 15*x^3 + 21*x^2 - 14*x + 4), Mod(1/2*x^5 - x^4 + 4*x^3 - 9/2*x^2 + 8*x - 3, x^6 - 3*x^5 + 10*x^4 - 15*x^3 + 21*x^2 - 14*x + 4)]
+relative norms [2, 2, 2, 1, 1, -1]
+allocations 181 tested 304261 p3 remain 28750
+p 5 remain 1616
+p 7 remain 229
+p 11 remain 49
+p 13 remain 40
+p 17 remain 37
+p 19 remain 37
+p 23 remain 37
+p 29 remain 37
+p 31 remain 37
+p 37 remain 37
+p 41 remain 37
+p 43 remain 37
+p 47 remain 37
+p 53 remain 37
+p 61 remain 37
+p 67 remain 37
+p 71 remain 37
+p 73 remain 37
+p 79 remain 37
+p 83 remain 37
+primitive [2899, -1785] vector [0, 0, 12, -5, 4, 1]
+primitive [-2456, 1785] vector [0, 0, 12, -1, -4, 1]
+primitive [-2456, 1785] vector [0, 12, 0, -4, 5, 1]
+primitive [2899, -1785] vector [0, 12, 0, 4, 1, 1]
+primitive [1760, -28] vector [1, 1, 10, -1, 2, 1]
+primitive [1676, 28] vector [1, 1, 10, 1, -2, 1]
+primitive [1676, 28] vector [1, 10, 1, -2, 1, 1]
+primitive [1760, -28] vector [1, 10, 1, 2, -1, 1]
+primitive [9920, -7168] vector [3, 3, 6, -6, 6, 1]
+primitive [-11584, 7168] vector [3, 3, 6, 0, -6, 1]
+primitive [1216, -192] vector [3, 3, 6, 1, 1, 1]
+primitive [640, 192] vector [3, 3, 6, 2, -1, 1]
+primitive [-11584, 7168] vector [3, 6, 3, -6, 6, 1]
+primitive [640, 192] vector [3, 6, 3, -1, -1, 1]
+primitive [1216, -192] vector [3, 6, 3, 1, -2, 1]
+primitive [9920, -7168] vector [3, 6, 3, 6, 0, 1]
+primitive [-2048, 0] vector [4, 4, 4, -3, 3, 1]
+primitive [-2048, 0] vector [4, 4, 4, 0, -3, 1]
+primitive [-2048, 0] vector [4, 4, 4, 3, 0, 1]
+primitive [1216, -192] vector [6, 3, 3, -2, 1, 1]
+primitive [640, 192] vector [6, 3, 3, -1, 2, 1]
+primitive [9920, -7168] vector [6, 3, 3, 0, -6, 1]
+primitive [-11584, 7168] vector [6, 3, 3, 6, 0, 1]
+primitive [1760, -28] vector [10, 1, 1, -1, -1, 1]
+primitive [1676, 28] vector [10, 1, 1, 1, 1, 1]
+primitive [2899, -1785] vector [12, 0, 0, 1, -5, 1]
+primitive [-2456, 1785] vector [12, 0, 0, 5, -1, 1]
+primitive [-243048653/16, 327638535/16] vector [16, -2, -2, 1, -17, 1]
+primitive [92483369/2, -327638535/16] vector [16, -2, -2, 17, -1, 1]
+primitive [92483369/2, -327638535/16] vector [-2, 16, -2, -16, 17, 1]
+primitive [-243048653/16, 327638535/16] vector [-2, 16, -2, 16, 1, 1]
+primitive [-243048653/16, 327638535/16] vector [-2, -2, 16, -17, 16, 1]
+primitive [92483369/2, -327638535/16] vector [-2, -2, 16, -1, -16, 1]
+primitive [2352637/4096, 0] vector [24, -6, -6, 3, -3, 1]
+primitive [2352637/4096, 0] vector [-6, 24, -6, 0, 3, 1]
+primitive [2352637/4096, 0] vector [-6, -6, 24, -3, 0, 1]
+distinct J [[-11584, 7168], [-2456, 1785], [-2048, 0], [640, 192], [1216, -192], [1676, 28], [1760, -28], [2899, -1785], [9920, -7168], [-243048653/16, 327638535/16], [2352637/4096, 0], [92483369/2, -327638535/16]]

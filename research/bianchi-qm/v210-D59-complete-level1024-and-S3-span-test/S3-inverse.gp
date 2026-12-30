@@ -1,0 +1,9 @@
+default(parisizemax,4000000000);
+default(realprecision,80);
+P=x^6+x^4-4*x^3+15*x^2-2*x+4;B=bnfinit(P,1);if(!bnfcertify(B),error("uncertified class"));Ksub=nfsubfields(B,2)[1];ww=Mod(Ksub[2],P);a=(1+2*ww+polcoef(Ksub[1],1))/2;if(a^2-a+15!=0,error("K embed"));S=idealprimedec(B,2);G=concat(bnfsunit(B,S)[1],concat(B.fu,[-1]));if(matrix(2,5,i,j,idealval(B,G[j],S[i]))!=matrix(2,5,i,j,i==j),error("S basis"));print("norms ",apply(v->nfeltnorm(B,v),G));
+lg=matrix(3,#G,i,j,log(abs(nfeltembed(B,G[j])[i])));UU=lg[,3..4];A=(UU~*UU)^-1*UU~;
+SS=List();for(b=0,12,listput(SS,[b,12-b]));for(k=1,40,listput(SS,[12+k,-k]));SS=Vec(SS);
+V=List();tested=0;p=5;Pp=P*Mod(1,p);Gp=vector(5,j,Mod(lift(G[j])*Mod(1,p),Pp));ap=Mod(lift(a)*Mod(1,p),Pp);r=poldegree(lift(ap));R=20;
+for(i=1,#SS,s=SS[i];ctr=-round(A*(lg[,1..2]*s~));base=prod(j=1,2,Gp[j]^s[j])*Gp[3]^ctr[1]*Gp[4]^ctr[2];U3=vector(2*R+1,k,Gp[3]^(k-R-1));U4=vector(2*R+1,k,Gp[4]^(k-R-1));for(m=-R,R,for(n=-R,R,for(c=0,1,v=concat(s,[ctr[1]+m,ctr[2]+n,c]);tested++;u=base*U3[m+R+1]*U4[n+R+1]*Gp[5]^c;jj=(u+16)^3/u;bb=polcoef(lift(jj),r)/polcoef(lift(ap),r);if(poldegree(lift(jj-bb*ap))<=0,listput(V,v))))));V=Vec(V);print("allocations ",#SS," tested ",tested," p5 remain ",#V);
+forprime(p=7,83,if(poldisc(P)%p==0,next);Pp=P*Mod(1,p);Gp=vector(5,j,Mod(lift(G[j])*Mod(1,p),Pp));ap=Mod(lift(a)*Mod(1,p),Pp);r=poldegree(lift(ap));if(r<1,next);W=List();for(i=1,#V,u=prod(j=1,5,Gp[j]^V[i][j]);jj=(u+16)^3/u;bb=polcoef(lift(jj),r)/polcoef(lift(ap),r);if(poldegree(lift(jj-bb*ap))<=0,listput(W,V[i])));V=Vec(W);print("p ",p," remain ",#V));
+J=List();for(i=1,#V,h=prod(j=1,5,G[j]^V[i][j]);jj=(h+16)^3/h;beta=polcoef(lift(jj),poldegree(lift(a)))/pollead(lift(a));alpha=lift(jj-beta*a);if(poldegree(alpha)<=0&&poldegree(minpoly(h))>2,listput(J,[alpha,beta]);print("primitive ",[alpha,beta]," vector ",V[i])));print("distinct J ",Set(Vec(J)));

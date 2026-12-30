@@ -1,0 +1,5 @@
+default(parisizemax,4000000000);
+P=x^12-14*x^10+95*x^8-382*x^6+949*x^4-908*x^2+900;B=bnfinit(P,1);if(!bnfcertify(B)||B.no%2==0,error("not certified odd class"));print("class ",B.cyc);
+subs=nfsubfields(B,2);for(i=1,#subs,d=poldisc(subs[i][1]);if(d<0&&issquare(-d/59),ww=Mod(subs[i][2],P);aa=(1+(2*ww+polcoef(subs[i][1],1))/sqrtint(-d/59))/2;break));if(aa^2-aa+15!=0,error("K embed"));S=idealprimedec(B,2);U=bnfsunit(B,S);G=concat(U[1],concat(B.fu,[-1]));if(matrix(3,9,i,j,idealval(B,G[j],S[i]))!=matrix(3,9,i,j,i==j),error("S basis"));
+K=nfinit(y^2-y+15);V=List();forprime(p=2,1000,Q=idealprimedec(K,p);for(i=1,#Q,pr=Q[i];H=idealhnf(K,pr);listput(V,[idealnorm(K,pr),H[1,2],pr.p,pr.f])));V=vecsort(Vec(V),[1,2]);V=V[1..100];
+pL=Set(vector(100,i,V[i][3]));for(i=1,#pL,p=pL[i];if(p==2,next);Q=idealprimedec(B,p);for(k=1,#Q,pr=Q[k];mp=nfmodprinit(B,pr);A=nfmodpr(B,aa,mp);kh=0;for(r=1,100,if(V[r][3]!=p,next);if(V[r][4]==2||#idealprimedec(K,p)==1||A==-V[r][2],kh=r;break));if(kh==0,next);if(pr.f%V[kh][4]!=0,error("residue degree"));bits=vector(9,j,t=nfmodpr(B,G[j],mp)^((p^pr.f-1)/2);if(t==1,0,if(t==-1,1,error("bad unit sign"))));print([kh,p,k,pr.f/V[kh][4],bits])));

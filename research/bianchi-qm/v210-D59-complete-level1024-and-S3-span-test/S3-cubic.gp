@@ -1,0 +1,2 @@
+default(parisizemax,4000000000);
+M=polredabs(polcompositum(y^2-y+15,y^2-2)[1]);B=bnfinit(M,1);S=idealprimedec(B,2);N=matid(4);for(k=1,#S,N=idealmul(B,N,S[k]));R=bnrinit(B,N,1);HH=subgrouplist(R,[3],1);H=HH[2];P=polredabs(bnrclassfield(R,H,2));print("absolute degree12 ",P);subs=nfsubfields(P,6);for(i=1,#subs,Q=polredabs(subs[i][1]);Ksub=nfsubfields(Q,2);print("subfield ",Q," quadratic subfields ",apply(t->poldisc(t[1]),Ksub)););

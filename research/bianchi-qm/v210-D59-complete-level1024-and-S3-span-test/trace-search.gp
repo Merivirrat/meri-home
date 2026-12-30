@@ -1,0 +1,11 @@
+default(parisizemax,4000000000);
+default(realprecision,80);
+P=x^6-3*x^5+10*x^4-15*x^3+21*x^2-14*x+4;B=bnfinit(P,1);Ksub=nfsubfields(B,2)[1];ww=Mod(Ksub[2],P);S=idealprimedec(B,2);U=bnfsunit(B,S);G=concat(U[1],concat(B.fu,[B.tu[2]]));G=apply(t->Mod(lift(t),P),G);
+AA=nfgaloisconj(B);C=List();for(i=1,#AA,z=Mod(AA[i],P);if(subst(lift(ww),x,z)==ww,listput(C,z)));C=Vec(C);if(#C!=3,error("C3 action"));print("automorphisms fixing K ",C);
+N=vector(6,i,lift(prod(j=1,3,subst(lift(G[i]),x,C[j]))));for(i=1,6,if(poldegree(N[i])>0,error("not rational norm")));SG=vector(6,i,if(polcoef(N[i],0)<0,1,0));print("relative norms ",N);
+lg=matrix(3,#G,i,j,log(abs(nfeltembed(B,G[j])[i])));UU=lg[,4..5];A=(UU~*UU)^-1*UU~;
+SS=List();for(a=0,12,for(b=0,12-a,listput(SS,[a,b,12-a-b])));for(k=1,30,for(i=1,3,listput(SS,vector(3,j,if(i==j,12+2*k,-k)))));SS=Vec(SS);
+V=List();tested=0;p=3;Pp=P*Mod(1,p);Gp=vector(6,j,Mod(lift(G[j])*Mod(1,p),Pp));Cp=vector(3,j,Mod(lift(C[j])*Mod(1,p),Pp));R=20;
+for(i=1,#SS,s=SS[i];ctr=-round(A*(lg[,1..3]*s~));base=prod(j=1,3,Gp[j]^s[j])*Gp[4]^ctr[1]*Gp[5]^ctr[2];U4=vector(2*R+1,k,Gp[4]^(k-R-1));U5=vector(2*R+1,k,Gp[5]^(k-R-1));for(m=-R,R,for(n=-R,R,v=concat(s,[ctr[1]+m,ctr[2]+n]);c=(1-sum(j=1,5,SG[j]*v[j]))%2;v=concat(v,[c]);tested++;u=base*U4[m+R+1]*U5[n+R+1]*Gp[6]^c;tr=sum(j=1,3,subst(lift(u),x,Cp[j]));if(tr==Mod(-48,Pp),listput(V,v)))));V=Vec(V);print("allocations ",#SS," tested ",tested," p3 remain ",#V);
+forprime(p=5,83,if(poldisc(P)%p==0,next);Pp=P*Mod(1,p);Gp=vector(6,j,Mod(lift(G[j])*Mod(1,p),Pp));Cp=vector(3,j,Mod(lift(C[j])*Mod(1,p),Pp));W=List();for(i=1,#V,u=prod(r=1,#G,Gp[r]^V[i][r]);tr=sum(j=1,3,subst(lift(u),x,Cp[j]));if(tr==Mod(-48,Pp),listput(W,V[i])));V=Vec(W);print("p ",p," remain ",#V));
+J=List();for(i=1,#V,h=prod(j=1,6,G[j]^V[i][j]);tr=sum(j=1,3,subst(lift(h),x,C[j]));if(tr!=-48,next);jj=(h+16)^3/h;beta=polcoef(lift(jj),poldegree(lift(ww)))/pollead(lift(ww));alpha=lift(jj-beta*ww);if(poldegree(alpha)<=0&&poldegree(minpoly(h))>2,listput(J,[alpha,beta]);print("primitive ",[alpha,beta]," vector ",V[i])));print("distinct J ",Set(Vec(J)));

@@ -1,0 +1,4 @@
+K=bnfinit(y^2-y+15,1);a=Mod(y,y^2-y+15);j=680+168*a;A=3*j*(1728-j)^3;B=2*j*(1728-j)^5;d=7776*a+32589;A=A*d^2;B=B*d^3;Fa=idealfactor(K,A);print("A factor ",Fa);ex=vector(matsize(Fa)[1],i,min(Fa[i,2]\4,idealval(K,B,Fa[i,1])\6));print("common ",ex);
+makeI(e)={my(I0=matid(2));for(i=1,#e,I0=idealmul(K,I0,idealpow(K,Fa[i,1],e[i])));I0};
+Id=makeI(ex);print("class ",bnfisprincipal(K,Id,0));cand=List();for(i=1,#ex,for(k=0,min(2,ex[i]),ee=ex;ee[i]-=k;Id=makeI(ee);if(bnfisprincipal(K,Id,0)==[0]~,u=nfbasistoalg(K,bnfisprincipal(K,Id,1)[2]);As=A/u^4;Bs=B/u^6;print("reduced ",[As,Bs]," norm ",nfeltnorm(K,u));listput(cand,[nfeltnorm(K,u),As,Bs]);)));
+C=vecsort(Vec(cand),1,4);print("best ",C[1]);E=ellinit([C[1][2],C[1][3]],K);print("j ",E.j," conductor ",ellglobalred(E)[1]);E2=ellinit([C[1][2],-C[1][3]],K);print("twist j ",E2.j," conductor ",ellglobalred(E2)[1]);
