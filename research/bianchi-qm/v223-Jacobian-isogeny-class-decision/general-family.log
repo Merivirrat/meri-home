@@ -1,0 +1,16 @@
+D,p, roots, local models 31 131 [61, 71] (1, 15) (1, 36) (2, 1)
+D,p, roots, local models 31 41 [13, 29] (3, 8) (0, 1) (1, 0)
+family 31 A (787, -2227) B (293, 120) B slope 5371
+PASS
+D,p, roots, local models 59 181 [80, 102] (1, 32) (4, 47) (2, 1)
+D,p, roots, local models 59 41 [17, 25] (3, 8) (0, 1) (1, 0)
+family 59 A (3643, -2937) B (2857, -2015) B slope 7421
+PASS
+D,p, roots, local models 23 31 [8, 24] (1, 18) (1, 16) (2, 1)
+D,p, roots, local models 23 41 [16, 26] (3, 8) (0, 1) (1, 0)
+family 23 A (590, 217) B (298, 151) B slope 1271
+PASS
+D,p, roots, local models 7 281 [34, 248] (1, 12) (1, 65) (2, 1)
+D,p, roots, local models 7 11 [5, 7] (1, 5) (0, 1) (1, 0)
+family 7 A (1406, -281) B (1511, 427) B slope 3091
+PASS

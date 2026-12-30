@@ -1,0 +1,14 @@
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+line field 1 x^6 - x^5 + 5*x^4 - 8*x^3 + 7*x^2 - 9*x + 9 subfields []
+line field 2 x^6 - 121*x^3 + 4040 subfields []
+vertices [[81648*y - 2083104, -70462224*y + 1134930960], [-734832*y - 18615744, -1924525008*y - 30298907952]]
+[31, "5050.10-c", 2]
+line field 1 x^6 - 2*x^5 - 21*x^4 + 45*x^3 + 594*x^2 - 2857*x + 3550 subfields []
+line field 2 x^6 - 3*x^3 + 72 subfields []
+vertices [[-3645*y + 3861, 48114*y + 457758], [93555*y + 62181, 4048866*y + 54590382]]
+[31, "5058.1-a", 2]
+line field 1 x^6 - x^5 + 10*x^4 - 21*x^3 + 18*x^2 - 15*x + 9 subfields []
+line field 2 x^6 - 10*x^3 + 261 subfields []
+vertices [[-825*y + 4650, 10160*y + 119686], [9975*y - 34230, 856880*y - 2139242]]
+[59, "1044.1-a", 2]
+PASS
