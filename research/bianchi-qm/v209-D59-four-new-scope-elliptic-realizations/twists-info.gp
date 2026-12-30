@@ -1,0 +1,1 @@
+K=bnfinit(y^2-y+15,1);a=Mod(y,y^2-y+15);j=1216-192*(a+1);A=3*j*(1728-j)^3;B=2*j*(1728-j)^5;E=ellinit([A,B],K);print("j ",j);print("conductor ",ellglobalred(E)[1]);print("disc factors ",idealfactor(K,E.disc));print("cond factors ",idealfactor(K,ellglobalred(E)[1]));print("unit ",K.fu,K.tu);print("cg ",K.clgp);

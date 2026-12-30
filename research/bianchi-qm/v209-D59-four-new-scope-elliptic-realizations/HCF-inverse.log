@@ -1,0 +1,49 @@
+K polynomial x^2 - 3*x + 17 embedding Mod(x^5 - 5/2*x^4 + 9*x^3 - 11*x^2 + 37/2*x - 6, x^6 - 3*x^5 + 10*x^4 - 15*x^3 + 21*x^2 - 14*x + 4)
+norms [4, 4, 4, 1, 1, 1]
+allocations 127 exponents 20574
+p 3 remain 1100
+p 5 remain 95
+p 7 remain 29
+p 11 remain 26
+p 13 remain 26
+p 17 remain 26
+p 19 remain 26
+p 23 remain 26
+p 29 remain 26
+p 31 remain 26
+p 37 remain 26
+p 41 remain 26
+p 43 remain 26
+p 47 remain 26
+p 53 remain 26
+p 61 remain 26
+p 67 remain 26
+p 71 remain 26
+p 73 remain 26
+p 79 remain 26
+p 83 remain 26
+primitive [j0,j1] [2899, -1785] vector [0, 0, 12, -5, 4, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [-2456, 1785] vector [0, 0, 12, -1, -4, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [-2456, 1785] vector [0, 12, 0, -4, 5, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [2899, -1785] vector [0, 12, 0, 4, 1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1760, -28] vector [1, 1, 10, -1, 2, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1676, 28] vector [1, 1, 10, 1, -2, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1676, 28] vector [1, 10, 1, -2, 1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1760, -28] vector [1, 10, 1, 2, -1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1216, -192] vector [3, 3, 6, 1, 1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [640, 192] vector [3, 3, 6, 2, -1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [640, 192] vector [3, 6, 3, -1, -1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1216, -192] vector [3, 6, 3, 1, -2, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [-2048, 0] vector [4, 4, 4, -3, 3, 1] h-degree 3 norm 16777216
+primitive [j0,j1] [-2048, 0] vector [4, 4, 4, 0, -3, 1] h-degree 3 norm 16777216
+primitive [j0,j1] [-2048, 0] vector [4, 4, 4, 3, 0, 1] h-degree 3 norm 16777216
+primitive [j0,j1] [1216, -192] vector [6, 3, 3, -2, 1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [640, 192] vector [6, 3, 3, -1, 2, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1760, -28] vector [10, 1, 1, -1, -1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [1676, 28] vector [10, 1, 1, 1, 1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [2899, -1785] vector [12, 0, 0, 1, -5, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [-2456, 1785] vector [12, 0, 0, 5, -1, 1] h-degree 6 norm 16777216
+primitive [j0,j1] [2352637/4096, 0] vector [24, -6, -6, 3, -3, 1] h-degree 3 norm 16777216
+primitive [j0,j1] [2352637/4096, 0] vector [-6, 24, -6, 0, 3, 1] h-degree 3 norm 16777216
+primitive [j0,j1] [2352637/4096, 0] vector [-6, -6, 24, -3, 0, 1] h-degree 3 norm 16777216
+distinct J [[-2456, 1785], [-2048, 0], [640, 192], [1216, -192], [1676, 28], [1760, -28], [2899, -1785], [2352637/4096, 0]]

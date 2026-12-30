@@ -1,0 +1,7 @@
+default(realprecision,80);
+P=x^6-3*x^5+10*x^4-15*x^3+21*x^2-14*x+4;B=bnfinit(P,1);if(!bnfcertify(B),error("BNF cert"));Ksub=nfsubfields(B,2)[1];ww=Mod(Ksub[2],P);print("K polynomial ",Ksub[1]," embedding ",ww);S=idealprimedec(B,2);U=bnfsunit(B,S);G=concat(U[1],concat(B.fu,[B.tu[2]]));print("norms ",apply(v->nfeltnorm(B,v),G));if(matrix(#S,#G,i,j,idealval(B,G[j],S[i]))!=matrix(3,6,i,j,i==j),error("S basis"));
+lg=matrix(3,#G,i,j,log(abs(nfeltembed(B,G[j])[i])));UU=lg[,4..5];A=(UU~*UU)^-1*UU~;
+SS=List();for(a=0,12,for(b=0,12-a,listput(SS,[a,b,12-a-b])));for(k=1,12,for(i=1,3,listput(SS,vector(3,j,if(i==j,12+2*k,-k)))));SS=Vec(SS);
+V=List();for(i=1,#SS,s=SS[i];ctr=-round(A*(lg[,1..3]*s~));for(m=-4,4,for(n=-4,4,for(c=0,1,listput(V,concat(s,[ctr[1]+m,ctr[2]+n,c]))))));V=Vec(V);print("allocations ",#SS," exponents ",#V);
+forprime(p=3,83,if(poldisc(P)%p==0,next);Pp=P*Mod(1,p);Gp=vector(#G,j,Mod(lift(G[j])*Mod(1,p),Pp));wp=Mod(lift(ww)*Mod(1,p),Pp);k=poldegree(lift(wp));if(k<1,next);W=List();for(i=1,#V,u=prod(r=1,#G,Gp[r]^V[i][r]);jj=(u+16)^3/u;bb=polcoef(lift(jj),k)/polcoef(lift(wp),k);if(poldegree(lift(jj-bb*wp))<=0,listput(W,V[i])));V=Vec(W);print("p ",p," remain ",#V));
+J=List();for(i=1,#V,h=prod(j=1,#G,G[j]^V[i][j]);jj=(h+16)^3/h;beta=polcoef(lift(jj),poldegree(lift(ww)))/pollead(lift(ww));alpha=lift(jj-beta*ww);if(poldegree(alpha)<=0&&poldegree(minpoly(h))>2,listput(J,[alpha,beta]);print("primitive [j0,j1] ",[alpha,beta]," vector ",V[i]," h-degree ",poldegree(minpoly(h))," norm ",nfeltnorm(B,h))));print("distinct J ",Set(Vec(J)));
