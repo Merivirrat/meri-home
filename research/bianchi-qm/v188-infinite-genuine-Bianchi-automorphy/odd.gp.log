@@ -1,0 +1,13 @@
+p 5 i 2 factor [x, 3; x + 1, 3]
+center 0 vals [2, 1, 1, 0, 0, 0, 0] cubic 4*x^3 + 2*x #10
+center 4 vals [2, 1, 1, 0, 0, 0, 0] cubic x^3 + 3*x #10
+p 5 i 3 factor Mat([x + 1, 3])
+center 4 vals [2, 1, 1, 0, 1, 1, 2] cubic 4*x^3 + x #8
+reciprocal center0 vals [2, 1, 1, 0, 0, 0, 0] cubic 4*x^3 + x #8
+p 17 i 4 factor [x + 6, 1; x + 14, 1; x^2 + 5*x + 14, 1; x^2 + 9*x + 5, 1]
+p 17 i 13 factor [x, 3; x + 5, 3]
+center 0 vals [2, 1, 1, 0, 0, 0, 0] cubic 16*x^3 + 6*x #10
+center 12 vals [2, 1, 1, 0, 0, 0, 0] cubic x^3 + 10*x #10
+13 i 5 center 6 vals [4, 3, 2, 1, 1, 1, 1] cubic 3*x^3 + 2*x^2 + 12*x + 8 smooth
+13 i 5 center 9 vals [5, 3, 2, 1, 1, 1, 1] cubic 10*x^3 + 12*x^2 + 10*x smooth
+13 i 8 smooth [x + 8, 1; x + 9, 1; x^2 + x + 2, 1; x^2 + 10*x + 5, 1]
