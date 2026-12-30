@@ -1,0 +1,13 @@
+C0=[[334626614168,-156577647424],[64087346532,268540302624],[-72559566156,4286269878],[-5807166310,-4765151699],[-794782329,-2214243735],[128778771,-138891225],[10640560,-21953894]];
+C=vector(7,k,C0[k][1]+C0[k][2]*y);
+K=bnfinit(y^2+1,1);if(!bnfcertify(K),error("base"));P2=idealprimedec(K,2)[1];modu=idealpow(K,P2,7);
+for(i=1,2,p=[3,5][i];modu=idealmul(K,modu,if(p==3,idealhnf(K,9),idealhnf(K,5))));
+for(i=1,4,p=[11,109,397,461][i];modu=idealmul(K,modu,idealhnf(K,p)));
+R=bnrinit(K,modu,1);print("ray ",R.cyc);cs=apply(z->gcd(z,120),R.cyc);N=#cs;
+zz=ffgen(11^2,'z);u=ffprimroot(zz);tr=vector(120,j,lift(lift(trace(u^(j-1)))));nm=vector(120,j,lift(lift(norm(u^(j-1)))));
+Data=List();forprime(p=13,1200,if(p%4!=1||setsearch([109,397,461],p),next);for(i=1,p-1,if((i*i+1)%p,next);f=Mod(1,p)*subst(Polrev(C,x),y,i);if(!poldisc(f),next);a=-(sum(z0=0,p-1,kronecker(lift(subst(f,x,z0)),p))+kronecker(lift(polcoef(f,6)),p))/2;Q=select(q->idealval(K,y-i,q)>0,idealprimedec(K,p))[1];cc=bnrisprincipal(R,Q,0);ex=select(k->tr[k+1]==a%11&&nm[k+1]==p%11,[0..119]);listput(Data,[p,i,a,cc,ex])));Data=Vec(Data);print("rows ",#Data);
+H=matdiagonal(cs);idx=[];cur=matdet(H);while(cur>1,best=cur;bi=0;HH=0;for(j=1,#Data,D=mathnf(matconcat([H,Data[j][4]]));nd=matdet(D);if(nd<best,best=nd;bi=j;HH=D));if(!bi,error("span"));idx=concat(idx,[bi]);H=HH;cur=best;print("choose ",bi," idx ",cur));
+MM=Mat(vector(#idx,i,Data[idx[i]][4]));Q=matrix(#idx,N);for(j=1,N,Q[,j]=matsolvemod(MM,cs~,matid(N)[,j]));
+dims=vector(#idx,i,#Data[idx[i]][5]);out=List();forvec(e=vector(#idx,i,[1,dims[i]]),n=vector(#idx,i,Data[idx[i]][5][e[i]]);v=lift(Mod(n*Q,120));if(!sum(j=1,N,lift(Mod(v[j]*cs[j],120))!=0)&&!sum(j=1,#idx,lift(Mod(v*Data[idx[j]][4],120))!=n[j]),listput(out,v)));out=Set(Vec(out));print("assignments ",prod(i=1,#dims,dims[i])," consistent ",#out);
+for(j=1,#Data,out=select(v->setsearch(Set(Data[j][5]),lift(Mod(v*Data[j][4],120)))>0,out));print("survive ",out);
+for(j=1,#out,v=out[j];HH=mathnf(matkerint(Mat(concat(v,[-120])))[1..N,]);ff=bnrconductor(R,HH)[1];print([v,idealfactor(K,ff)]));
