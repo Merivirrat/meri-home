@@ -1,0 +1,72 @@
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+5022.1-a S3 K rank 4/4 line rank 10/10 counts [12, 48, 36] field x^6 - 2*x^5 - 12*x^3 + 21*x^2 - 40*x + 112
+5022.1-c S3 K rank 4/4 line rank 10/10 counts [12, 48, 36] field x^6 - 2*x^5 - 12*x^3 + 21*x^2 - 40*x + 112
+5022.2-a S3 K rank 4/4 line rank 10/10 counts [12, 48, 36] field x^6 - 2*x^5 - 12*x^3 + 21*x^2 - 40*x + 112
+5022.2-c S3 K rank 4/4 line rank 10/10 counts [12, 48, 36] field x^6 - 2*x^5 - 12*x^3 + 21*x^2 - 40*x + 112
+5026.3-a S3 K rank 4/4 line rank 11/11 counts [14, 51, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5026.6-a S3 K rank 4/4 line rank 11/11 counts [14, 51, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5026.3-b S3 K rank 4/4 line rank 10/10 counts [11, 50, 35] field x^6 - x^5 + 2*x^4 - 12*x^3 + x^2 + 45*x + 64
+5026.6-b S3 K rank 4/4 line rank 10/10 counts [11, 50, 35] field x^6 - x^5 + 2*x^4 - 12*x^3 + x^2 + 45*x + 64
+5026.4-a S3 K rank 4/4 line rank 11/11 counts [16, 50, 30] field x^6 - x^5 + 7*x^4 - 47*x^3 + 86*x^2 - 46*x + 8
+5026.5-a S3 K rank 4/4 line rank 11/11 counts [16, 50, 30] field x^6 - x^5 + 7*x^4 - 47*x^3 + 86*x^2 - 46*x + 8
+5040.2-b S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.19-b S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.4-a S3 K rank 5/5 line rank 12/12 counts [9, 48, 38] field x^6 - x^5 - 2*x^4 + 2*x^3 + 11*x^2 + 15*x + 10
+5040.17-a S3 K rank 5/5 line rank 12/12 counts [9, 48, 38] field x^6 - x^5 - 2*x^4 + 2*x^3 + 11*x^2 + 15*x + 10
+5040.4-f S3 K rank 5/5 line rank 12/12 counts [9, 48, 38] field x^6 - x^5 - 2*x^4 + 2*x^3 + 11*x^2 + 15*x + 10
+5040.17-f S3 K rank 5/5 line rank 12/12 counts [9, 48, 38] field x^6 - x^5 - 2*x^4 + 2*x^3 + 11*x^2 + 15*x + 10
+5040.5-c S3 K rank 5/5 line rank 12/12 counts [9, 48, 38] field x^6 - x^5 - 2*x^4 + 2*x^3 + 11*x^2 + 15*x + 10
+5040.16-b S3 K rank 5/5 line rank 12/12 counts [9, 48, 38] field x^6 - x^5 - 2*x^4 + 2*x^3 + 11*x^2 + 15*x + 10
+5040.6-h S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.15-g S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.6-e S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.15-e S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.6-c S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.15-d S3 K rank 5/5 line rank 12/12 counts [11, 48, 36] field x^6 - 6*x^4 - x^3 + 9*x^2 + 3*x + 8
+5040.8-c S3 K rank 5/5 line rank 12/12 counts [13, 44, 38] field x^6 - 2*x^5 - 3*x^4 + 18*x^3 + 21*x^2 - 28*x + 49
+5040.13-a S3 K rank 5/5 line rank 12/12 counts [13, 44, 38] field x^6 - 2*x^5 - 3*x^4 + 18*x^3 + 21*x^2 - 28*x + 49
+5050.3-a S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.10-a S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.3-c S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.10-c S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.3-e S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.10-e S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.3-d S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.10-b S3 K rank 5/5 line rank 13/13 counts [11, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.4-a S3 K rank 5/5 line rank 12/12 counts [14, 43, 38] field x^6 - x^5 - 9*x^4 - 17*x^3 + 54*x^2 + 54*x + 304
+5050.9-a S3 K rank 5/5 line rank 12/12 counts [14, 43, 38] field x^6 - x^5 - 9*x^4 - 17*x^3 + 54*x^2 + 54*x + 304
+5050.4-e S3 K rank 5/5 line rank 12/12 counts [14, 43, 38] field x^6 - x^5 - 9*x^4 - 17*x^3 + 54*x^2 + 54*x + 304
+5050.9-e S3 K rank 5/5 line rank 12/12 counts [14, 43, 38] field x^6 - x^5 - 9*x^4 - 17*x^3 + 54*x^2 + 54*x + 304
+5050.5-a S3 K rank 4/4 line rank 10/10 counts [12, 51, 33] field x^6 - x^5 + 8*x^4 - 6*x^3 + 34*x^2 + 40
+5050.5-b S3 K rank 4/4 line rank 10/10 counts [12, 51, 33] field x^6 - x^5 + 8*x^4 - 6*x^3 + 34*x^2 + 40
+5050.8-a S3 K rank 4/4 line rank 10/10 counts [12, 51, 33] field x^6 - x^5 + 8*x^4 - 6*x^3 + 34*x^2 + 40
+5050.8-b S3 K rank 4/4 line rank 10/10 counts [12, 51, 33] field x^6 - x^5 + 8*x^4 - 6*x^3 + 34*x^2 + 40
+5050.5-c S3 K rank 4/4 line rank 10/10 counts [12, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.8-c S3 K rank 4/4 line rank 10/10 counts [12, 48, 36] field x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+5050.6-a S3 K rank 4/4 line rank 11/11 counts [8, 55, 33] field x^6 - 3*x^5 - 3*x^4 + 3*x^3 + 36*x^2 + 22*x + 8
+5050.7-a S3 K rank 4/4 line rank 11/11 counts [8, 55, 33] field x^6 - 3*x^5 - 3*x^4 + 3*x^3 + 36*x^2 + 22*x + 8
+5054.1-a S3 K rank 4/4 line rank 10/10 counts [13, 53, 30] field x^6 - x^5 - 4*x^4 - 16*x^3 + 47*x^2 - 23*x + 28
+5054.12-a S3 K rank 4/4 line rank 10/10 counts [13, 53, 30] field x^6 - x^5 - 4*x^4 - 16*x^3 + 47*x^2 - 23*x + 28
+5054.3-a S3 K rank 4/4 line rank 10/10 counts [16, 54, 26] field x^6 - 2*x^5 - x^3 + 10*x^2 + 32*x + 32
+5054.10-a S3 K rank 4/4 line rank 10/10 counts [16, 54, 26] field x^6 - 2*x^5 - x^3 + 10*x^2 + 32*x + 32
+5054.4-b S3 K rank 4/4 line rank 10/10 counts [15, 50, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5054.6-a S3 K rank 4/4 line rank 10/10 counts [15, 50, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5054.7-a S3 K rank 4/4 line rank 10/10 counts [15, 50, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5054.9-c S3 K rank 4/4 line rank 10/10 counts [15, 50, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5054.4-c S3 K rank 4/4 line rank 10/10 counts [12, 45, 39] field x^6 - x^5 - 3*x^4 - 9*x^3 + 22*x^2 + 10*x + 8
+5054.9-b S3 K rank 4/4 line rank 10/10 counts [12, 45, 39] field x^6 - x^5 - 3*x^4 - 9*x^3 + 22*x^2 + 10*x + 8
+5054.5-a S3 K rank 5/5 line rank 12/12 counts [12, 44, 39] field x^6 - x^5 - 3*x^4 - 9*x^3 + 22*x^2 + 10*x + 8
+5054.8-a S3 K rank 5/5 line rank 12/12 counts [12, 44, 39] field x^6 - x^5 - 3*x^4 - 9*x^3 + 22*x^2 + 10*x + 8
+5054.5-b S3 K rank 5/5 line rank 12/12 counts [15, 49, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5054.8-b S3 K rank 5/5 line rank 12/12 counts [15, 49, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5058.1-a S3 K rank 4/4 line rank 10/10 counts [17, 50, 29] field x^6 - x^5 - 5*x^4 + 22*x^3 + 19*x^2 - 31*x + 31
+5058.4-a S3 K rank 4/4 line rank 10/10 counts [17, 50, 29] field x^6 - x^5 - 5*x^4 + 22*x^3 + 19*x^2 - 31*x + 31
+5072.2-a S3 K rank 3/3 line rank 9/9 counts [8, 52, 37] field x^6 - 3*x^5 + 4*x^4 + 14*x^3 + 17*x^2 - 15*x + 14
+5072.9-a S3 K rank 3/3 line rank 9/9 counts [8, 52, 37] field x^6 - 3*x^5 + 4*x^4 + 14*x^3 + 17*x^2 - 15*x + 14
+5084.3-a S3 K rank 4/4 line rank 11/11 counts [14, 46, 36] field x^6 - x^5 + 10*x^4 + 6*x^3 + 44*x^2 - 24*x + 144
+5084.4-a S3 K rank 4/4 line rank 11/11 counts [14, 46, 36] field x^6 - x^5 + 10*x^4 + 6*x^3 + 44*x^2 - 24*x + 144
+5089.2-a S3 K rank 4/4 line rank 11/11 counts [15, 51, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5089.3-a S3 K rank 4/4 line rank 11/11 counts [15, 51, 31] field x^6 + 3*x^4 - 4*x^3 + 10*x^2 - 6*x + 4
+5092.5-a S3 K rank 4/4 line rank 11/11 counts [12, 44, 40] field x^6 - x^5 + 7*x^4 - 21*x^3 + 42*x^2 - 28*x + 40
+5092.8-a S3 K rank 4/4 line rank 11/11 counts [12, 44, 40] field x^6 - x^5 + 7*x^4 - 21*x^3 + 42*x^2 - 28*x + 40
+PASS 70

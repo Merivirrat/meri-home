@@ -1,0 +1,3 @@
+K=bnfinit(y^2-y+8,1);a=Mod(y,K.pol);read("models.gp");P=List();forprime(p=2,1000,Q=idealprimedec(K,p);for(i=1,#Q,pr=Q[i];H=idealhnf(K,pr);listput(P,[idealnorm(K,pr),H[1,2],pr])));P=vecsort(Vec(P),[1,2]);P=P[1..100];
+for(i=1,#Labs,J=Jv[i];T=Traces[i];ok=0;for(j=1,99,p=P[j][1];if(P[j+1][1]!=p||P[j][3].f!=1||idealval(K,J,P[j][3])||idealval(K,J,P[j+1][3]),next);t=T[j];u=T[j+1];if(abs(t)==abs(u),next);ot=(t%p!=0);ou=(u%p!=0);if(ot!=ou,print(Labs[i]," ",p," ",t," ",u," ordinary-vs-supersingular");ok=1;break);if(ot&&ou&&core(t^2-4*p)!=core(u^2-4*p),print(Labs[i]," ",p," ",t," ",u," fields ",[core(t^2-4*p),core(u^2-4*p)]);ok=1;break));if(!ok,error("no witness")));
+print("PASS ",#Labs);
