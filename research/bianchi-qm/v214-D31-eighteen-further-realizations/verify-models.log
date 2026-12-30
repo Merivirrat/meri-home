@@ -1,0 +1,19 @@
+5022.1-b cond [558, 414; 0, 9] 100/100 exact; asymmetric j valuation at2 -6
+5022.2-b cond [558, 135; 0, 9] 100/100 exact; asymmetric j valuation at2 -6
+5026.1-a cond [5026, 2312; 0, 1] 100/100 exact; asymmetric j valuation at2 -10
+5026.8-a cond [5026, 2713; 0, 1] 100/100 exact; asymmetric j valuation at2 -10
+5050.10-d cond [1010, 315; 0, 5] 100/100 exact; asymmetric j valuation at2 -10
+5050.3-b cond [1010, 690; 0, 5] 100/100 exact; asymmetric j valuation at2 -10
+5050.4-b cond [1010, 820; 0, 5] 100/100 exact; asymmetric j valuation at2 -20
+5050.4-c cond [1010, 820; 0, 5] 100/100 exact; asymmetric j valuation at2 -24
+5050.4-d cond [1010, 820; 0, 5] 100/100 exact; asymmetric j valuation at2 -4
+5050.9-b cond [1010, 185; 0, 5] 100/100 exact; asymmetric j valuation at2 -24
+5050.9-c cond [1010, 185; 0, 5] 100/100 exact; asymmetric j valuation at2 -20
+5050.9-d cond [1010, 185; 0, 5] 100/100 exact; asymmetric j valuation at2 -4
+5054.10-b cond [5054, 4071; 0, 1] 100/100 exact; asymmetric j valuation at2 -6
+5054.11-a cond [266, 209; 0, 19] 100/100 exact; asymmetric j valuation at2 -8
+5054.2-a cond [266, 38; 0, 19] 100/100 exact; asymmetric j valuation at2 -8
+5054.3-b cond [5054, 982; 0, 1] 100/100 exact; asymmetric j valuation at2 -6
+5054.4-a cond [5054, 1544; 0, 1] 100/100 exact; asymmetric j valuation at2 -8
+5054.9-a cond [5054, 3509; 0, 1] 100/100 exact; asymmetric j valuation at2 -8
+PASS 18
