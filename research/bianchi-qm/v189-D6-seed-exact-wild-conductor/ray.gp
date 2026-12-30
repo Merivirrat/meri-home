@@ -1,0 +1,11 @@
+rows=eval(readstr("rows.json")[1]);
+K=bnfinit(a*a+1,1);if(!bnfcertify(K),error("cert"));nf=K.nf;aa=Mod(a,a*a+1);
+P2=idealprimedec(nf,2)[1];P17=select(pr->nfeltval(nf,aa-13,pr)>0,idealprimedec(nf,17))[1];
+mr=idealmul(nf,idealmul(nf,idealpow(nf,P2,7),15),P17);
+R=bnrinit(K,mr,1);print("modulus ",mr," cyc ",R.cyc);c=R.cyc;
+Tr=[2,2,0,2,1,1,0,1];chars=List();
+forvec(v=vector(#c,i,[0,7]),if(sum(i=1,#c,(v[i]*c[i])%8)==0,listput(chars,v)));
+chars=Vec(chars);print("start ",#chars);
+for(i=1,#rows,p=rows[i][1];r=rows[i][2];tr=rows[i][3];pr=select(q->nfeltval(nf,aa-r,q)>0,idealprimedec(nf,p))[1];lg=bnrisprincipal(R,pr,0);chars=select(v->(Tr[(sum(j=1,#c,v[j]*lg[j])%8)+1]==tr%3&&(-1)^(sum(j=1,#c,v[j]*lg[j])%8)%3==p%3),chars);if(i<=20,print(i," count ",#chars)));
+print("total ",#rows," rows final ",chars);
+for(i=1,#chars,v=chars[i];H=mathnf(matkerint(Mat(concat(v,[-8])))[1..#c,]);con=bnrconductor(R,H);print("char ",v," H ",H," conductor ",con," p2 exponent ",idealval(nf,con[1],P2)));
