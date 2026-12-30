@@ -1,0 +1,33 @@
+  ***   Warning: new maximum stack size = 2000003072 (1907.352 Mbytes).
+  *** Vec: Warning: increasing stack size to 16000000.
+  *** Vec: Warning: increasing stack size to 32000000.
+  *** Vec: Warning: increasing stack size to 64000000.
+  *** Vec: Warning: increasing stack size to 128000000.
+tested 333300
+p=3 survivors=20825
+p=5 survivors=390
+p=7 survivors=11
+p=13 survivors=5
+p=17 survivors=5
+p=19 survivors=5
+p=23 survivors=5
+p=31 survivors=5
+p=37 survivors=5
+p=41 survivors=5
+p=43 survivors=5
+p=47 survivors=5
+p=53 survivors=5
+p=59 survivors=5
+p=61 survivors=5
+p=67 survivors=5
+p=71 survivors=5
+p=79 survivors=5
+p=83 survivors=5
+p=89 survivors=5
+p=97 survivors=5
+survivor [8, 16, 0, 0, 0, 0, 0] deg(h) 1 h Mod(16, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 2048+0i ; x - 2048
+survivor [8, 16, 0, 0, 0, 0, 1] deg(h) 2 h Mod(-52016/5444993*x^5 - 203312/5444993*x^4 + 7406560/5444993*x^3 + 9515600/5444993*x^2 - 504057136/5444993*x + 1755996464/5444993, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 512+512i ; x^2 - 1024*x + 524288
+survivor [8, 16, 0, 0, 0, 0, 2] deg(h) 1 h Mod(-16, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 0+0i ; x
+survivor [8, 16, 0, 0, 0, 0, 3] deg(h) 2 h Mod(52016/5444993*x^5 + 203312/5444993*x^4 - 7406560/5444993*x^3 - 9515600/5444993*x^2 + 504057136/5444993*x - 1755996464/5444993, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 512+-512i ; x^2 - 1024*x + 524288
+survivor [23, 1, 1, -1, -48, 2, 1] deg(h) 6 h Mod(69162/59894923*x^5 + 265305/59894923*x^4 - 922221/5444993*x^3 - 17378696/59894923*x^2 + 661707534/59894923*x - 3061251144/59894923, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 1/11+1/11i ; 121*x^2 - 22*x + 2
+primitive exact survivor

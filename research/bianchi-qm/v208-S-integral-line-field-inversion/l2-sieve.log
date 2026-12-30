@@ -1,0 +1,26 @@
+tested 2700
+p=3 survivors=170
+p=5 survivors=5
+p=7 survivors=4
+p=13 survivors=4
+p=17 survivors=4
+p=19 survivors=4
+p=23 survivors=4
+p=31 survivors=4
+p=37 survivors=4
+p=41 survivors=4
+p=43 survivors=4
+p=47 survivors=4
+p=53 survivors=4
+p=59 survivors=4
+p=61 survivors=4
+p=67 survivors=4
+p=71 survivors=4
+p=79 survivors=4
+p=83 survivors=4
+p=89 survivors=4
+p=97 survivors=4
+survivor [8, 16, 0, 0, 0, 0, 0] h Mod(16, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 2048+0i ; x - 2048
+survivor [8, 16, 0, 0, 0, 0, 1] h Mod(-52016/5444993*x^5 - 203312/5444993*x^4 + 7406560/5444993*x^3 + 9515600/5444993*x^2 - 504057136/5444993*x + 1755996464/5444993, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 512+512i ; x^2 - 1024*x + 524288
+survivor [8, 16, 0, 0, 0, 0, 2] h Mod(-16, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 0+0i ; x
+survivor [8, 16, 0, 0, 0, 0, 3] h Mod(52016/5444993*x^5 + 203312/5444993*x^4 - 7406560/5444993*x^3 - 9515600/5444993*x^2 + 504057136/5444993*x - 1755996464/5444993, x^6 - 2*x^5 - 166*x^4 + 628*x^3 + 10845*x^2 - 88538*x + 190306) Norm 16777216 j 512+-512i ; x^2 - 1024*x + 524288

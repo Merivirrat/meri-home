@@ -1,0 +1,7 @@
+default(realprecision,80);
+P=x^6-2*x^5-166*x^4+628*x^3+10845*x^2-88538*x+190306;
+B=bnfinit(P,1);Ksub=nfsubfields(B,2)[1];ii=Mod((2*Ksub[2]+polcoef(Ksub[1],1))/sqrtint(-poldisc(Ksub[1])),P);if(ii^2!=-1,error("K field"));S=concat(idealprimedec(B,2),idealprimedec(B,11));U=bnfsunit(B,S);G=concat(U[1],concat(B.fu,[B.tu[2]]));if(matrix(4,#G,i,j,idealval(B,G[j],S[i]))!=matrix(4,7,i,j,i==j),error("S valuation"));
+lg=matrix(3,#G,i,j,log(abs(nfeltembed(B,G[j])[i])));UU=lg[,5..6];A=(UU~*UU)^-1*UU~;
+V=List();C=List();for(a=0,24,for(b=1,2,s=[a,24-a,b,-b];ctr=-round(A*(lg[,1..4]*s~));listput(C,Vec(ctr));for(m=-2,2,for(n=-2,2,for(c=0,3,listput(V,concat(s,[ctr[1]+m,ctr[2]+n,c])))))));V=Vec(V);print("tested ",#V," centers ",Vec(C));
+for(q=1,2,p=[3,5][q];if(poldisc(P)%p==0,error("bad prime"));Pp=P*Mod(1,p);ip=Mod(lift(ii)*Mod(1,p),Pp);Gp=vector(#G,j,Mod(lift(G[j])*Mod(1,p),Pp));k=poldegree(lift(ip));if(k<1,error("collapsed"));W=List();for(i=1,#V,u=prod(r=1,#G,Gp[r]^V[i][r]);jj=(u+16)^3/u;bb=polcoef(lift(jj),k)/polcoef(lift(ip),k);if(poldegree(lift(jj-bb*ip))<=0,listput(W,V[i])));V=Vec(W);print("p=",p," survivors=",#V));
+n=0;for(i=1,#V,h=prod(j=1,#G,G[j]^V[i][j]);jj=(h+16)^3/h;beta=polcoef(lift(jj),poldegree(lift(ii)))/pollead(lift(ii));alpha=lift(jj-beta*ii);print("vector ",V[i]," j-degree ",poldegree(minpoly(jj))," h-degree ",poldegree(minpoly(h)));if(poldegree(alpha)<=0 && poldegree(minpoly(h))>2, n++;print("primitive exact j=",alpha,"+",beta,"i ; ",minpoly(jj));if(alpha!=1/11||abs(beta)!=1/11,error("unexpected j"))));if(n!=1,error("not unique"));print("PASS");

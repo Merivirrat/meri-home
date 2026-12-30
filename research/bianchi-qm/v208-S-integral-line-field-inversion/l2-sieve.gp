@@ -1,0 +1,5 @@
+P=x^6-2*x^5-166*x^4+628*x^3+10845*x^2-88538*x+190306;
+B=bnfinit(P,1);Ksub=nfsubfields(B,2)[1];ii=Mod((2*Ksub[2]+polcoef(Ksub[1],1))/sqrtint(-poldisc(Ksub[1])),P);if(ii^2!=-1,error("K field"));S=concat(idealprimedec(B,2),idealprimedec(B,11));U=bnfsunit(B,S);G=concat(U[1],concat(B.fu,[B.tu[2]]));if(matrix(4,#G,i,j,idealval(B,G[j],S[i]))!=matrix(4,7,i,j,i==j),error("S valuation"));
+V=List();for(a=0,24,for(k=-1,1,for(b=-1,1,for(d=-1,1,for(c=0,3,listput(V,[a,24-a,k,-k,b,d,c]))))));V=Vec(V);print("tested ",#V);
+forprime(p=3,97,if(p==11||poldisc(P)%p==0,next);Pp=P*Mod(1,p);ip=Mod(lift(ii)*Mod(1,p),Pp);iferr(Gp=vector(#G,j,Mod(lift(G[j])*Mod(1,p),Pp)),E,next);k=poldegree(lift(ip));if(k<1,next);W=List();for(i=1,#V,u=prod(r=1,#G,Gp[r]^V[i][r]);jj=(u+16)^3/u;bb=polcoef(lift(jj),k)/polcoef(lift(ip),k);if(poldegree(lift(jj-bb*ip))<=0,listput(W,V[i])));V=Vec(W);print("p=",p," survivors=",#V);if(#V==1,break));
+for(i=1,#V,h=prod(j=1,#G,G[j]^V[i][j]);jj=(h+16)^3/h;beta=polcoef(lift(jj),poldegree(lift(ii)))/pollead(lift(ii));alpha=lift(jj-beta*ii);if(poldegree(alpha)<=0,print("survivor ",V[i]," h ",h," Norm ",nfeltnorm(B,h)," j ",alpha,"+",beta,"i ; ",minpoly(jj));));
