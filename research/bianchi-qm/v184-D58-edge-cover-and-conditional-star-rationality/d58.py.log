@@ -1,0 +1,4 @@
+D58 branch, norm, quartic exactly verified
+H6 discriminant {2: 38, 3: 30, 29: 2, -1: 1}
+quartic constant -3*(65536*t**4 + 327680*t**3 + 676608*t**2 + 340928*t - 170723)
+Prym quartic 64*z**4 - 64*z**3 - 12*z**2 - 40*z - 29 I J -29808 1772928

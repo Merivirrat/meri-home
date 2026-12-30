@@ -1,0 +1,2 @@
+for(i=1,7,v=[[62,-39771,-112266],[69,-417104640,-3267914637312],[94,-12555,-520506],[51,-19685376,-33635893248],[39,-5859,-148770],[55,-5427,91854],[35,2875392,-320274432]][i];E=ellinit([0,0,0,v[2],v[3]]);print(v[1]," conductor ",ellglobalred(E)[1]," rank ",ellrank(E)," tors ",elltors(E)));
+E2=ellinit([0,-862,0,131196,-5658248]);E1=ellinit([0,-78,0,1724,-6728]);E232=ellinit([0,0,0,804816,-47869056]);for(i=1,3,E=[E2,E1,E232][i];print("D58 factor ",ellglobalred(E)[1]," ",ellrank(E)," ",elltors(E)," minimal ",ellminimalmodel(E)[1..5]));
