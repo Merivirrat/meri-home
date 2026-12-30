@@ -1,0 +1,16 @@
+default(parisizemax,4000000000);
+read("data-dual.gp");
+RP=polredabs(P,1);R=subst(RP[1],x,y);th=Mod(subst(lift(RP[2]),x,y),R);B=bnfinit(R,1);if(!bnfcertify(B)||B.no!=1,error("class group"));
+S=[2,3,5,7,31,101];PP=concat(vector(#S,k,Vec(idealprimedec(B,S[k]))));G=concat([-1],B.fu);G=concat(G,vector(#PP,k,nfbasistoalg(B,bnfisprincipal(B,PP[k],1)[2])));if(#G!=23,error("S dimension"));
+print("field ",R," disc ",B.disc," class ",B.no," S generators ",G);
+lc(pr,U,bid,z)={my(v=idealval(B,z,pr),l=ideallog(B,z/U^v,bid),cyc=bid.cyc);concat([v%2],select(x->x!=-1,vector(#cyc,i,if(cyc[i]%2==0,l[i]%2,-1))))};
+makeLC(p)={my(pr=Vec(idealprimedec(B,p)));vector(#pr,i,[pr[i],nfbasistoalg(B,bnfisprincipal(B,pr[i],1)[2]),idealstar(B,idealpow(B,pr[i],if(p==2,2*pr[i][3]+1,1)),2)])};
+lcv(L,z)=concat(vector(#L,i,lc(L[i][1],L[i][2],L[i][3],z)));
+torloc(L,h,g,prec)={my(d=poldegree(h),hh=subst(h,x,thm),gg=subst(g,x,thm),ans=List());for(i=1,#L,my(pr=L[i][1],v=idealval(B,hh,pr),w=idealval(B,gg,pr),cut=pr[3]*(prec-10));if(v>=cut,if(w>=cut,error("ambiguous"));listput(ans,lc(pr,L[i][2],L[i][3],(-1)^(d-1)*gg)),if(w<cut,error("ambiguous"));listput(ans,lc(pr,L[i][2],L[i][3],(-1)^d*hh))));concat(Vec(ans))};
+issqp(q,p)={if(q==0,return(1));my(v=valuation(q,p));if(v%2,return(0));my(u=q/p^v);if(p==2,return(lift(Mod(u,8))==1),return(kronecker(lift(Mod(u,p)),p)==1))};
+wits(p,L)={my(H=vector(#L,i,0),fac=factorpadic(F,p,1000)[,1],W=List(),inds,xs);if(#fac!=#L,error("factor count"));H=vector(#fac,i,lift(fac[i]));inds=if(p==2||p==3||p==31||p==101,[1],if(p==5,[1,2,4,5],[2]));for(k=1,#inds,my(i=inds[k],h=H[i],g=prod(j=1,#H,if(j==i,1,H[j])));listput(W,Col(torloc(L,h,g,1000))));xs=if(p==2,[-999/4,-995/32],if(p==5,[-998/5],if(p==7,[-999],[])));for(k=1,#xs,my(a=xs[k]);if(!issqp(D*subst(P,x,a),p),error("not square"));listput(W,Col(lcv(L,AA*(a-th)))));if(p==2,my(NF=nfinit(z^2+z+1),pr=idealprimedec(NF,2)[1]);forstep(k=1,3,2,my(xx=Mod(k*z/2,z^2+z+1),ff=D*subst(P,x,xx));if(!nfislocalpower(NF,pr,ff,2),error("extension not square"));listput(W,Col(lcv(L,AA^2*subst(charpoly(xx,x),x,th))))));Mod(Mat(Vec(W)),2)};
+D=-3131;AA=pollead(D*P);F=AA^8*subst(D*P,x,x/AA);thm=AA*th;
+KERN=[0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0]~;
+zgen=prod(j=1,#G,G[j]^KERN[j]);
+{forprime(p=11,199,if(p==31||p==101,next);if(AA%p==0||poldisc(F)%p==0,next);L=makeLC(p);vgen=Mod(lcv(L,zgen),2);zero=0*vgen;pts0=List();pts1=List();for(t=0,p-1,w=lift(Mod(subst(F,x,t),p));if(w==0,my(H=Vec(factorpadic(F,p,100)[,1]),h=0);for(k=1,#H,if(poldegree(H[k])==1&&lift(Mod(-polcoef(lift(H[k]),0),p))==t,h=lift(H[k]);break));if(h==0,error("factor missing",p,t));gc=prod(k=1,#H,if(lift(H[k])==h,1,lift(H[k])));v=Mod(torloc(L,h,gc,100),2),if(kronecker(w,p)!=1,next);v=Mod(lcv(L,t-thm),2));if(v==zero,listput(pts0,t));if(v==vgen,listput(pts1,t)));print([p,Vec(pts0),Vec(pts1),vgen]));};
+print("PASS");
