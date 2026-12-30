@@ -1,0 +1,8 @@
+const G=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a};const K=(x,y=0n,d=1n)=>{x=BigInt(x);y=BigInt(y);d=BigInt(d);if(!d)throw Error("zero");if(d<0n){x=-x;y=-y;d=-d}let g=G(G(x,y),d);return[x/g,y/g,d/g]};const add=(a,b)=>K(a[0]*b[2]+b[0]*a[2],a[1]*b[2]+b[1]*a[2],a[2]*b[2]),neg=a=>K(-a[0],-a[1],a[2]),sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>K(a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]+a[1]*b[1],a[2]*b[2]),inv=a=>K((a[0]+a[1])*a[2],-a[1]*a[2],a[0]*a[0]+a[0]*a[1]+a[1]*a[1]),div=(a,b)=>mul(a,inv(b)),pow=(a,n)=>Array(n).fill(a).reduce(mul,K(1));
+const z0=K(0),o=K(1),L=(...a)=>Array.from({length:3},(_,i)=>a[i]||z0),la=(a,b)=>a.map((v,i)=>add(v,b[i])),ls=(a,k)=>a.map(v=>mul(v,k)),c0=K(-7,-2),c1=K(-11,2),c2=K(-1);function lm(a,b){let c=Array.from({length:5},()=>z0);for(let i=0;i<3;i++)for(let j=0;j<3;j++)c[i+j]=add(c[i+j],mul(a[i],b[j]));for(let k=4;k>=3;k--){c[k-1]=sub(c[k-1],mul(c[k],c2));c[k-2]=sub(c[k-2],mul(c[k],c1));c[k-3]=sub(c[k-3],mul(c[k],c0))}return c.slice(0,3)}
+const u=K(-3,-2,38),e=L(K(5,-7),K(4,-2),K(-1,1)),c=K(172,144),z=ls(e,u),C=mul(c,pow(u,3)),j=div(mul(K(-27),C),mul(K(2),pow(sub(C,o),2))),D=add(add(pow(C,2),mul(K(52),C)),o),
+d=L(K(-5,16,3),K(-2,4),K(2,-4,3)),y=L(K(-13,-15,38),K(2,14,38),K(-3,17,38)),
+left=la(la(lm(z,z),ls(z,K(4))),L(o)),right=lm(d,lm(y,y));
+const eq=(a,b)=>a.toString()===b.toString();
+if(!eq(lm(lm(e,e),e),L(c))||!eq(left,right)||!eq(j,K(3,14,3))||!eq(pow(K(201,-132,38),2),D)||!eq(pow(K(13,-14,3),2),sub(o,mul(K(4),j)))||!eq(pow(K(5,14,3),2),sub(mul(K(8),j),K(27))))throw Error("exact D10 identity failure");
+console.log(JSON.stringify({u:u.map(String),C:C.map(String),j:j.map(String),D:D.map(String),y:y.map(k=>k.map(String))},null,2));
