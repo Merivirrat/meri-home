@@ -1,0 +1,2 @@
+r mod 2^18 127355 coverage 131072 of 131072 max precision 5 leaves Counter({'smooth double': 8, 'empty': 8})
+[(1, 5, 'smooth double'), (3, 5, 'empty'), (5, 5, 'smooth double'), (7, 5, 'empty'), (9, 5, 'smooth double'), (11, 5, 'empty'), (13, 5, 'smooth double'), (15, 5, 'empty'), (17, 5, 'smooth double'), (19, 5, 'empty'), (21, 5, 'smooth double'), (23, 5, 'empty'), (25, 5, 'smooth double'), (27, 5, 'empty'), (29, 5, 'smooth double'), (31, 5, 'empty')]

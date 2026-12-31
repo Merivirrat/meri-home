@@ -1,0 +1,2 @@
+Ds=[3*h^2+3*h,-13*h^2+9*h-30,h^2+3];Pis=[h-1,h^2+h+1];Idx=[[0,2],[0,0],[0,2]];if(elladd(Em,PV[1],PV[2])!=PV[3],error("addition"));
+{for(i=1,3,if(idealhnf(F,Ds[i])!=idealinv(F,idealadd(F,1,PV[i][1]))||vector(2,j,index2v(PV[i],pr2[j]))!=Idx[i],error("global input")));for(i=1,2,if(idealhnf(F,Pis[i])!=idealhnf(F,pr2[i]),error("uniformizer")));if(F.fu!=[h^2-2]||vector(4,i,#idealprimedec(F,[2,3,7,31][i]))!=[2,1,1,1]||elllocalred(Em,2)[2]!=8||elllocalred(Em,2)[4]!=4||ellap(Em,5)!=-3,error("field/reduction"));print("PASS exact ideal, component, split, unit and reduction inputs");}

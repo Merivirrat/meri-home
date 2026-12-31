@@ -1,0 +1,21 @@
+p=5;N=22;Em=ellminimalmodel(E,&tr);PM=apply(U->ellchangepoint(apply(a->polcoef(a,0,x),U),tr),PP);PV=[PM[1],PM[2],elladd(Em,PM[1],PM[2])];M=27;ww=Mod(t,t^2+t+1);hh0=polrootspadic(y^3-3,5,N)[1];HH=[hh0,hh0*ww,hh0*ww^2];
+cor(a)=if(type(a)=="t_POLMOD",lift(a),a);
+embed(a,i)=subst(lift(a),y,HH[i]);
+vv(a)=vecmin(apply(b->valuation(b,5),Vec(cor(a))));
+lu(u)={my(x=u^24-1);if(vv(x)<1,error("nonunit",x));return(sum(j=1,N+8,(-1)^(j+1)*x^j/j)/24);};
+wts=apply(bb->lu(bb),vector(3,i,embed(eps,i)));wt=vector(3,i,(wts[i%3+1]-wts[(i+1)%3+1])/(5*(ww-ww^2)));
+LC(v)=sum(i=1,3,wt[i]*v[i]);
+LCu(v)=LC(apply(lu,v));
+LCf(a)=LCu(vector(3,i,embed(a,i)));
+unitpart(a)=polcoef(cor(a),0,t);
+ord=a->vv(a);
+b2=Em.b2;
+OMMA=deriv(ellformallog(Em,42,'x));FX=ellformalpoint(Em,42,'x)[1];ZZETA=1/x-Em.a1/2-intformal(OMMA*(FX+b2/12)-1/x^2);ss=intformal(OMMA*ZZETA-1/x);if(valuation(ss,x)<1,error("formal sigma normalisation"));LG=ellformallog(Em,35,'x);
+divpols=vector(30,i,elldivpol(Em,i,'x));
+dp(i,px,ps)=subst(divpols[i],x,px)/if(i%2,1,ps);
+padloc(P)={my(px=P[1],py=P[2],ps=2*py+Em.a1*px+Em.a3,a=dp(M-2,px,ps),b=dp(M-1,px,ps),c=dp(M,px,ps),d=dp(M+1,px,ps),e=dp(M+2,px,ps),fx=px*c^2-b*d,gy=(e*b^2-a*d^2)/ps-Em.a1*fx*c-Em.a3*c^3,uf=-2*fx/gy,tt=c*uf,ls=subst(truncate(ss),x,tt),logpt=subst(truncate(LG),x,tt)/M);if(vv(tt)<1,error("nonformal"));[uf,ls,logpt]};
+pr2=idealprimedec(F,2);pi2=vector(2,i,nfbasistoalg(F,bnfisprincipal(F,pr2[i],1)[2]));
+index2v(P,v)={my(Q=P,x0=P[1],y0=P[2]);if(idealval(F,x0,v)<0||idealval(F,x0-1,v)<1||idealval(F,y0,v)<1,return(0));Q=elladd(Em,P,P);if(#Q==1,return(2));if(idealval(F,Q[1],v)<0||idealval(F,Q[1]-1,v)<1||idealval(F,Q[2],v)<1,return(2));return(1);};
+den(P)=nfbasistoalg(F,bnfisprincipal(F,idealinv(F,idealadd(F,1,P[1])),1)[2]);
+glob(P)={my(rr=vector(3,i,padloc(apply(a->embed(a,i),P))),bb=den(P),v=vector(3,i,rr[i][1]^2/embed(bb,i)^M^2),cor2=sum(j=1,2,my(idx=index2v(P,pr2[j]));idx*(4-idx)*LCf(pi2[j])/4),ht=(LCu(v)+2*LC(vector(3,i,rr[i][2])))/M^2+cor2);[ht,vector(3,i,rr[i][3]),vector(2,j,index2v(P,pr2[j]))]};
+{GV=apply(glob,PV);for(i=1,3,print("height & logs ",i," ",unitpart(GV[i][1])," log vals ",apply(vv,GV[i][2])," bad2 ",GV[i][3]));}
