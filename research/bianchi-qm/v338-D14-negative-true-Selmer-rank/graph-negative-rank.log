@@ -1,0 +1,11 @@
+unconditional class group order divides six
+S class [1, [], []]
+unramified Q(i) character nontrivial at 7; S-class group odd
+full 13-dimensional group of S-squareclasses
+local orbit/split [2, [[2, 1], [4, 0]]]
+local orbit/split [5, [[1, 0], [5, 0]]]
+after jpi dim 7
+after 5 dimension six
+at 2, known Kummer image has full dimension 5
+global compatible dimension 3; genuine Sel2 <=3, rank <=2
+PASS

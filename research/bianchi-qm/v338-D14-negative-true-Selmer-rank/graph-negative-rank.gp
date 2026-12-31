@@ -1,0 +1,27 @@
+ck(t,s)=if(!t,error(s));
+G(X,Y,Z)=-72*X^3*Z+54*X^2*Y^2+180*X^2*Y*Z+294*X^2*Z^2-171*X*Y^2*Z-441*X*Y*Z^2-343*X*Z^3+9*Y^3*Z+147*Y^2*Z^2+343*Y*Z^3;
+L=x^6-2*x^5+5*x^4+45*x^2+34*x+57;
+F=G(x,1,a*x+b);c=vector(5,i,polcoef(F,i-1,x));r=4*c[5]*c[3]-c[4]^2;u=8*c[5]^2*c[2]-c[4]*r;v=64*c[5]^3*c[1]-r^2;ff=factor(polresultant(u,v,b));i=select(j->poldegree(ff[j,1],a)==12,[1..matsize(ff)[1]])[1];pr=polredbest(subst(ff[i,1],a,y),1);K=pr[1];A=pr[2];bbg=gcd(subst(subst(u,b,x),a,A),subst(subst(v,b,x),a,A));B=-polcoef(bbg,0,x)/polcoef(bbg,1,x);
+T=bnfinit(K,1);ck(T.cyc==[6]&&bnfcertify(T,1)==1,"unconditional class-number divisor six");print("unconditional class group order divides six");
+pp=concat(vector(3,j,idealprimedec(T,[2,5,7][j])));ssu=bnfsunit(T,pp);print("S class ",ssu[5]);ck(ssu[5][1]==1,"S class 1");ck(T.sign==[0,6]&&#pp==7,"S-unit rank");ck(!#nfroots(T,x^2+1)&&idealnorm(T,rnfdisc(T,x^2+1)[1])==1,"unramified quadratic");P7=idealprimedec(T,7);ck(!nfislocalpower(T,P7[1],-1,2),"inert prime of norm 7");print("unramified Q(i) character nontrivial at 7; S-class group odd");
+S=concat(concat([T.tu[2]],T.fu),ssu[1]);S=apply(v->Mod(v,K),S);n=#S;ck(n==13,"unit count");for(i=1,n,fac=idealfactor(T,S[i]);for(j=1,matsize(fac)[1],ck(setsearch([2,5,7],fac[j,1].p),"each generator S-supported")));
+co=[];forprime(p=11,400,ppn=idealprimedec(T,p);for(k=1,#ppn,if(ppn[k].f>2,next);co=concat(co,[vector(n,j,!issquare(nfmodpr(T,S[j],ppn[k])))])));ck(matrank(Mod(1,2)*matconcat(Col(co)))==13,"unconditional unit independence");print("full 13-dimensional group of S-squareclasses");
+TT=nfinit(subst(L,x,y));forvec(w=[[1,2]],p=[2,5][w[1]];pT=idealprimedec(TT,p);ls=vecsort(vector(#pT,j,[pT[j].e*pT[j].f,nfislocalpower(TT,pT[j],7,2)]));ck(ls==if(p==2,[[2,1],[4,0]],[[1,0],[5,0]]),"D splitting in local cubic-line factors");print("local orbit/split ",[p,ls]));
+aut=nfgaloisconj(K);sg=Mod(if(aut[1]==y,aut[2],aut[1]),K);sq7=nfroots(T,x^2-7)[1];th=nfroots(T,L)[1];S0=vector(12,i,th^((i-1)%6)*sq7^((i-1)\6));basis=matrix(12,12,i,j,polcoef(lift(S0[j]),i-1,y));binv=basis^-1;
+ck((subst(lift(sq7),y,sg)==-sq7 && subst(lift(th),y,sg)==th),"chosen involution and K-basis");
+caut(v)=subst(lift(v),y,sg);
+nd(v)={my(cs=binv*vector(12,i,polcoef(lift(v),i-1,y))~,q=Polrev(vector(6,i,cs[i]+sq7*cs[6+i]),x));polresultant(L,q,x);};
+jpi(v)=v*caut(v)*nd(v);
+R=apply(v->jpi(v),S);rows=List();forprime(p=11,400,pr=idealprimedec(T,p);for(k=1,#pr,if(pr[k].f>2,next);r=vector(n,j,!nfislocalpower(T,pr[k],R[j],2));listput(rows,r)));
+M=Mod(1,2)*matconcat(Col(Vec(rows)));Z=lift(matker(M));d=matsize(Z)[2];ck(d==7,"projected norm kernel bound");print("after jpi dim ",d);H=vector(d,j,prod(i=1,n,S[i]^Z[i,j]));for(i=1,d,ck(#nfroots(T,x^2-jpi(H[i]))>0,"exact norm square"));
+ck(#nfroots(T,x^2-jpi(-4*A/3))&&#nfroots(T,x^2-jpi(B/6)),"known mixed-bitangent evaluations");
+localSq(pp,q)={my(a0=idealval(T,q,pp),uu);if(a0%2,return(0));uu=q/nfbasistoalg(T,pp.gen[2])^a0;if(pp.p==2,nfislocalpower(T,pp,uu,2),issquare(nfmodpr(T,uu,pp)));};
+locsq(q,p)=vecmin(vector(#idealprimedec(T,p),i,localSq(idealprimedec(T,p)[i],q)));
+prs(p)=idealprimedec(T,p);
+sigpp(q,i)={my(v0=idealval(T,q,LP[i]),c=Sstars[i].cyc,ls=ideallog(T,q/Lun[i]^v0,Sstars[i]));concat([v0%2],vector(#c,j,if(c[j]%2,0,ls[j]%2)));};
+sigg(q)=Mod(1,2)*concat(vector(#LP,j,sigpp(q,j)))~;
+
+prep(p)={LP=prs(p);Sstars=vector(#LP,i,idealstar(T,idealpow(T,LP[i],1+2*LP[i].e*valuation(2,p)),2));Lun=vector(#LP,i,nfbasistoalg(T,LP[i].gen[2]));};
+prep(5);v5=sigg(-4*A/3);if(v5==0,v5=sigg(B/6));ck(v5!=0,"known local 5 generator");W5=Mod(1,2)*matid(#v5);Q5=matker(matconcat([v5])~)~;X5=matker(Q5*matconcat(apply(sigg,H)));ck(matsize(X5)[2]==6,"5 upper");print("after 5 dimension six");
+qpt(aa,bb,zz)={my(g0=G(aa,bb,x),vv=valuation(subst(g0,x,zz),2),vd=valuation(subst(deriv(g0),x,zz),2),b0=zz-A*aa-B*bb,er);ck(vv>2*vd,"Hensel bound");er=if(vv==+oo,1000,vv-vd);ck(er-valuation(zz,2)>2 && vecmin(vector(#LP,j,er*LP[j].e-idealval(T,b0,LP[j])-2*LP[j].e))>0,"squareclass stable at actual 2-adic point");b0/zz;};
+prep(2);loc2=[-4*A/3,B/6,qpt(-13,4,32650334734),qpt(-11,1,2804258287),qpt(-1,0,28501480332)];Lm=matconcat(apply(sigg,loc2));ck(matrank(Lm)==5,"local Kummer injective, image found");print("at 2, known Kummer image has full dimension 5");Q2=matker(Lm~)~;X2=matker(Q2*matconcat(apply(sigg,H))*X5);ck(matsize(X2)[2]==3,"simultaneous upper");print("global compatible dimension ",matsize(X2)[2],"; genuine Sel2 <=3, rank <=2");print("PASS");
