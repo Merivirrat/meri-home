@@ -1,0 +1,4 @@
+read("torus.gp");
+K=nfinit(z^2-z+8);N=[1010,315;0,5];L=idealprimedec(K,101);loss=List();for(i=1,#L,if(!idealval(K,N,L[i]),listput(loss,(-idealhnf(K,L[i])[1,2])%101)));if(#loss!=1,error("expected 1 good place"));gg=select(w->idealval(BH,asub-loss[1],w)>0,Vec(idealprimedec(BH,101)));bt=4/25*Mod(y,T.pol)^5-2/5*Mod(y,T.pol)^4+9/25*Mod(y,T.pol)^3+11/25*Mod(y,T.pol)^2+103/25*Mod(y,T.pol)+17/5;ggT=select(w->idealval(T,bt-loss[1],w)>0,Vec(idealprimedec(T,101)));
+V=matrix(#gg,10,i,j,idealval(BH,unitgens[j],gg[i]));ker0=matkerint(V);print(["good conjugate v|101",loss[1],"H and T primes removed",#gg,#ggT,"remaining rank from old lattice",matsize(ker0)[2],"matrix",V]);
+print(["H",vector(#idealprimedec(BH,101),i,my(w=idealprimedec(BH,101)[i]);[w.e,w.f,nfmodpr(BH,asub,w),liftint(nfmodpr(BH,asub,w))])]);print(["T",vector(#idealprimedec(T,101),i,my(w=idealprimedec(T,101)[i]);[w.e,w.f,nfmodpr(T,bt,w),liftint(nfmodpr(T,bt,w))])]);

@@ -1,0 +1,13 @@
+relative exponent bounding box 4; split primes 4; 293 first
+VECTOR 0 -2 -2 -1 0 1 0 1 0 0 1
+VECTOR 1 1 0 -1 0 1 0 0 -1 0 0
+VECTOR -1 -1 0 0 0 0 0 0 0 0 0
+VECTOR -1 -1 0 0 0 1 0 0 0 0 1
+VECTOR 0 0 0 0 0 0 0 0 0 0 0
+VECTOR -1 1 0 0 0 1 0 0 0 0 1
+VECTOR 0 0 1 0 0 0 0 0 0 0 0
+VECTOR 1 -1 -1 -2 1 0 0 1 -1 0 1
+VECTOR -2 -1 -2 -1 1 1 0 0 0 0 0
+VECTOR -1 -1 -1 -1 1 1 0 1 0 0 1
+VECTOR -1 -1 0 -1 1 0 0 0 -1 0 1
+RESULT 80678 11 11 11 of 6973568802 exponent/sign vectors.

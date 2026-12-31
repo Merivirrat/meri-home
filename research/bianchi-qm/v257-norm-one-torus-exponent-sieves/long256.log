@@ -1,0 +1,12 @@
+primitive bounding box H=256 W=256; bad rational primes 2,5,101
+CAND infinity
+CAND -57 13 16
+CAND 103 13 16
+CAND 119 29 16
+CAND 83 33 16
+CAND 63 53 16
+CAND 223 53 16
+CAND -137 93 16
+CAND -171 199 48
+CAND -199 211 112
+RESULT finite primitive triples=56016561 finite smooth=9
