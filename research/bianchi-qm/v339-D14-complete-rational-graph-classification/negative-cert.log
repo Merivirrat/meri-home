@@ -1,0 +1,7 @@
+moved (1, 0, 0) (1, 3, 0)
+moved (0, 1, 0) (3, 1, 0)
+moved (0, 0, 1) (3, 3, 1)
+direction 1 (2, 2, 0)
+direction 2 (2, 2, 2)
+Q-P (0, 0, 1)
+R5 mod9 no rational lift (0, 2, 2) (1, 1, 1) PASS
