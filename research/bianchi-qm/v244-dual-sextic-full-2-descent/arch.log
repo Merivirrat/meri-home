@@ -1,0 +1,7 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+v(T) at each prime[4, 7]
+[[6, 1], [6, 1], [36, 1], [36, 1]]
+x^6 - 2*x^5 - 11*x^4 + 44*x^3 - 501*x^2 + 818*x - 249
+x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+setup [1, [4, 1], [6, 6], 4, [4]]
+ALL REAL LOCAL IMAGES CONFIRMED 3

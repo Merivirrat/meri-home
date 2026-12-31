@@ -1,0 +1,21 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+v(T) at each prime[4, 7]
+[[6, 1], [6, 1], [36, 1], [36, 1]]
+x^6 - 2*x^5 - 11*x^4 + 44*x^3 - 501*x^2 + 818*x - 249
+x^6 - 2*x^5 + x^4 + 7*x^3 + 24*x^2 + 31*x + 20
+setup [1, [4, 1], [6, 6], 4, [4]]
+["place partition PASS", 1, 2, 2, 4]
+["place partition PASS", 1, 3, 3, 4]
+["place partition PASS", 1, 5, 3, 9]
+["place partition PASS", 1, 7, 4, 6]
+["place partition PASS", 1, 31, 3, 4]
+["place partition PASS", 1, 101, 1, 3]
+["relative discriminant support", 1, [5, 3; 101, 3]]
+setup [2, [0, 3], [0, 9], 6, [6]]
+["place partition PASS", 2, 2, 3, 4]
+["place partition PASS", 2, 3, 1, 3]
+["place partition PASS", 2, 5, 5, 12]
+["place partition PASS", 2, 7, 2, 6]
+["place partition PASS", 2, 31, 1, 3]
+["place partition PASS", 2, 101, 3, 4]
+["relative discriminant support", 2, Mat([31, 3])]
