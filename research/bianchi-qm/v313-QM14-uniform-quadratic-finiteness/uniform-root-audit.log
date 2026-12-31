@@ -1,0 +1,6 @@
+graph fixed/genus 16 15
+graph fixed/genus 10 21
+product genus 5 6
+product genus 6 7
+product genus 10 31
+local congruences and density PASS
