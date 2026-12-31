@@ -1,0 +1,4 @@
+factor cusp start
+cusp factor degrees [2, 5, 5]
+ratio D or inverse? 0 1 exact root verified
+POSTHOC D3 CUSP CONTROL PASS

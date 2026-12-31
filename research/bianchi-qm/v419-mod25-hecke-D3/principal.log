@@ -1,0 +1,22 @@
+progress 2 1
+progress 3 1
+progress 101 37
+progress 103 41
+progress 401 101
+progress 503 113
+progress 601 141
+progress 701 161
+progress 1103 205
+progress 1201 217
+progress 1301 225
+progress 1303 225
+progress 1601 263
+progress 1801 315
+progress 1901 325
+progress 2003 331
+progress 2203 345
+progress 2503 373
+progress 2801 403
+progress 2803 403
+progress 2903 413
+PASS 415 exact principal ideals
