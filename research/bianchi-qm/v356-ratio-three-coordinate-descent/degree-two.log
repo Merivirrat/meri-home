@@ -1,0 +1,14 @@
+local p/e/f=[2, 1, 1] basis [[], [55296, Mod(-1211*y^2 - 891*y + 3804, y^3 - 3), Mod(-11*y^2 + 167*y - 218, y^3 - 3)]] survivors [8, 16]
+local p/e/f=[2, 1, 2] basis [[], [55296, Mod(-2*y^2 + 6*y - 6, y^3 - 3), Mod(4113*y^2 + 5931*y + 8553, y^3 - 3), Mod(8*y^2 - 8*y + 8, y^3 - 3)]] survivors [2, 16]
+local p/e/f=[3, 3, 1] basis [[-135], [55296]] survivors [2, 8]
+local p/e/f=[5, 1, 1] basis [[-135, Mod(7*y^2 - 10*y, y^3 - 3)], []] survivors [2, 4]
+local p/e/f=[5, 1, 2] basis [[-135, Mod(-18*y^2 - y - 47, y^3 - 3)], []] survivors [2, 4]
+final [Mod(1, y^3 - 3), Mod(-5*y, y^3 - 3)] [Mod(1, y^3 - 3), Mod(-y^2 + y + 1, y^3 - 3), Mod(-2*y^2 + 5*y - 3, y^3 - 3), Mod(2*y, y^3 - 3)] rank <= 1
+local p/e/f=[2, 1, 1] basis [[], [13824, Mod(279*y^2 + 476*y - 1267, y^3 - 3), Mod(-7*y - 7, y^3 - 3)]] survivors [8, 16]
+local p/e/f=[2, 1, 2] basis [[], [13824, Mod(-7172*y^2 - 10348*y - 14916, y^3 - 3), Mod(1063*y^2 + 1533*y + 2207, y^3 - 3), Mod(-8008*y^2 - 11544*y - 16648, y^3 - 3)]] survivors [2, 16]
+local p/e/f=[3, 3, 1] basis [[-3375], [13824]] survivors [2, 8]
+local p/e/f=[5, 1, 1] basis [[-3375, Mod(4*y + 4, y^3 - 3)], []] survivors [2, 4]
+local p/e/f=[5, 1, 2] basis [[-3375, Mod(-4*y^2 + 12*y + 4, y^3 - 3)], []] survivors [2, 4]
+final [Mod(1, y^3 - 3), Mod(-5*y, y^3 - 3)] [Mod(1, y^3 - 3), Mod(-y^2 + y + 1, y^3 - 3), Mod(-2*y^2 + 5*y - 3, y^3 - 3), Mod(2*y, y^3 - 3)] rank <= 1
+H rank 1 witness mapped to E(F): [Mod(14579/363*y^2 + 23158/363*y + 10305/121, y^3 - 3), Mod(247843/1331*y^2 + 393686/1331*y + 2078573/3993, y^3 - 3)] torsion [2, [2], [[0, 0]]]
+PASS rank 1

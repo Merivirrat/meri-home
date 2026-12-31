@@ -1,0 +1,11 @@
+F=bnfinit(y^3-3,1);r=Mod(y,F.pol);if(!bnfcertify(F)||F.no!=1,error("field"));
+lsq(pr,c)={c=c*denominator(lift(c))^2;if(pr.p==2,return(nfislocalpower(F,pr,c,2)));my(z=idealval(F,c,pr));if(z%2,return(0));my(pi=nfbasistoalg(F,bnfisprincipal(F,pr)[2]),d=c/pi^z);issquare(nfmodpr(F,d,pr))};
+ms(pr,x,L)={if(x==0,error("zero"));forvec(v=vector(#L,i,[0,1]),my(c=x/prod(i=1,#L,L[i]^v[i]));if(iferr(lsq(pr,c),EE,print("PARI error input ",pr," ",c," ",type(c));error(EE)),return(1)));0};
+gglobal(b)={my(P=Vec(idealfactor(F,b)[,1]),V=concat([-1],concat(F.fu,vector(#P,i,nfbasistoalg(F,bnfisprincipal(F,P[i])[2])))));[V,vector(2^#V,i,prod(j=1,#V,V[j]^bittest(i-1,j-1)))]};
+both(pr,a,b)={my(aa=-2*a,bb=a^2-4*b,LS=[List(),List()],as=[a,aa],bs=[b,bb],pi=nfbasistoalg(F,bnfisprincipal(F,pr)[2]),dim=2+if(pr.p==2,pr.e*pr.f,0));for(i=1,2,if(!ms(pr,bs[i],Vec(LS[i])),listput(LS[i],bs[i])));for(z=1,2000,if(#LS[1]+#LS[2]==dim,return(apply(Vec,LS)));my(u=random(21)-10+(random(21)-10)*r+(random(21)-10)*r^2);if(u==0,next);u*=pi^(random(13)-5);for(i=1,2,my(Y=u*(u^2+as[i]*u+bs[i]));if(!Y,next);if(!ms(pr,u,Vec(LS[i]))&&lsq(pr,Y),listput(LS[i],u))));error("local coverage",pr,Vec(LS))};
+setrand(20261231);
+run(a,b)={my(aa=-2*a,bb=a^2-4*b,G=gglobal(b),H=gglobal(bb),V=G[2],W=H[2],S=Vec(idealfactor(F,2*b*bb)[,1]));W=select(u->nfeltembed(F,u,1)>0,W);for(i=1,#S,my(pr=S[i],ls=both(pr,a,b));V=select(u->ms(pr,u,ls[1]),V);W=select(u->ms(pr,u,ls[2]),W);print("local p/e/f=", [pr.p,pr.e,pr.f]," basis ",ls," survivors ",[#V,#W]));print("final ",V," ",W," rank <= ",valuation(#V*#W,2)-2);};
+run(-234,-135);run(-18,-3375);
+E0=ellinit([0,-234,0,-135,0],F);s=Mod(x,x^2+3);
+ptH(t)={my(z=-1+t,X=z/r,V=17*(1+z)/3,u=X+1/X-2,v=V*(X-1)/X^2);if((3*V)^2!=-27*z^6+138*z^3-243,error("H point"));[-8/u-3,-8*v/u^2]};
+p=ptH(s);q=ptH(-s);J=apply(c->polcoef(lift(c),0,x),elladd(E0,p,q));if(J[2]^2!=J[1]*(J[1]^2-234*J[1]-135)||J[2]==0||elltors(E0)[1]!=2,error("rank lower"));print("H rank 1 witness mapped to E(F): ",J," torsion ",elltors(E0));print("PASS rank 1");
