@@ -1,0 +1,7 @@
+original degree-eight quotient has F-point; parameter has degree 8 over Q
+non-torsion quartic F0-points in both +/- parts, independent over F
+discriminant norm = 2^128*3^24, D integral with unit norm
+["wild direct quotient cubes, canonical lambda=-1/f", 2, 1]
+["wild direct quotient cubes, canonical lambda=-1/f", 3, 1]
+["all Nq<500 except 2,3", [96, 3, 1], "max enumerated t index", 23]
+for q>=500, (q-35)^2-400q strictly increasing positive, Hasse-Weil >36 cusps

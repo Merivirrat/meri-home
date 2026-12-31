@@ -1,0 +1,11 @@
+read("point-direct.gp");
+K=nfinit(z^2-z+11);az=Mod(z,K.pol);F=bnfinit(p,1);
+disc0=poldisc(f);nd=norm(disc0);print(["cusp discriminant rational norm",nd,factor(abs(nd))]);
+for(i=1,matsize(factor(abs(nd)))[1],if(!setsearch([2,3],factor(abs(nd))[i,1]),error("bad cusp prime")));
+if(matsize(idealfactor(F,D))[1],error("D not a unit"));print("D unit; cusp quartic discriminant supported at 2,3");
+for(j=1,2,my(rp=[2,3][j],tf=if(rp==2,0,12*a),lf=if(rp==2,a,108*a+36),pr=Vec(idealprimedec(F,rp)),v=lf*D*(tf-th));if(!subst(f,x,tf),error("cuspidal bad witness"));my(tests=apply(q->nfislocalpower(F,q,v,3),pr));if(!vecprod(tests),error("failed bad locality"));print(["wild local",rp,tests]));
+cvK(i,P)=if(P.f==1,i,i%P.p+(i\P.p)*az);
+cvF(i,P)=if(P.f==1,i,i%P.p+(i\P.p)*a);
+localgood(P,qK)={my(rp=P.p,ps=Vec(idealprimedec(F,rp)),side=if(P.f==1,select(i->i==nfmodpr(K,az,P),[0..rp-1])[1],0),qs=if(P.f==1,select(q->nfmodpr(F,a,q)==side,ps),ps));if(sum(i=1,#qs,qs[i].f/P.f)!=4,error("bad residue degree sum",P));for(j=1,#qs,if(idealval(F,D,qs[j])||idealval(F,disc0,qs[j])||idealval(F,th,qs[j])<0,error("bad reduction",P,qs[j])));my(lams=[1]);if(qK%3==1,my(lam=0);for(j=1,qK-1,if(!ispower(nfmodpr(K,cvK(j,P),P),3),lam=cvF(j,P);break));if(!lam,error("cannot find noncube"));lams=[1,lam,lam^2]);my(ths=apply(q->nfmodpr(F,th,q),qs),Ds=apply(q->nfmodpr(F,D,q),qs));for(t=0,qK,my(tf=if(t==qK,0,cvF(t,P)),tK=if(t==qK,0,cvK(t,P)),fx=if(t==qK,1,tK^4-(18*az+84)*tK^2-(144*az+344)*tK-279*az-291));if(!nfmodpr(K,fx,P),next);my(vals=vector(#qs,i,Ds[i]*if(t==qK,1,nfmodpr(F,tf,qs[i])-ths[i])));if(!vecprod(apply(v->v!=0,vals)),error("f mismatch",P,t));for(j=1,#lams,my(ok=1);for(k=1,#qs,if(!ispower(vals[k]*nfmodpr(F,lams[j],qs[k]),3),ok=0;break));if(ok,return([t,j,side]))));error("no good local witness",P)};
+nall=0;nsplit=0;ninert=0;nram=0;forprime(rp=5,499,for(j=1,#idealprimedec(K,rp),my(P=idealprimedec(K,rp)[j],qK=rp^P.f);if(qK>499,next);my(z=localgood(P,qK));print(["good local witness",rp,P.f,P.e,z]);nall++;if(P.f==2,ninert++,if(P.e==2,nram++,nsplit++))));
+print(["finite Hasse-Weil cutoff check",nall,nsplit,ninert,nram]);if(500+1-20*sqrt(500)<=36,error("bad bound"));print("All q>=500 have >36 smooth F_q points by Hasse-Weil, so have noncuspidal lift");
