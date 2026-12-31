@@ -1,0 +1,241 @@
+=== scan--1_-1.log ===
+initial 4 265720 u2 -1 -1
+7 5 -1 tested 251663 reject 233027 pass 18636 singular-skip 14057 remain 32693 distinct 343
+7 3 -1 tested 31076 reject 27292 pass 3784 singular-skip 1617 remain 5401 distinct 343
+19 14 2 tested 4522 reject 4452 pass 70 singular-skip 879 remain 949 distinct 2676
+19 6 -4 tested 804 reject 756 pass 48 singular-skip 145 remain 193 distinct 847
+41 29 -6 tested 182 reject 180 pass 2 singular-skip 11 remain 13 distinct 193
+41 13 6 tested 10 reject 9 pass 1 singular-skip 3 remain 4 distinct 13
+47 26 -6 tested 4 reject 4 pass 0 singular-skip 0 remain 0 distinct 4
+=== scan--1_-2.log ===
+initial 4 265720 u2 -1 -2
+7 5 -1 tested 252779 reject 209171 pass 43608 singular-skip 12941 remain 56549 distinct 343
+7 3 -1 tested 53716 reject 42896 pass 10820 singular-skip 2833 remain 13653 distinct 343
+19 14 2 tested 11431 reject 11243 pass 188 singular-skip 2222 remain 2410 distinct 4118
+19 6 -4 tested 1985 reject 1848 pass 137 singular-skip 425 remain 562 distinct 1937
+41 29 -6 tested 522 reject 504 pass 18 singular-skip 40 remain 58 distinct 557
+41 13 6 tested 38 reject 33 pass 5 singular-skip 20 remain 25 distinct 58
+47 26 -6 tested 23 reject 23 pass 0 singular-skip 2 remain 2 distinct 25
+47 22 9 tested 2 reject 2 pass 0 singular-skip 0 remain 0 distinct 2
+=== scan--1_0.log ===
+initial 4 265720 u2 -1 0
+7 5 -1 tested 251663 reject 200439 pass 51224 singular-skip 14057 remain 65281 distinct 343
+7 3 -1 tested 61473 reject 54323 pass 7150 singular-skip 3808 remain 10958 distinct 343
+19 14 2 tested 9117 reject 8852 pass 265 singular-skip 1841 remain 2106 distinct 3843
+19 6 -4 tested 1754 reject 1659 pass 95 singular-skip 352 remain 447 distinct 1742
+41 29 -6 tested 407 reject 397 pass 10 singular-skip 40 remain 50 distinct 446
+41 13 6 tested 38 reject 35 pass 3 singular-skip 12 remain 15 distinct 50
+47 26 -6 tested 15 reject 15 pass 0 singular-skip 0 remain 0 distinct 15
+=== scan--1_1.log ===
+initial 4 265720 u2 -1 1
+7 5 -1 tested 252779 reject 210171 pass 42608 singular-skip 12941 remain 55549 distinct 343
+7 3 -1 tested 53143 reject 49541 pass 3602 singular-skip 2406 remain 6008 distinct 343
+19 14 2 tested 5041 reject 4939 pass 102 singular-skip 967 remain 1069 distinct 2941
+19 6 -4 tested 875 reject 819 pass 56 singular-skip 194 remain 250 distinct 958
+41 29 -6 tested 237 reject 236 pass 1 singular-skip 13 remain 14 distinct 250
+41 13 6 tested 12 reject 12 pass 0 singular-skip 2 remain 2 distinct 14
+47 26 -6 tested 2 reject 2 pass 0 singular-skip 0 remain 0 distinct 2
+=== scan--1_2.log ===
+initial 4 265720 u2 -1 2
+7 5 -1 tested 251939 reject 223203 pass 28736 singular-skip 13781 remain 42517 distinct 343
+7 3 -1 tested 40733 reject 33793 pass 6940 singular-skip 1784 remain 8724 distinct 343
+19 14 2 tested 7268 reject 7093 pass 175 singular-skip 1456 remain 1631 distinct 3118
+19 6 -4 tested 1361 reject 1287 pass 74 singular-skip 270 remain 344 distinct 1430
+41 29 -6 tested 308 reject 301 pass 7 singular-skip 36 remain 43 distinct 344
+41 13 6 tested 32 reject 27 pass 5 singular-skip 11 remain 16 distinct 43
+47 26 -6 tested 16 reject 15 pass 1 singular-skip 0 remain 1 distinct 16
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan--2_-1.log ===
+initial 4 265720 u2 -2 -1
+7 5 -1 tested 252779 reject 223285 pass 29494 singular-skip 12941 remain 42435 distinct 343
+7 3 -1 tested 40622 reject 37727 pass 2895 singular-skip 1813 remain 4708 distinct 343
+19 14 2 tested 3935 reject 3830 pass 105 singular-skip 773 remain 878 distinct 2445
+19 6 -4 tested 747 reject 715 pass 32 singular-skip 131 remain 163 distinct 782
+41 29 -6 tested 151 reject 145 pass 6 singular-skip 12 remain 18 distinct 160
+41 13 6 tested 10 reject 8 pass 2 singular-skip 8 remain 10 distinct 18
+47 26 -6 tested 9 reject 9 pass 0 singular-skip 1 remain 1 distinct 10
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan--2_-2.log ===
+initial 4 265720 u2 -2 -2
+7 5 -1 tested 251939 reject 223203 pass 28736 singular-skip 13781 remain 42517 distinct 343
+7 3 -1 tested 40226 reject 35776 pass 4450 singular-skip 2291 remain 6741 distinct 343
+19 14 2 tested 5591 reject 5446 pass 145 singular-skip 1150 remain 1295 distinct 2758
+19 6 -4 tested 1082 reject 1019 pass 63 singular-skip 213 remain 276 distinct 1154
+41 29 -6 tested 254 reject 250 pass 4 singular-skip 22 remain 26 distinct 275
+41 13 6 tested 16 reject 16 pass 0 singular-skip 10 remain 10 distinct 26
+47 26 -6 tested 9 reject 9 pass 0 singular-skip 1 remain 1 distinct 10
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan--2_0.log ===
+initial 4 265720 u2 -2 0
+7 5 -1 tested 251807 reject 222036 pass 29771 singular-skip 13913 remain 43684 distinct 343
+7 3 -1 tested 41592 reject 34417 pass 7175 singular-skip 2092 remain 9267 distinct 343
+19 14 2 tested 7760 reject 7564 pass 196 singular-skip 1507 remain 1703 distinct 3503
+19 6 -4 tested 1411 reject 1340 pass 71 singular-skip 292 remain 363 distinct 1466
+41 29 -6 tested 337 reject 331 pass 6 singular-skip 26 remain 32 distinct 363
+41 13 6 tested 22 reject 20 pass 2 singular-skip 10 remain 12 distinct 32
+47 26 -6 tested 10 reject 10 pass 0 singular-skip 2 remain 2 distinct 12
+47 22 9 tested 2 reject 2 pass 0 singular-skip 0 remain 0 distinct 2
+=== scan--2_1.log ===
+initial 4 265720 u2 -2 1
+7 5 -1 tested 252779 reject 209171 pass 43608 singular-skip 12941 remain 56549 distinct 343
+7 3 -1 tested 53519 reject 47236 pass 6283 singular-skip 3030 remain 9313 distinct 343
+19 14 2 tested 7745 reject 7585 pass 160 singular-skip 1568 remain 1728 distinct 3888
+19 6 -4 tested 1437 reject 1361 pass 76 singular-skip 291 remain 367 distinct 1467
+41 29 -6 tested 335 reject 324 pass 11 singular-skip 32 remain 43 distinct 365
+41 13 6 tested 31 reject 30 pass 1 singular-skip 12 remain 13 distinct 43
+47 26 -6 tested 13 reject 13 pass 0 singular-skip 0 remain 0 distinct 13
+=== scan--2_2.log ===
+initial 4 265720 u2 -2 2
+7 5 -1 tested 251663 reject 233027 pass 18636 singular-skip 14057 remain 32693 distinct 343
+7 3 -1 tested 31236 reject 26032 pass 5204 singular-skip 1457 remain 6661 distinct 343
+19 14 2 tested 5578 reject 5475 pass 103 singular-skip 1083 remain 1186 distinct 2826
+19 6 -4 tested 979 reject 917 pass 62 singular-skip 207 remain 269 distinct 1068
+41 29 -6 tested 250 reject 244 pass 6 singular-skip 19 remain 25 distinct 267
+41 13 6 tested 21 reject 20 pass 1 singular-skip 4 remain 5 distinct 25
+47 26 -6 tested 5 reject 4 pass 1 singular-skip 0 remain 1 distinct 5
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-0_-1.log ===
+initial 4 265720 u2 0 -1
+7 5 -1 tested 251939 reject 223203 pass 28736 singular-skip 13781 remain 42517 distinct 343
+7 3 -1 tested 40618 reject 33184 pass 7434 singular-skip 1899 remain 9333 distinct 343
+19 14 2 tested 7841 reject 7615 pass 226 singular-skip 1492 remain 1718 distinct 3295
+19 6 -4 tested 1419 reject 1293 pass 126 singular-skip 299 remain 425 distinct 1471
+41 29 -6 tested 389 reject 379 pass 10 singular-skip 36 remain 46 distinct 425
+41 13 6 tested 31 reject 29 pass 2 singular-skip 15 remain 17 distinct 46
+47 26 -6 tested 16 reject 16 pass 0 singular-skip 1 remain 1 distinct 17
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-0_-2.log ===
+initial 4 265720 u2 0 -2
+7 5 -1 tested 252779 reject 210171 pass 42608 singular-skip 12941 remain 55549 distinct 343
+7 3 -1 tested 52807 reject 46652 pass 6155 singular-skip 2742 remain 8897 distinct 343
+19 14 2 tested 7472 reject 7289 pass 183 singular-skip 1425 remain 1608 distinct 3682
+19 6 -4 tested 1330 reject 1261 pass 69 singular-skip 278 remain 347 distinct 1407
+41 29 -6 tested 315 reject 305 pass 10 singular-skip 32 remain 42 distinct 346
+41 13 6 tested 28 reject 27 pass 1 singular-skip 14 remain 15 distinct 42
+47 26 -6 tested 14 reject 14 pass 0 singular-skip 1 remain 1 distinct 15
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-0_0.log ===
+initial 4 265720 u2 0 0
+7 5 -1 tested 252779 reject 223285 pass 29494 singular-skip 12941 remain 42435 distinct 343
+7 3 -1 tested 40732 reject 32806 pass 7926 singular-skip 1703 remain 9629 distinct 343
+19 14 2 tested 8052 reject 7894 pass 158 singular-skip 1577 remain 1735 distinct 3157
+19 6 -4 tested 1441 reject 1335 pass 106 singular-skip 294 remain 400 distinct 1483
+41 29 -6 tested 373 reject 357 pass 16 singular-skip 27 remain 43 distinct 399
+41 13 6 tested 34 reject 30 pass 4 singular-skip 9 remain 13 distinct 43
+47 26 -6 tested 13 reject 13 pass 0 singular-skip 0 remain 0 distinct 13
+=== scan-0_1.log ===
+initial 4 265720 u2 0 1
+7 5 -1 tested 251807 reject 222036 pass 29771 singular-skip 13913 remain 43684 distinct 343
+7 3 -1 tested 41627 reject 36832 pass 4795 singular-skip 2057 remain 6852 distinct 343
+19 14 2 tested 5730 reject 5632 pass 98 singular-skip 1122 remain 1220 distinct 3254
+19 6 -4 tested 1018 reject 949 pass 69 singular-skip 202 remain 271 distinct 1072
+41 29 -6 tested 252 reject 249 pass 3 singular-skip 19 remain 22 distinct 271
+41 13 6 tested 15 reject 14 pass 1 singular-skip 7 remain 8 distinct 22
+47 26 -6 tested 7 reject 6 pass 1 singular-skip 1 remain 2 distinct 8
+47 22 9 tested 2 reject 2 pass 0 singular-skip 0 remain 0 distinct 2
+=== scan-0_2.log ===
+initial 4 265720 u2 0 2
+7 5 -1 tested 252779 reject 209171 pass 43608 singular-skip 12941 remain 56549 distinct 343
+7 3 -1 tested 53331 reject 47229 pass 6102 singular-skip 3218 remain 9320 distinct 343
+19 14 2 tested 7782 reject 7663 pass 119 singular-skip 1538 remain 1657 distinct 3655
+19 6 -4 tested 1389 reject 1321 pass 68 singular-skip 268 remain 336 distinct 1450
+41 29 -6 tested 306 reject 297 pass 9 singular-skip 30 remain 39 distinct 332
+41 13 6 tested 27 reject 26 pass 1 singular-skip 12 remain 13 distinct 39
+47 26 -6 tested 13 reject 13 pass 0 singular-skip 0 remain 0 distinct 13
+=== scan-1_-1.log ===
+initial 4 265720 u2 1 -1
+7 5 -1 tested 252779 reject 209171 pass 43608 singular-skip 12941 remain 56549 distinct 343
+7 3 -1 tested 53967 reject 44561 pass 9406 singular-skip 2582 remain 11988 distinct 343
+19 14 2 tested 10072 reject 9836 pass 236 singular-skip 1916 remain 2152 distinct 4170
+19 6 -4 tested 1798 reject 1692 pass 106 singular-skip 354 remain 460 distinct 1794
+41 29 -6 tested 427 reject 414 pass 13 singular-skip 33 remain 46 distinct 458
+41 13 6 tested 34 reject 33 pass 1 singular-skip 12 remain 13 distinct 46
+47 26 -6 tested 13 reject 13 pass 0 singular-skip 0 remain 0 distinct 13
+=== scan-1_-2.log ===
+initial 4 265720 u2 1 -2
+7 5 -1 tested 251807 reject 222036 pass 29771 singular-skip 13913 remain 43684 distinct 343
+7 3 -1 tested 41616 reject 38622 pass 2994 singular-skip 2068 remain 5062 distinct 343
+19 14 2 tested 4238 reject 4165 pass 73 singular-skip 824 remain 897 distinct 2615
+19 6 -4 tested 733 reject 688 pass 45 singular-skip 164 remain 209 distinct 821
+41 29 -6 tested 196 reject 195 pass 1 singular-skip 13 remain 14 distinct 209
+41 13 6 tested 6 reject 6 pass 0 singular-skip 8 remain 8 distinct 14
+47 26 -6 tested 8 reject 8 pass 0 singular-skip 0 remain 0 distinct 8
+=== scan-1_0.log ===
+initial 4 265720 u2 1 0
+7 5 -1 tested 251663 reject 233027 pass 18636 singular-skip 14057 remain 32693 distinct 343
+7 3 -1 tested 31276 reject 27736 pass 3540 singular-skip 1417 remain 4957 distinct 343
+19 14 2 tested 4139 reject 4072 pass 67 singular-skip 818 remain 885 distinct 2487
+19 6 -4 tested 750 reject 711 pass 39 singular-skip 135 remain 174 distinct 814
+41 29 -6 tested 158 reject 151 pass 7 singular-skip 16 remain 23 distinct 174
+41 13 6 tested 16 reject 15 pass 1 singular-skip 7 remain 8 distinct 23
+47 26 -6 tested 8 reject 8 pass 0 singular-skip 0 remain 0 distinct 8
+=== scan-1_1.log ===
+initial 4 265720 u2 1 1
+7 5 -1 tested 251663 reject 200439 pass 51224 singular-skip 14057 remain 65281 distinct 343
+7 3 -1 tested 61959 reject 51364 pass 10595 singular-skip 3322 remain 13917 distinct 343
+19 14 2 tested 11511 reject 11290 pass 221 singular-skip 2406 remain 2627 distinct 4485
+19 6 -4 tested 2183 reject 2059 pass 124 singular-skip 444 remain 568 distinct 2048
+41 29 -6 tested 522 reject 511 pass 11 singular-skip 46 remain 57 distinct 565
+41 13 6 tested 41 reject 35 pass 6 singular-skip 16 remain 22 distinct 57
+47 26 -6 tested 21 reject 20 pass 1 singular-skip 1 remain 2 distinct 22
+47 22 9 tested 2 reject 2 pass 0 singular-skip 0 remain 0 distinct 2
+=== scan-1_2.log ===
+initial 4 265720 u2 1 2
+7 5 -1 tested 252779 reject 210171 pass 42608 singular-skip 12941 remain 55549 distinct 343
+7 3 -1 tested 53079 reject 42462 pass 10617 singular-skip 2470 remain 13087 distinct 343
+19 14 2 tested 10987 reject 10683 pass 304 singular-skip 2100 remain 2404 distinct 3959
+19 6 -4 tested 2033 reject 1841 pass 192 singular-skip 371 remain 563 distinct 1950
+41 29 -6 tested 521 reject 506 pass 15 singular-skip 42 remain 57 distinct 561
+41 13 6 tested 39 reject 36 pass 3 singular-skip 18 remain 21 distinct 57
+47 26 -6 tested 20 reject 20 pass 0 singular-skip 1 remain 1 distinct 21
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-2_-1.log ===
+initial 4 265720 u2 2 -1
+7 5 -1 tested 252779 reject 210171 pass 42608 singular-skip 12941 remain 55549 distinct 343
+7 3 -1 tested 52961 reject 46860 pass 6101 singular-skip 2588 remain 8689 distinct 343
+19 14 2 tested 7262 reject 7080 pass 182 singular-skip 1427 remain 1609 distinct 3457
+19 6 -4 tested 1354 reject 1264 pass 90 singular-skip 255 remain 345 distinct 1442
+41 29 -6 tested 322 reject 312 pass 10 singular-skip 23 remain 33 distinct 343
+41 13 6 tested 24 reject 23 pass 1 singular-skip 9 remain 10 distinct 33
+47 26 -6 tested 8 reject 8 pass 0 singular-skip 2 remain 2 distinct 10
+47 22 9 tested 2 reject 2 pass 0 singular-skip 0 remain 0 distinct 2
+=== scan-2_-2.log ===
+initial 4 265720 u2 2 -2
+7 5 -1 tested 251663 reject 200439 pass 51224 singular-skip 14057 remain 65281 distinct 343
+7 3 -1 tested 62227 reject 55279 pass 6948 singular-skip 3054 remain 10002 distinct 343
+19 14 2 tested 8338 reject 8191 pass 147 singular-skip 1664 remain 1811 distinct 4107
+19 6 -4 tested 1521 reject 1417 pass 104 singular-skip 290 remain 394 distinct 1537
+41 29 -6 tested 363 reject 356 pass 7 singular-skip 31 remain 38 distinct 393
+41 13 6 tested 25 reject 23 pass 2 singular-skip 13 remain 15 distinct 38
+47 26 -6 tested 15 reject 14 pass 1 singular-skip 0 remain 1 distinct 15
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-2_0.log ===
+initial 4 265720 u2 2 0
+7 5 -1 tested 251939 reject 223203 pass 28736 singular-skip 13781 remain 42517 distinct 343
+7 3 -1 tested 40721 reject 37840 pass 2881 singular-skip 1796 remain 4677 distinct 343
+19 14 2 tested 3949 reject 3849 pass 100 singular-skip 728 remain 828 distinct 2370
+19 6 -4 tested 698 reject 639 pass 59 singular-skip 130 remain 189 distinct 767
+41 29 -6 tested 173 reject 170 pass 3 singular-skip 16 remain 19 distinct 189
+41 13 6 tested 14 reject 12 pass 2 singular-skip 5 remain 7 distinct 19
+47 26 -6 tested 7 reject 7 pass 0 singular-skip 0 remain 0 distinct 7
+=== scan-2_1.log ===
+initial 4 265720 u2 2 1
+7 5 -1 tested 252779 reject 223285 pass 29494 singular-skip 12941 remain 42435 distinct 343
+7 3 -1 tested 40622 reject 33561 pass 7061 singular-skip 1813 remain 8874 distinct 343
+19 14 2 tested 7460 reject 7314 pass 146 singular-skip 1414 remain 1560 distinct 3297
+19 6 -4 tested 1282 reject 1211 pass 71 singular-skip 278 remain 349 distinct 1367
+41 29 -6 tested 325 reject 317 pass 8 singular-skip 24 remain 32 distinct 348
+41 13 6 tested 23 reject 22 pass 1 singular-skip 9 remain 10 distinct 32
+47 26 -6 tested 9 reject 9 pass 0 singular-skip 1 remain 1 distinct 10
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-2_2.log ===
+initial 4 265720 u2 2 2
+7 5 -1 tested 251807 reject 222036 pass 29771 singular-skip 13913 remain 43684 distinct 343
+7 3 -1 tested 41245 reject 36536 pass 4709 singular-skip 2439 remain 7148 distinct 343
+19 14 2 tested 6028 reject 5928 pass 100 singular-skip 1120 remain 1220 distinct 3217
+19 6 -4 tested 1021 reject 976 pass 45 singular-skip 199 remain 244 distinct 1087
+41 29 -6 tested 229 reject 224 pass 5 singular-skip 15 remain 20 distinct 243
+41 13 6 tested 12 reject 11 pass 1 singular-skip 8 remain 9 distinct 20
+47 26 -6 tested 8 reject 8 pass 0 singular-skip 1 remain 1 distinct 9
+47 22 9 tested 1 reject 1 pass 0 singular-skip 0 remain 0 distinct 1
+=== scan-all.log ===

@@ -1,0 +1,6 @@
+p=19;ak=6;fv=x^3-x^2+(2*ak-1)*x+ak+3;F=Mod(1,p)*fv;
+if(factor(F)!=[Mod(1,p)*x+12,1;Mod(1,p)*x^2+6*x+15,1],error("factorization"));
+qtrace(f)={my(n=p+1);for(h=0,p-1,n+=kronecker(lift(subst(f,x,h)),p));p+1-n};
+if(qtrace(F)!=8,error("boundary trace"));print(["limiting elliptic trace",qtrace(F),"target trace",-4]);
+strict(z)=z^2==16;
+{my(count=vector(4));for(t=0,p-1,my(s=Mod(t,p)/2,fc=subst(F,x,s+x),b=polcoef(fc,2),c=polcoef(fc,1),e=polcoef(fc,0),g=x*(x+c)^2-(b*x+e)^2,gg=Polrev(Vec(g)),pc,b1,b2,T,U,A,B,C);A=polcoef(g,2);B=polcoef(g,1);C=polcoef(g,0);gg=x^3+B*x^2+(C*A)*x+C^2; if(poldisc(g)==0||poldisc(gg)==0,count[1]++;print(["singular",t,factor(g),factor(gg)]);if(t==13,if(poldegree(gcd(g,deriv(g)))!=1,error("finite double, first"));,if(t==14,if(poldegree(gcd(gg,deriv(gg)))!=1,error("finite double, second")),error("unexpected singular residue")));next);T=-qtrace(g);U=-qtrace(gg);pc=liftall(hyperellcharpoly(F*subst(F,x,t-x)));b1=-polcoef(pc,3);b2=polcoef(pc,2);if(b1!=T+U||b2!=2*p+T*U,error("complementary elliptic factors",t,T,U,b1,b2));if(strict(T)&&strict(U),error("potentially geometric square could survive"));if(b1%8==(-8)%8&&b2%8==54%8,count[3]++);if(b1%16==(-8)%16&&b2%16==54%16,count[4]++);count[2]++;print(["smooth",t,T,U,b1,b2]));if(count!=[2,17,1,0],error(count));print(["singular,smooth,strict mod8,strict mod16",count]);}
