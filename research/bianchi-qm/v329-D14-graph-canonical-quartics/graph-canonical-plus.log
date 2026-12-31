@@ -1,0 +1,5 @@
+canonical rank = 3, singular orbit degree sum = 838
+quadric nullity 0
+canonical quartic monomials [[0, 0, 4], [0, 1, 3], [0, 2, 2], [0, 3, 1], [0, 4, 0], [1, 0, 3], [1, 1, 2], [1, 2, 1], [1, 3, 0], [2, 0, 2], [2, 1, 1], [2, 2, 0], [3, 0, 1], [3, 1, 0], [4, 0, 0]] coeff [61, 43, 59, 12, 39, 3, 70, 13, 15, 91, 50, 71, 36, 86, 1]~
+PASS
+

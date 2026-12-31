@@ -1,0 +1,7 @@
+bitangent Fp 101 0 8 [[9, 45, -1], [21, 61, -1], [27, 79, -1], [28, 0, -1], [50, 65, -1], [74, 7, -1], [97, 56, -1], [-1, 0, 0]]
+bitangent Fp 101 1 4 [[7, 71, -1], [65, 86, -1], [89, 21, -1], [-1, 0, 0]]
+affine resultant common 94
+affine resultant common 8
+t=1/4 sextic degrees [1, 1, 2, 2]
+PASS
+
