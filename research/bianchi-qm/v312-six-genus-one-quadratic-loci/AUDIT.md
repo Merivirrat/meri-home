@@ -1,0 +1,9 @@
+# Independent replay and scope
+
+All six maximal-order genus-one Shimura curves: D=14,15,21,33,34,46. Over imaginary quadratic fields, the exact possible rational trace-reflection classes number 3,2,1,1,1,1 respectively. Only D14 has non-Atkin–Lehner classes; its three classes are translates by rational 3-torsion. This statement concerns marked points, not existence of a full surface at every point.
+
+I separately derived the D15 quotient's Möbius involutions by rational interpolation on the Jacobian; reflections.gp and its log reproduce eight scalar squareclasses and quaternion obstructions. The analytic proof in the preceding notes and both exact PARI scripts replayed without discrepancies, with empty error logs (PARI/GP 2.17.2). The quoted Jacobian rank bounds use rational 2-descent (rank interval [0,0]).
+
+For the building-block implication, Guitart's 2011 preprint arXiv:1102.0863, Definition 3.2 and Theorem 3.3 precisely give the converse from a building block to a GL(2)-type Q-variety up to a geometric power. Guitart–Quer arXiv:0905.2550 explains the unconditional modularity theorem for GL(2)-type factors over Q as a consequence of Serre modularity; it also warns that strong modularity of a particular model over K is a stricter property. The Hom-line argument proves Bianchi automorphy via a finite twist without assuming that stricter factorization. Trivial center follows from the symplectic pairing: a quaternionic Morita factor has cyclotomic determinant (equivalently the polarized two-dimensional representation with the full action). The argument requires non-CM and all QM defined over K; it does not claim to prove occurrence for an arbitrary Bianchi eigenform, and no firstness is asserted.
+
+No frozen catalogue labels are added. Earlier rational-star exclusions are not counted as novel classifications.

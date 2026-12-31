@@ -1,0 +1,10 @@
+[21, -188, -768, [0, 0], [2, 2]]
+["reflection", -7, -4]
+["reflection", 7, 192]
+[33, 20, -2816, [0, 0], [2, 2]]
+["reflection", -9, -64]
+["reflection", 9, 44]
+[46, -90, -23, [0, 0], [2]]
+[34, -4945/3, -695374/27, [0, 0], [2]]
+D21 positive conic obstruction: p=3 inert, exponent 1; D33 p=11 inert exponent 1
+PASS

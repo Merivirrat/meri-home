@@ -1,0 +1,11 @@
+ck(b,s)=if(!b,error(s));
+sqcl(n)=core(numerator(n)*denominator(n));
+HH(a,d)={my(P=Set(concat([2],Vec(factor(abs(a*d))[,1]))),L=List());for(i=1,#P,if(hilbert(a,d,P[i])<0,listput(L,P[i])));if(a<0&&d<0,listput(L,0));Vec(L)};
+D15=ellinit([0,164,0,6400,0]);D14=ellinit([0,-26,0,-343,0]);zeroE=[0];T0=[0,0];
+go(E,a,R)={my(B=E.a4,RR=elladd(E,R,T0),d,u=y,v=Mod(x,x^2-(y^3+E.a2*y^2+B*y)),u1=B/u,v1=-B*v/u^2,bb);if(R==zeroE,d=1,if(R==T0,d=sqcl(B),my(u0=RR[1],v0=RR[2],r=-v0/u0,m=(v+v0)/(u-u0),m1=(v1+v0)/(u1-u0));ck((m-r)*(m1-r)==B/u0,"PGL determinant identity");ck(B/u0==R[1],"Kummer x");d=sqcl(R[1])));bb=HH(a,d);print([R,d,bb]);bb==[]};
+r4=[-80,160];l2=[-64,0];ck(ellrank(D15)[1..2]==[0,0] && elltors(D15)[2]==[4,2] && ellorder(D15,r4)==4 && ellorder(D15,l2)==2 && ellmul(D15,r4,2)==T0 && T0!=l2,"D15 Jacobian");
+cnt=0;for(i=0,3,for(j=0,1,R=elladd(D15,ellmul(D15,r4,i),ellmul(D15,l2,j));b=go(D15,-3,R);ck(b==(R==[0]||R==T0),"D15 class");cnt+=b));ck(cnt==2,"D15 effective class count");
+r6=[-7,28];ck(ellrank(D14)[1..2]==[0,0]&&elltors(D14)[1]==6&&ellorder(D14,r6)==6,"D14 Jacobian");
+cnt=0;for(i=0,5,R=ellmul(D14,r6,i);b=go(D14,-1,R);ck(b==(i%2==0),"D14 class");cnt+=b);ck(cnt==3,"D14 effective class count");
+z=-(y^2+243)/(3*(y^2+3));v=-80*y/(y^2+3);ck(v^2==-3*z^2-82*z-27,"rational w3 branch");
+print("Every generic quotient identity exact; D15 effective S=2/8 and D14 effective S=3/6; w3 param PASS");

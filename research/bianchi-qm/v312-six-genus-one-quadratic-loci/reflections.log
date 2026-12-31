@@ -1,0 +1,8 @@
+["S on J", [0], "M", [0, 6400; 1, 0], "scalar", 6400, "squareclass", 1, "conic obstruction", []]
+["S on J", [-80, 160], "M", [-2, 84; -1, 2], "scalar", -80, "squareclass", -5, "conic obstruction", [5, -1]]
+["S on J", [0, 0], "M", [-1, 0; 0, 1], "scalar", 1, "squareclass", 1, "conic obstruction", []]
+["S on J", [-80, -160], "M", [-2, -84; 1, 2], "scalar", -80, "squareclass", -5, "conic obstruction", [5, -1]]
+["S on J", [-64, 0], "M", [0, -100; 1, 0], "scalar", -100, "squareclass", -1, "conic obstruction", [3, -1]]
+["S on J", [80, 1440], "M", [-18, -244; 1, 18], "scalar", 80, "squareclass", 5, "conic obstruction", [3, 5]]
+["S on J", [-100, 0], "M", [0, -64; 1, 0], "scalar", -64, "squareclass", -1, "conic obstruction", [3, -1]]
+["S on J", [80, -1440], "M", [-18, 244; -1, 18], "scalar", 80, "squareclass", 5, "conic obstruction", [3, 5]]
