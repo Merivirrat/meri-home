@@ -1,0 +1,5 @@
+Generic exact Gram identity and invertibility PASS
+n=26 exact stored model PASS
+[211, 94, 6]
+[211, 117, 7]
+n=22 degenerate-norm field, direct diagonal construction PASS
