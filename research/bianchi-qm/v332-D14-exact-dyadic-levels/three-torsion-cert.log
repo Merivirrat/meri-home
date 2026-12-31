@@ -1,0 +1,3 @@
+f=b H^2+c U^3; U squarefree; H and U coprime PASS
+radicand Mod(-3060357625*y - 5148428675, y^2 + 29)
+sign conductor exp 5 PASS

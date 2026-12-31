@@ -1,0 +1,11 @@
+f=b H^2+c U^3; U squarefree; H and U coprime PASS
+radicand Mod(-3060357625*y - 5148428675, y^2 + 29)
+sign conductor exp 5 PASS
+U1 combined signs [-1, 1]
+U2 combined signs [-1, 1]
+U3 combined signs [-1, 1]
+U4 combined signs [1]
+U5 combined signs [1]
+combined conductor exp 4 PASS
+Bianchi level norm 2458624 classical level 2637376
+even determinant character [3248, 1] conductor [Mat(116), [0]]
