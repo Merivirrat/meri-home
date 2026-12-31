@@ -1,0 +1,55 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+v(T) at each prime[4, 13]
+half precision 200 local vals [24, 24]
+half precision 200 local vals [48, 36]
+m=1 t=2 classes [2, 2]
+half precision 200 local vals [48, 36]
+half precision 200 local vals [24, 24]
+m=1 t=6 classes [2, 2]
+half precision 200 local vals [48, 36]
+half precision 200 local vals [24, 24]
+m=1 t=10 classes [2, 2]
+half precision 200 local vals [48, 36]
+half precision 200 local vals [24, 24]
+m=1 t=14 classes [2, 2]
+half precision 200 local vals [84, 54]
+half precision 200 local vals [24, 24]
+m=2 t=4 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+certified rational solve precision[104, 7, 94] vals [0, 0] CLASS 2
+sign split local v(s+original),v(s-original) [-9, 564] [561, -9]
+rootprec 176
+S certificate [177, 5]
+certified rational solve precision[104, 7, 94] vals [24, 12] CLASS 2
+half precision 200 local vals [24, 24]
+half precision 200 local vals [84, 54]
+m=2 t=12 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+certified rational solve precision[104, 7, 94] vals [0, 0] CLASS 2
+sign split local v(s+original),v(s-original) [-9, 561] [567, -9]
+rootprec 176
+S certificate [177, 5]
+certified rational solve precision[104, 7, 94] vals [24, 12] CLASS 2
+half precision 200 local vals [24, 24]
+half precision 200 local vals [84, 54]
+m=2 t=20 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+certified rational solve precision[104, 7, 94] vals [0, 0] CLASS 2
+sign split local v(s+original),v(s-original) [-9, 561] [561, -9]
+rootprec 176
+S certificate [177, 5]
+certified rational solve precision[104, 7, 94] vals [24, 12] CLASS 2
+half precision 200 local vals [24, 24]
+half precision 200 local vals [84, 54]
+m=2 t=28 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+certified rational solve precision[104, 7, 94] vals [0, 0] CLASS 2
+sign split local v(s+original),v(s-original) [-9, 561] [564, -9]
+rootprec 176
+S certificate [176, 5]
+certified rational solve precision[104, 7, 94] vals [24, 12] CLASS 2
+PASS original raw: finite layer 2-adic data only; see proof for induction
