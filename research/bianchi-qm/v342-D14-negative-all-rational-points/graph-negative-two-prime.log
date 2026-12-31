@@ -1,0 +1,2 @@
+p=3; ord(G1)=30, G2=14G1, T independent of G1, extra disk = 8G1+T; PASS
+p=19; ord(79G1)=10, 2(79G2)=8(79G1), T=5(79G1), 18/18 points outside both target classes; PASS
