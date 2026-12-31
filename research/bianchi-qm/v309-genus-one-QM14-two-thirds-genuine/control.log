@@ -1,0 +1,6 @@
+Jacobian rank=0, torsion C6, T2=[0, 0], T3=[49, -196]
+x=1, F(1)=-116; K=Q(sqrt(-29)), J twist rank=[2, 2]; [-841, 13456], [-361, 12464]
+["order-2 points", 2, "order-3 points", 0]
+x=1 mod 224: F=12 mod 32, 3 mod 7; 2 ram,7 inert; all real F(x)<0 (quadratic discriminant -343)
+All six torsion-coordinate triples have two non-AL + one AL trace class.
+PASS

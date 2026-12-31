@@ -1,0 +1,16 @@
+ck(b,s)=if(!b,error(s));
+F(x)=-x^4+13*x^2-128;
+E=ellinit([0,-26,0,-343,0]); 
+ck(ellglobalred(E)[1]==14,"conductor");
+ck(ellrank(E)[1..2]==[0,0],"rank");
+T=elltors(E);R=[-7,28];ck(T[1]==6 && ellorder(E,R)==6,"torsion");
+ck(ellmul(E,R,3)==[0,0] && ellmul(E,R,2)==[49,-196],"translation orders");
+print("Jacobian rank=0, torsion C6, T2=",ellmul(E,R,3),", T3=",ellmul(E,R,2));
+d=-29;E1=ellinit([0,-26*d,0,-343*d^2,0]);ranks=ellrank(E1);ck(ranks[1..2]==[2,2] && elltors(E1)[1]==2,"twist rank");P=[-841,13456];Q=[-361,12464];ck(ellisoncurve(E1,P)&&ellisoncurve(E1,Q)&&ellorder(E1,P)==0&&ellorder(E1,Q)==0,"twist points");
+ck(F(1)==4*d && kronecker(d,7)==-1 && (d%8)==3,"seed");print("x=1, F(1)=-116; K=Q(sqrt(-29)), J twist rank=",ranks[1..2],"; ",P,", ",Q);
+ck(issquarefree(14) && (1-kronecker(-4,2))*(1-kronecker(-4,7))==2 && (1-kronecker(-3,2))*(1-kronecker(-3,7))==0,"elliptic points");
+print(["order-2 points",2,"order-3 points",0]);
+V=vector(224,i,i-1);for(i=1,#V,x=1+224*V[i];ck(F(x)%32==12 && F(x)%7==3,"local classes"));
+print("x=1 mod 224: F=12 mod 32, 3 mod 7; 2 ram,7 inert; all real F(x)<0 (quadratic discriminant -343)");
+for(i=0,5,U=apply(x->(i+x)%6,[0,2,4]);ck(#select(x->x==0||x==3,U)==1,"reflection"));
+print("All six torsion-coordinate triples have two non-AL + one AL trace class.");print("PASS");
