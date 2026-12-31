@@ -1,0 +1,9 @@
+E0 cond [1312, 1168; 0, 16] Norm 20992
+E1 cond [1628192, 5104; 0, 16] Norm 26051072 bad rational factors [2, 9; 17, 1; 41, 1; 73, 1]
+p13 i=5 traces E0/E1 -2 -2
+p13 i=8 traces E0/E1 0 0
+p29 i=12 trace E0 -2
+p29 i=17 trace E0 2
+p61 i=11 trace E0 2
+p61 i=50 trace E0 -6
+Generated 806 genuine target Hecke rows over K, p split and p=1 mod5
