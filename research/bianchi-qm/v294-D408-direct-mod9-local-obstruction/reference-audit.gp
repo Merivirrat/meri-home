@@ -1,0 +1,3 @@
+read("twist.gp");read("cusp.gp");
+for(i=1,#surv,my(d=surv[i][2],Ec=ellinit([E[4]*d^2,E[5]*d^3],K));if(surv[i][1]==17,my(P=select(q->q.p==113,Vec(idealfactor(K,ellglobalred(Ec)[1])[,1]))[1]);print(["excluded twist at113",idealval(K,Ec.j,P),elllocalred(Ec,P)[1..2]]);if(idealval(K,Ec.j,P)<0||elllocalred(Ec,P)[1]==0,error("exclude")));if(surv[i][1]==111,if(Ec[4]/E0[4]!=6^4||Ec[5]/E0[5]!=6^6,error("not scaled reference"))));
+print(["reference discriminant valuation and j",idealval(K,E0.j,select(q->q.p==5683,Vec(idealfactor(K,ellglobalred(E0)[1])[,1]))[1])]);print(["quartic absolute",T.pol,nfdisc(T.pol),bnfcertify(T)]);

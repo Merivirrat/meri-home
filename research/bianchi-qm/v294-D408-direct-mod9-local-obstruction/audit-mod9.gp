@@ -1,0 +1,20 @@
+read("cusp.gp");
+SP=select(p->p.p==5683,Vec(idealfactor(K,ellglobalred(E0)[1])[,1]))[1];
+ar=-idealhnf(K,SP)[1,2];ST=concat(Vec(idealprimedec(T,3)),select(p->nfmodpr(T,aT,p)==ar,Vec(idealprimedec(T,5683))));
+if(#ST!=4,error("wrong support"));
+SU=bnfsunit(T,ST);G0=concat(T.fu,SU[1]);if(#G0!=7||T.cyc!=[4,2,2],error("wrong cube class size"));
+BB=vector(8,j,aT^((j-1)%2)*th^((j-1)\2));CM=matrix(8,8,i,j,polcoef(lift(BB[j]),i-1));if(!matdet(CM),error("bad basis"));
+cv4(u)={my(c=matsolve(CM,Col(vector(8,i,polcoef(lift(u),i-1)))));vector(4,j,c[2*j-1]+a*c[2*j])};
+norm4(u)=norm(Mod(sum(j=1,4,cv4(u)[j]*x^(j-1)),cp));
+NK=Mod(matrix(2,#G0,i,j,idealval(K,norm4(G0[j]),if(i==1,idealprimedec(K,3)[1],SP))),3);print(["norm matrix",lift(NK)]);
+NU=matker(NK);H=vector(matsize(NU)[2],j,prod(k=1,#G0,G0[k]^lift(NU[k,j])));if(#H!=5||sum(i=1,#H,!nfeltispower(K,norm4(H[i]),3)),error("norm kernel"));HC=apply(cv4,H);print(["kernel dimension",#H]);
+read("private-ap.gp");L=List();forprime(p=2,2000,for(i=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[i],I=idealhnf(K,P));listput(L,[idealnorm(K,P),I[1,2],p,P.f])));L=vecsort(Vec(L))[1..#AP];
+vecs=[[1,0],[0,1],[1,1],[1,2]];
+lineindex(v)={my(w=Vec(lift(Mod(v,3))));if(w[1]==2||(w[1]==0&&w[2]==2),w=lift(Mod(2*w,3)));for(i=1,4,if(w==vecs[i],return(i)));error("line",w)};
+getpoint(E,v,P,Q)=elladd(E,ellmul(E,P,v[1]),ellmul(E,Q,v[2]));
+coords(E,X,P,Q)={for(i=0,2,for(j=0,2,if(getpoint(E,[i,j],P,Q)==X,return([i,j]))));error("no coords")};
+ord3(ap,q)={my(ord=1);for(a0=0,2,for(b0=0,2,for(c0=0,2,for(d0=0,2,my(M=Mod([a0,b0;c0,d0],3));if(matdet(M)==Mod(q,3)&&trace(M)==Mod(ap,3),my(V=M,n=1);while(V!=Mod(matid(2),3),V=V*M;n++);ord=lcm(ord,n))))));ord};
+LIFT=List();
+{for(i=1,#AP,my(r=L[i],p=r[3],q=r[1],f=r[4]);if(p==2||p==3,next);if(prod(k=1,#HC,prod(h=1,4,denominator(Vec(lift(HC[k][h])))%p!=0))==0,print(["skip denom",i,p]);next);my(Pr=select(P->idealhnf(K,P)[1,2]==r[2],Vec(idealprimedec(K,p)))[1],ap=ellap(E0,Pr));if((AP[i]-ap)%3,error("mod3 mismatch",i));my(obs=(AP[i]-ap)/3%3,ord=ord3(ap,q),u=ffgen(ffinit(p,f*ord,'zz)),a0=if(f==1,-r[2]*u^0,-polcoef(factor((x^2+102)*u^0)[1,1],0)),aa=subst(lift(E0[4]),z,a0),bb=subst(lift(E0[5]),z,a0),EE=ellinit([aa,bb],u),Dpoly=3*x^4+6*aa*x^2+12*bb*x-aa^2,FF=factor(Dpoly),rr=vector(4,j,-polcoef(FF[j,1],0)));if(matsize(FF)[1]!=4,error("not split",p,q,ord));my(P=[rr[4],-sqrt(rr[4]^3+aa*rr[4]+bb)],Q0=[rr[3],sqrt(rr[3]^3+aa*rr[3]+bb)],zp=ellweilpairing(EE,P,Q0,3));if(zp==1||zp^3!=1,error("pair",p));my(G=Mat([Col(coords(EE,apply(x->x^q,P),P,Q0)),Col(coords(EE,apply(x->x^q,Q0),P,Q0))]),perm=vector(4,j,lineindex(G*Col(vecs[j]))),X=vector(4,j,getpoint(EE,vecs[j],P,Q0)[1]/3));if(matdet(Mod(G,3))!=Mod(q,3)||trace(Mod(G,3))!=Mod(ap,3),error("Frobenius",p,G,ap));my(seen=List(),ans=vector(#H));for(j=1,4,if(setsearch(Set(Vec(seen)),j),next);my(orb=List([j]),k=perm[j]);while(k!=j,listput(orb,k);k=perm[k]);for(k=1,#orb,listput(seen,orb[k]));my(e=#orb,v=vecs[j],gv=G*Col(v),lam=(v[1]*gv[2]-v[2]*gv[1])%3);if((q^e)%3!=1,if(lam,error("nonzero odd"));next);for(k=1,#H,my(d=sum(h=1,4,subst(lift(HC[k][h]),z,a0)*X[j]^(h-1)));if(!d,error("zero D residue",i,k));my(val=d^((q^e-1)/3),m=if(val==1,0,if(val==zp,1,if(val==zp^2,2,error("not cube root")))));ans[k]=(ans[k]-lam*m)%3));listput(LIFT,[i,q,r[2],ap,AP[i],obs,ans]);)}
+Mlift=Mod(matrix(#LIFT,#H,i,j,LIFT[i][7][j]),3);rhs=Mod(Col(vector(#LIFT,i,LIFT[i][6])),3);print(["equations",#LIFT,"rank",matrank(Mlift),"aug",matrank(concat(Mlift,rhs))]);if(matrank(concat(Mlift,rhs))!=matrank(Mlift),error("inconsistent"));sol=matsolve(Mlift,rhs);print(["solution",lift(sol),matker(Mlift),"derived rows",apply(v->[v[1],v[2],v[3],v[4],v[6],v[7]],Vec(LIFT))]);
+if(matrank(Mlift)==#H,D9=prod(i=1,#H,H[i]^lift(sol[i]));print(["D9",nfalgtobasis(T,D9),cv4(D9),norm4(D9)]);if(!nfeltispower(K,norm4(D9),3),error("norm not cube")));

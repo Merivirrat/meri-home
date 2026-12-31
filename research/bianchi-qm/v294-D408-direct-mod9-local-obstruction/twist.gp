@@ -1,0 +1,11 @@
+K=bnfinit(z^2+102,1);a=Mod(z,z^2+102);if(!bnfcertify(K)||K.cyc!=[2,2],error("class"));
+j=(19164096305408*a+393550275602880)/183540946987;E=ellinit([-3*j/(j-1728),-2*j/(j-1728)],K);
+SF=Vec(idealfactor(K,ellglobalred(E)[1])[,1]);if(sum(i=1,#SF,SF[i].p==3)==0,SF=concat(SF,[idealprimedec(K,3)[1]]));print(["support",apply(p->[p.p,p.f,p.e],SF)]);
+G0=concat([-1],vector(2,i,nfbasistoalg(K,bnfisprincipal(K,idealpow(K,K.gen[i],2),1)[2])));C=Mod(Mat(apply(p->bnfisprincipal(K,p,0),SF)),2);B=matker(C);print(["parity dim",#SF,matsize(B)[2],lift(B)]);
+GS=concat(G0,vector(matsize(B)[2],j,my(I=idealhnf(K,1));for(i=1,#SF,if(B[i,j]!=0,I=idealmul(K,I,SF[i])));my(w=bnfisprincipal(K,I,1));if(w[1]!=[0,0]~,error("not principal"));nfbasistoalg(K,w[2])));
+if(sum(i=1,2^#GS-1,nfeltispower(K,prod(j=1,#GS,if(bittest(i,j-1),GS[j],1)),2)),error("dependent twist classes"));
+read("private-ap.gp");L=List();forprime(p=2,2000,for(i=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[i],I=idealhnf(K,P));listput(L,[idealnorm(K,P),I[1,2],p,P.f])));L=vecsort(Vec(L))[1..#AP];
+leg(d,P)={my(v=idealval(K,d,P),u=nfbasistoalg(K,P[2]),w=nfmodpr(K,d/u^v,P));if(v%2||!w,error("bad unit"));!issquare(w)};
+rows=List();for(i=1,#AP,my(r=L[i],p=r[3],P=select(P->idealhnf(K,P)[1,2]==r[2],Vec(idealprimedec(K,p)))[1]);if(p==2||p==3,next);if(sum(j=1,#SF,idealhnf(K,SF[j])==idealhnf(K,P)),next);my(t=ellap(E,P),vs=apply(d->leg(d,P),GS));listput(rows,[i,t,vs]));rows=Vec(rows);
+surv=List();for(m=0,2^#GS-1,my(ok=1);for(i=1,#rows,my(r=rows[i],sg=sum(k=1,#GS,bittest(m,k-1)*r[3][k]),tt=r[2]*(-1)^sg);if((tt-AP[r[1]])%3,ok=0;break));if(ok,my(d=prod(k=1,#GS,if(bittest(m,k-1),GS[k],1)));listput(surv,[m,d])));print(["survivors",#surv,Vec(surv),"good probes",#rows]);
+for(i=1,#surv,my(d=surv[i][2],Ee=ellinit([E[4]*d^2,E[5]*d^3],K),pf=Vec(idealfactor(K,ellglobalred(Ee)[1])~));print(["twist",surv[i][1],d,"j",j,"support",apply(v->[v[1].p,v[1].f,v[2]],pf)]));
