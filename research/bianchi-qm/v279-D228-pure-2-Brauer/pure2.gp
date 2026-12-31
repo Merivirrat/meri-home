@@ -1,0 +1,32 @@
+\\ Usage: gp -q -f pure2.gp after preparing the v277 reverse9 input.
+\\ No three-isogeny Selmer group, ray characters, lifting or half-point sieve.
+read("desc.gp");
+F=TT;nu=subst(lift(desc),z,w);dscale=scale0;
+st=select(r->r!=s,nfroots(TT,pF))[1];Vg=subst(G3,x,x+st);AA=polcoef(Vg,1);BB=polcoef(Vg,2);CC=polcoef(Vg,3);
+if(polcoef(Vg,0)||16*AA^2*(BB^2-4*AA*CC)!=bJ||-nu^2/27*dscale^6!=bJ,error("quotient normalization"));
+U4=Mod(z,B0.pol);Nsm=-10*U4^3-24*U4^2-26*U4-56;CSm=(U4^3+2*U4^2-5*U4-10)/4;if(Nsm*CSm^3!=desc,error("small model"));
+PH=y^12-20*y^9+180*y^6-800*y^3+1372;H=nfinit(PH);rh=Mod(y,PH);wH=(rh^9-15*rh^6+104*rh^3-270)/4;rtH=(-83*rh^11+1219*rh^8-8472*rh^5+21418*rh^2)/98;dh=nfbasistoalg(H,[79,69,-56,60,-50,16,-20,19,-21,35,40,24]~);
+ev(v,r)=subst(lift(v),y,r);
+evw(v,r)=subst(lift(v),z,r);
+if(evw(B0.pol,wH)||rtH^3+evw(Nsm,wH)^2||minpoly(w,z)!=B0.pol,error("cubic over quartic"));
+basis=vector(12,j,wH^((j-1)%4)*rtH^((j-1)\4));CM=matrix(12,12,i,j,polcoef(lift(basis[j]),i-1));dc=matsolve(CM,Col(vector(12,i,polcoef(lift(dh),i-1))));if(basis*dc!=dh||denominator(dc)!=64||norm(dh)!=1,error("Selmer coordinates"));
+I0=aT/(2*w^2-3);if(I0^2!=-1||inv(I0)!=-I0||inv(w)!=w||inv(aT)!=-aT||TT.disc!=B0.disc^2||#nfroots(TT,x^3+evw(Nsm,w)^2)!=0,error("unramified invariant setup"));
+E=ellinit([0,evw(Nsm,w)^2],TT);pr=concat(Vec(idealprimedec(TT,2)),Vec(idealprimedec(TT,3)));tc=apply(P->elllocalred(E,P)[4],pr);if(!vecprod(apply(c->c%2,tc))||abs(norm(Nsm))!=2^14||vecmax(nfeltsign(B0,-432*Nsm^4))>=0,error("bad/real component"));print(["quadratic discriminant quotient",TT.disc/B0.disc^2,"Tamagawas at all 2,3 primes",tc,"real locus connected"]);
+ffdeg(v,p)={my(n=1,t=v^p);while(t!=v,n++;t=t^p;if(n>96,error("residue degree")));n};
+poz(v,r)={for(i=1,#v,if(v[i]==r,return(i)));error("missing embedding")};
+fld(r,p)=vector(p^ffdeg(r,p),m,sum(j=0,ffdeg(r,p)-1,((m-1)\p^j%p)*r^j));
+fd(z0,r)=sum(j=1,12,dc[j]*z0^((j-1)%4)*r^((j-1)\4));
+ksetup(z0,rr,deg,p)={my(qs=apply(r->p^lcm(deg,ffdeg(r,p)),rr),sd=vector(3,j,my(q=qs[j],d=fd(z0,rr[j]));if(!d||d^q!=d,error("residue basis"));d^((q-1)/2)!=1));[rr,qs,sd]};
+kvec(P,L)={vector(3,j,my(r=L[1][j],q=L[2][j],h=if(#P==1,r^0,P[1]-r));if(!h,h=3*r^2);if(h^q!=h,error("residue point"));h^((q-1)/2)!=1)};
+mask2(P,L)={my(v=kvec(P,L));(v==[0,0,0])+2*(v==L[3])};
+audit2(p,side)={my(pr=idealprimedec(TT,p),ed=lcm(apply(P->P.f,Vec(pr))),g=ffgen(ffinit(p,3*ed,'gg)),RR=Vec(polrootsff(subst(TT.pol,y,x)*g^0)),av=apply(r->ev(aT,r),RR),ar=if(side,side*g^0,av[1]),J=select(i->av[i]==ar,[1..8]),degK=ffdeg(ar,p),q=p^degK,kv=fld(ar,p),cos=List(),orbs=List(),used=0,sg=vector(8,i,poz(RR,ev(t0,RR[i]))),fp=vector(8,i,poz(RR,RR[i]^p)));
+if(#J!=4||#kv!=q||if(p==5,degK!=2,degK!=1)||poldisc(TT.pol)%p==0||poldisc(B0.pol)%p==0,error("place orientation"));
+for(j=1,#pr,if(sum(i=1,10,abs(idealval(TT,[AA,CC,scale0,nu,s-st,evw(CSm,w),poldisc(pF),D9,evw(Nsm,w),64][i],pr[j]))),error("not a good reduction model")));
+for(i=1,#kv,if(kv[i]&&!sum(j=1,#cos,(kv[i]/cos[j])^((q-1)/gcd(q-1,3))==1),listput(cos,kv[i])));if(#cos!=gcd(q-1,3),error("scalar classes"));
+for(h=1,4,my(j=J[h]);if(bittest(used,j),next);my(o=List([j]),l=poz(RR,RR[j]^q));while(l!=j,listput(o,l);l=poz(RR,RR[l]^q));for(l=1,#o,used=bitor(used,2^o[l]));listput(orbs,Vec(o)));
+my(T=vector(8,j,my(r=RR[j],z0=ev(w,r),n=evw(Nsm,z0),rs=Vec(polrootsff(x^3+n^2*g^0)),ec=ellinit([0*g^0,n^2],g));if(#rs!=3,error("2-torsion roots"));[ev(s,r),ev(st,r),ev(AA,r),ev(BB,r),ev(scale0,r),ev(nu,r),evw(CSm,z0),ev(D9,r),ec,ksetup(z0,rs,ffdeg(r,p),p),ksetup(z0,rs,ffdeg(z0,p),p)]),nZ=0,nC=0,dAllow=0,cAllow=0,tab=Map());
+for(k0=0,q,my(oo=k0==q,k=if(oo,0*g^0,kv[k0+1]));for(i=1,#cos,my(lam=cos[i],zs=vector(#orbs,h,my(o=orbs[h],U=T[o[1]],v=lam*U[8]*if(oo,1,k-U[1]),rs=if(v,Vec(polrootsff(x^3-v)),[0*g^0]));select(r->r^(q^#o)==r,rs)));if(!vecprod(apply(v->#v,zs)),next);
+forvec(ds=vector(#orbs,h,[1,#zs[h]]),my(Z=vector(8),P=vector(8),dmask=3,cmask=3,loc=List());for(h=1,#orbs,my(o=orbs[h],v=zs[h][ds[h]]);for(j=1,#o,Z[o[j]]=v;v=v^q));if(!prod(h=1,4,Z[J[h]]),nC++);
+for(h=1,4,my(j=J[h],U=T[j],den=if(oo,1,k-U[2]),W=prod(l=1,4,if(l==h,1,Z[J[l]]))/lam);if(!den,if(W,error("flex at cusp"));P[j]=[0],my(uu=if(oo,0,1/den),X=4*U[3]*W/(den*U[5]^2),Y=4*U[3]*(2*U[3]*uu+U[4])/U[5]^3,n=U[6]);if(Y^2!=X^3-n^2/27,error("quotient"));P[j]=if(!X,[0],[(X^3-4*n^2/27)/(X^2*U[7]^2),Y*(X^3+8*n^2/27)/(X^3*U[7]^3)]));if(!ellisoncurve(U[9],P[j]),error("point on E'"));if(degK==2,P[fp[j]]=apply(t->t^p,P[j])));for(h=1,4,my(j=J[h],U=T[j]);listput(loc,kvec(P[j],U[10]));dmask=bitand(dmask,mask2(P[j],U[10]));if(degK==2,my(Q=elladd(U[9],P[j],P[sg[j]]));cmask=bitand(cmask,mask2(Q,U[11]))));mapput(tab,Vec(loc),1);nZ++;dAllow=bitor(dAllow,dmask);cAllow=bitor(cAllow,cmask))));
+if(nZ%gcd(q-1,3),error("projective count"));print(["true projective points",p,ar,nZ/gcd(q-1,3),"cusps",nC/gcd(q-1,3),"allowed invariant d bits",select(j->bittest(dAllow,j),[0,1]),"allowed corestrictions (inert case only)",if(degK==2,select(j->bittest(cAllow,j),[0,1]),"not used"),"distinct direct 2-Kummer signatures",#Vec(tab)]);[dAllow,cAllow,Vec(tab)]};
+V5=audit2(5,0);V29=audit2(29,1);if(V5[2]!=1||V5[1]!=2||V29[1]!=1,error("invariant 2-Selmer sieve"));print("PASS pure exponent-2 obstruction at two K places, all projective points and cusps");
