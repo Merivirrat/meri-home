@@ -1,0 +1,15 @@
+x='x; y='y; z='z; u=varhigher("u",y);
+K=nfinit(z^2+3);s=Mod(z,K.pol);delta=Mod(y,y^2+10);sig(t)=subst(lift(t),y,-delta);
+A0=4/3+s;B0=2/3-4*s;b=(10+5*s+(5-s)*delta)/7;
+Q=u^2+2;Ap=A0*Q-(4*A0+2*u*B0);Bp=B0*Q-u*(4*A0+2*u*B0);
+if(Bp^2+2*Ap^2+50*Q^2!=0,error("not conic"));
+sn=Bp*delta/10;h=5/b^2;w=-b^2/5;e=1+1/w;k=1+h;
+C=[-(sn^2-2*sn*Q-10*Q^2),-4*b/5*Ap*(3*sn-4*Q),15*b^2/5*(-3*sn^2+2*sn*Q-2*Q^2),-40*b^3/25*Ap*sn,15*b^4/25*(3*sn^2+2*sn*Q+2*Q^2),-4*b^5/125*Ap*(3*sn+4*Q),b^6/125*(sn^2+2*sn*Q-10*Q^2)];
+F=k^2*e/(2*delta)^6*sum(i=0,6,C[i+1]*(delta+x)^i*(delta-x)^(6-i));
+G=0;for(i=0,6,my(c=polcoef(F,i,x));for(j=0,4,my(v=polcoef(c,j,u));if(sig(v)!=v,error("not fixed"));G+=polcoef(lift(v),0,y)*x^i*u^j));
+print(["degrees",poldegree(G,x),poldegree(G,u)]);
+D=poldisc(G,x); if(!D,error("singular")); print(["disc deg",poldegree(D,u)]);
+ fac=nffactor(K,D);print(["factor degree and exponent",vector(matsize(fac)[1],i,[poldegree(fac[i,1],u),fac[i,2]])]);print(fac);
+H=Ap^2+27*Q^2;ratio=D/(Q^12*H^4);if(poldegree(numerator(ratio),u)>0||poldegree(denominator(ratio),u)>0||!ratio,error("disc identity"));
+if(poldegree(H,u)!=4||poldisc(H,u)==0||poldegree(gcd(H,Q),u)>0,error("support"));
+print(["disc support degree",poldegree(Q*H,u)]);print("PASS support and identity");
