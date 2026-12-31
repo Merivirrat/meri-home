@@ -1,0 +1,9 @@
+["local pair", 2, 1, 1, [0, 3], [[2, [-795, 994, -307]], [2, [-52, 95, -41]]]]
+["local pair", 2, 1, 2, [0, 4], [[2, [99, 65, 47]], [2, [-3136, -2176, -1504]], [2, [16125, 11175, 7749]]]]
+["local pair", 3, 3, 1, [1, 1], []]
+["local pair", 5, 1, 1, [2, 0], [[1, [-8, -1, 0]]]]
+["local pair", 5, 1, 2, [2, 0], [[1, [-4, 4, -2]]]]
+["SEL", y^3 - 3, -234, -135, [1, 2], "rank bound", 1]
+["all admissible u mod17", [1, 8]]
+["global log/17", [0, 12, 11]~, "local directions mod17", [0, -1, 1], [0, -1, 8]]
+PASS all quadratic parameters on the D408 negative norm sextic are rational.

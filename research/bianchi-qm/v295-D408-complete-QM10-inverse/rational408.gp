@@ -1,0 +1,11 @@
+read("cubic-isogeny.gp");
+setrand(340);F=bnfinit(y^3-3,1);th=Mod(y,F.pol);W=runpair(-234,-135);if(apply(M->matsize(M)[2],W[2])!=[1,2],error("rank upper"));E=ellinit([0,-234,0,-135,0],F);G=[108*th^2+156*th+225,2268*th^2+3276*th+4716];T=[0,0];if(!ellisoncurve(E,G)||ellorder(E,G)||elltors(E)[1]!=2,error("rank/torsion"));
+pre(W,n)={my(xn=ellxn(E,n),rs=nfroots(F,xn[1]-W[1]*xn[2]));for(i=1,#rs,my(X=rs[i],Y);if(nfeltispower(F,X*(X^2-234*X-135),2,&Y),Y=nfbasistoalg(F,Y);if(ellmul(E,[X,Y],n)==W||ellmul(E,[X,-Y],n)==W,return(1))));0};
+if(pre(G,2)||pre(elladd(E,G,T),2)||pre(G,3),error("2,3 saturation"));
+prs=idealprimedec(F,17);D=vector(2,i,my(pr=prs[i],v=nfmodpr(F,th,pr),g=ellinit([0,-234*v^0,0,-135*v^0,0],v^0),P=apply(a->nfmodpr(F,a,pr),G));[v,g,P,ellorder(g,P),ellgroup(g)]);
+if(D[1][4]!=6||D[2][4]!=6||D[1][5]!=[24]||D[2][5]!=[48,6],error("finite groups"));
+S=Set(concat(vector(6,n,vector(2,j,vector(2,i,my(g=D[i][2],t=0*D[i][1]);elladd(g,ellmul(g,D[i][3],n-1),if(j==1,[0],[t,t])))))));
+f(u)=-243*u^6-138*u^3-27;
+admit(u)={my(v=Mod(f(u),17),h);if(!issquare(v,&h),return(0));my(W=vector(2,i,my(z=D[i][1]*u,X=z+1/z,Y=lift(h)*(z+1)/z^2,g=D[i][2],R=if(X==-2,[0],[8/(2+X)-3,8*Y/(2+X)^2]));if(!ellisoncurve(g,R),error("wrong map"));ellmul(g,R,2)));setsearch(S,W)!=0};
+if(issquare(Mod(-27,17))||issquare(Mod(-243,17)),error("zero or infinity"));ok=select(admit,vector(16,i,i));if(ok!=[1,8],error("trace reduction",ok));print(["all admissible u mod17",ok]);
+z=ellmul(E,G,48);par=-z[1]/(17*z[2]);b=Mod(Col(vector(3,j,polcoef(lift(par),j-1))),17);if(lift(b)!=[0,12,11]~,error("log"));for(i=1,2,u=ok[i];if(f(u)%17||subst(deriv(f(x)),x,u)%17==0||matrank(Mat([b,Mod([0,-1,u]~,17)]))!=2,error("nontransverse",u)));print(["global log/17",lift(b),"local directions mod17",[0,-1,1],[0,-1,8]]);print("PASS all quadratic parameters on the D408 negative norm sextic are rational.");
