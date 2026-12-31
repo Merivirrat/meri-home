@@ -1,0 +1,24 @@
+setrand(408);
+co=polcompositum(x^3-3,x^2+102,1)[1];FC=co[1];F=bnfinit(FC,1);th=co[2];a=co[3];K=bnfinit(z^2+102,1);
+if(th^3!=3||a^2!=-102||!bnfcertify(F)||!bnfcertify(K),error("field"));
+P3=idealprimedec(F,3)[1];
+if(bnfisprincipal(F,P3,0)!=[3,0,0,0]~||F.cyc!=[6,2,2,2]||K.cyc!=[2,2],error("squareclass class group"));
+print(["fields and certified class",FC,F.cyc,K.cyc,"P3 class",bnfisprincipal(F,P3,0)]);
+G=concat([F.tu[2]],concat(F.fu,vector(#F.cyc,i,nfbasistoalg(F,bnfisprincipal(F,idealpow(F,F.gen[i],F.cyc[i]),1)[2]))));if(#G!=7,error("basis size"));
+for(i=1,#G,my(fac=idealfactor(F,G[i]));if(sum(h=1,matsize(fac)[1],fac[h,2]%2),error("not virtual unit")));
+B=vector(6,j,a^((j-1)%2)*th^((j-1)\2));CM=matrix(6,6,i,j,polcoef(lift(B[j]),i-1));if(!matdet(CM),error("relative basis"));
+Nrel(v)={my(c=matsolve(CM,Col(vector(6,i,polcoef(lift(v),i-1)))));norm(Mod(sum(j=1,6,c[j]*Mod(z,z^2+102)^((j-1)%2)*x^((j-1)\2)),x^3-3))};
+vals=vector(2^#G,i,prod(j=1,#G,if(bittest(i-1,j-1),G[j],1)));
+if(sum(i=2,#vals,nfeltispower(F,vals[i],2)),error("dependent basis"));
+S=select(i->nfeltispower(K,Nrel(vals[i]),2),[1..#vals]);print(["norm kernel",#S,apply(i->i-1,S)]);
+\\ Hecke rows: (rational prime, projective type) transposition=1,4cycle=2,double transposition=3,3cycle=4,identity or3=5.
+data=[[2,1],[17,1],[23,1],[5,3],[37,4],[41,1],[7,5],[53,1],[59,2],[61,3],[71,1],[83,2],[101,2],[103,3]];
+leg(v,pr)={my(n=idealval(F,v,pr));if(n%2,error("odd valuation"));if(pr.p==2,return(nfislocalpower(F,pr,v,2)));my(u=nfbasistoalg(F,pr[2]),w=nfmodpr(F,v/u^n,pr));if(!w,error("zero unit"));issquare(w)};
+check(v,p,cl)={my(ps=Vec(idealprimedec(F,p)),kps=idealprimedec(K,p),fk=kps[1].f, groups=if(#kps==1,[ps],my(rs=polrootsmod(z^2+102,p));vector(2,i,select(pr->nfmodpr(F,a,pr)==lift(rs[i]),ps))));
+for(j=1,#groups,my(gs=groups[j],ff=apply(pr->pr.f/fk,gs));if(sum(i=1,#ff,ff[i])!=3,error("degree"));if(cl==4,if(ff!=[3],return(0));next);if(cl==5,if(ff==[3],next);if(ff!=[1,1,1],return(0));if(sum(i=1,3,!leg(v,gs[i])),return(0));next);if(cl==3,if(ff!=[1,1,1],return(0));if(sum(i=1,3,!leg(v,gs[i]))!=2,return(0));next);if(Set(ff)!=[1,2],return(0));my(pr=select(g->g.f==fk,gs)[1]);if(leg(v,pr)!=(cl==1),return(0)));1};
+for(i=1,#data,my(p=data[i][1],ty=data[i][2],old=#S);S=select(j->check(vals[j],p,ty),S);print(["filter",p,ty,old,#S,apply(i->i-1,S)]));
+print(["survivors",#S]);for(i=1,#S,my(v=vals[S[i]]);print(["delta",S[i]-1,lift(v),nfalgtobasis(F,v)]));
+if(#S!=1,error("not unique"));
+delta=vals[S[1]];hits=List();
+for(h=1,16,for(i=-16,16,if(!i||gcd(abs(i),h)!=1,next);my(u0=i/h,v=-(3*(th*u0)^2-2*th*u0+3)/delta,rr);if(!nfeltispower(F,v,2,&rr),next);rr=nfbasistoalg(F,rr);if(rr^2!=v,error("bad square"));my(hh=3*u0^3,tt=if(hh==-1,0,8*hh/(1+hh)^2));listput(hits,[u0,hh,tt,nfalgtobasis(F,rr)])));
+print(["rational parameter hits",Vec(hits)]);

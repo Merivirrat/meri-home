@@ -1,0 +1,25 @@
+1 2 2 0 transposition
+3 17 17 0 transposition
+4 23 23 -3 transposition
+5 23 23 3 transposition
+6 25 5 0 double2
+7 37 37 -5 3cycle
+8 37 37 -5 3cycle
+9 41 41 -9 transposition
+10 41 41 9 transposition
+11 49 7 4 id_or_3
+12 53 53 -3 transposition
+13 53 53 3 transposition
+14 59 59 1 4cycle
+15 59 59 -1 4cycle
+16 61 61 -6 double2
+17 61 61 -6 double2
+18 71 71 -6 transposition
+19 71 71 6 transposition
+20 83 83 5 4cycle
+21 83 83 -5 4cycle
+22 101 101 -1 4cycle
+23 101 101 1 4cycle
+24 103 103 3 double2
+25 103 103 3 double2
+PASS all 24 unramified row entries, 14 rational prime tests and the nontrivial cubic witness
