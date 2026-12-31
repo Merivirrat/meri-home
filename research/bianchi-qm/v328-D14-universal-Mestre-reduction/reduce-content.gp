@@ -1,0 +1,12 @@
+w=Mod(y,y^2+29);K=bnfinit(y^2+29,1);
+C=eval(readstr("v328-model-coefficients.txt")[1]);f=Polrev(apply(a->a[1]+a[2]*w,C),x);
+Id=idealhnf(K,C[1][1]+C[1][2]*w);
+for(i=2,7,Id=idealadd(K,Id,idealhnf(K,C[i][1]+C[i][2]*w)));
+nd=idealnorm(K,Id);
+A=Id~*matdiagonal([1,29])*Id;U=qflllgram(A);b=nfbasistoalg(K,Id*U[,1]);
+if(abs(norm(b))!=nd||idealhnf(K,b)!=Id,error("content generator"));
+F=f/b;
+co=vector(7,i,[polcoef(lift(polcoef(F,i-1)),0,y),polcoef(lift(polcoef(F,i-1)),1,y)]);
+if(!sum(i=1,7,sum(j=1,2,denominator(co[i][j])!=1)),print("integral model PASS"),error("not integral"));
+d=abs(norm(poldisc(F)));D=factor(d);if(factorback(D)!=d,error("discriminant factorization"));
+print("compact model ",co);print("discriminant norm ",D);print("PASS");
