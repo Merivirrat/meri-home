@@ -1,0 +1,4 @@
+D43 surviving rational representatives: [-1, 43] separating split pairs: [(11, -3, 3), (13, 5, 5)]
+D228 surviving rational representatives: [-3, 19] separating split pairs: [(11, -1, 1), (23, 2, -2), (29, -9, 9)]
+D408 surviving rational representatives: [-3, 34] separating split pairs: [(23, -3, 3), (37, -5, -5), (41, -9, 9)]
+PASS source-only finite identification of the known-to-exist conjugation twist.

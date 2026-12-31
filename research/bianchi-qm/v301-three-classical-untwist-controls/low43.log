@@ -1,0 +1,4 @@
+[1849, 130, "T3-square kernel", 0]
+[7396, 151, "T3-square kernel", 2]
+T11=3 kernel 0
+PASS independent exact D43 low-level exclusions.
