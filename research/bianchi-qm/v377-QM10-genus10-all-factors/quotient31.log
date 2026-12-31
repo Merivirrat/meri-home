@@ -1,0 +1,2 @@
+F31 y^3 - y^2 - 10*y + 8 discr 961 cubic conjugate x [Mod(-81/62*y^2 - 27/62*y + 567/31, y^3 - y^2 - 10*y + 8), Mod(27/62*y^2 + 135/62*y + 162/31, y^3 - y^2 - 10*y + 8), Mod(27/31*y^2 - 54/31*y + 108/31, y^3 - y^2 - 10*y + 8)]
+F31 rational model [1, 0, 1, -63927, 6678442] rank 1; F31 torsion order 3, witness order infinite

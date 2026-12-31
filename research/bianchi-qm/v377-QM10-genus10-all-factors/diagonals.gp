@@ -1,0 +1,8 @@
+K=bnfinit(y^2-y+1,1);if(!bnfcertify(K)||K.no!=1,error("Eisenstein"));w=Mod(y,K.pol);s=2*w-1;L=[-1-3*s,-1+3*s,(1-3*s)/3,(1+3*s)/3];
+lc3(pr,a,n)={if(a==0,return(1));my(k=idealval(K,a,pr));if(k%3,return(0));my(pi=nfbasistoalg(K,bnfisprincipal(K,pr)[2]),u=a/pi^k);if(pr.p!=3,return(nfmodpr(K,u,pr)^((pr.p^pr.f-1)/3)==1));nfislocalpower(K,pr,u,3)};
+mem(pr,a,ls)={my(n=#ls);forvec(v=vector(n,i,[0,2]),if(iferr(lc3(pr,a/prod(i=1,n,ls[i]^v[i]),3),ERR,error("input: ",[pr,a,ls,v,ERR])),return(1)));0};
+loc(pr,m)={my(ls=List(),r=if(pr.p==3,2,1),z=2*m,pi=nfbasistoalg(K,bnfisprincipal(K,pr)[2]));if(!mem(pr,-z,Vec(ls)),listput(ls,-z));forstep(rad=0,20,1,for(a=-rad,rad,for(b=-rad,rad,if(max(abs(a),abs(b))!=rad||a+b*w==0,next);for(i=-4,4,my(k=z*(a+b*w)*pi^i);if(k+z==0||!lc3(pr,k*(k+z),3),next);if(!mem(pr,k,Vec(ls)),listput(ls,k));if(#ls==r,return(Vec(ls)))))));if(#ls!=r,error("no local basis",pr));Vec(ls)};
+run(ga,gb,gc)={my(q=(ga-gb)*(gb-gc)*(gc-ga)*(-ga)*(-gb)*(-gc),m=12*s*q,ff=idealfactor(K,6*m),S=Vec(ff[,1]),n=#S+1,V=concat([w],vector(#S,i,nfbasistoalg(K,bnfisprincipal(K,S[i])[2]))),LS=vector(#S,i,loc(S[i],m)),sol=List());print("m=",m," gens=",V," local=",LS);forvec(v=vector(n,i,[0,2]),my(T=prod(i=1,n,V[i]^v[i]),ok=1);for(j=1,#S,if(!mem(S[j],T,LS[j]),ok=0;break));if(ok,listput(sol,v)));if(#sol!=9,error("unexpected Selmer"));print("sel=",#sol," dim ",valuation(#sol,3)," => rank <= ",2*(valuation(#sol,3)-1)," vec ",Vec(sol));};
+run(L[1],L[2],L[3]);run(L[1],L[3],L[4]);
+pil(A,B,C)={my(a=-A*(B-C),b=-B*(C-A),c=-C*(A-B),m=12*s*a*b*c,E=ellinit([0,0,0,0,m^2],K),P=[12*a*b,12*s*a*b*(a-b)]);if(!ellisoncurve(E,P)||ellorder(E,P)!=0||elltors(E)[1]!=3,error("lower"));print("explicit nontorsion and C3 torsion PASS")};
+pil(L[1],L[2],L[3]);pil(L[1],L[3],L[4]);
