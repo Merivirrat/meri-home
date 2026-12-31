@@ -1,0 +1,7 @@
+D6 smooth over K, n=1
+D6 smooth over K, n=3
+D6 smooth over K, n=6
+D10 smooth over K, n=5
+["norm reps", 6, 631]
+["norm reps", 10, 590]
+["norm reps", 22, 542]
