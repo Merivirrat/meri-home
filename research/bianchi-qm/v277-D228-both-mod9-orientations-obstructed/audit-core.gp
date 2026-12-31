@@ -1,0 +1,6 @@
+read("inert-base.gp");
+fieldvals(Z,p)={my(d=ffdeg(Z,p));vector(p^d,i,sum(j=0,d-1,((i-1)\p^j%p)*Z^j))};
+enumcurve(z,p,ec)={my(Xs=fieldvals(z,p),q=#Xs,V=List([[0]]));for(i=1,q,my(x0=Xs[i],rt);if(issquare(x0^3+ec.a6,&rt)&&rt^q==rt,listput(V,[x0,rt]);if(rt,listput(V,[x0,-rt]))));Vec(V)};
+signcheck(q,X,Y,n)={if(!Y,return(0));my(h=x^3-9*X*x^2+4*n^2,rv=Vec(polrootsff(h)));if(!#rv,error("need cubic extension"));my(r=rv[1],yy=27*Y*r^3/(r^3-8*n^2),ec=ellinit([0*n,n^2],n),Q=[r,yy],T=[0*n,n],ff=ellsub(ec,[r^q,yy^q],Q));if(#ff==1,return(0));if(ff==T,return(1));if(ff==ellneg(ec,T),return(2));error("Artin mismatch")};
+classes(P,m,U,p)={my(r=U[2],z=U[1],d=U[3],pass=0);for(j=0,1,my(ok=1);for(i=1,3,my(rr=if(m,-r[i],r[i]),q=p^lcm(ffdeg(z,p),ffdeg(rr,p)),c=if(#P==1,r[i]^0,P[1]-rr));if(!c,c=3*rr^2);if((c/d[i]^j)^((q-1)/2)!=1,ok=0;break));if(ok,pass=bitor(pass,2^j)));pass};
+enumUV(P,Q,U,ii,p,uctx)={my(ec=U[4],inU=uctx[1],uu=elladd(ec,P,Q),v0=ellsub(ec,P,Q),hits=0);for(h=1,#inU,my(A=inU[h]);if(ellmul(ec,A,2)!=uu,next);my(B=ellsub(ec,P,A),Bt=tog(B,ii,1));if(sum(k=1,#Bt,Bt[k]^uctx[2]!=Bt[k]),next);if(ellsub(ec,A,B)!=Q,error("pair discrepancy"));my(ca=classes(A,0,U,p),cb=classes(Bt,1,U,p));for(i=0,1,for(j=0,1,if(bittest(ca,i)&&bittest(cb,j),hits=bitor(hits,2^(2*i+j))))));hits};

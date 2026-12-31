@@ -1,0 +1,9 @@
+read("sel.gp");
+setrand(228);mk(P)={my(e=P.e,p=P.p,h=if(p==3,1+3*e\2,1),u=nfbasistoalg(F,P[2]),B=idealstar(F,idealpow(F,P,h),2),ix=select(i->B.cyc[i]%3==0,[1..#B.cyc]));[P,u,B,ix,h]};
+coords3(cc,h)={my(P=cc[1],u=cc[2],B=cc[3],ix=cc[4],v=idealval(F,h,P),L=ideallog(F,h/u^v,B));Mod(Col(concat([v],vector(#ix,i,L[ix[i]]))),3)};
+liftres(u,P)={my(r=nfmodprlift(F,u,P));if(type(r)=="t_COL",nfbasistoalg(F,r),r)};
+squarerootd(cc,x0)={my(P=cc[1],u=cc[2],m=cc[5],h=x0^3+nu^2,v);if(!h,return(0));v=idealval(F,h,P);if(v%2,return(0));my(hh=h/u^v,r0);if(!issquare(nfmodpr(F,hh,P),&r0),return(0));my(den=2*r0,z=liftres(r0,P));for(j=1,m+3,my(d=h/u^v-z^2);if(!d,break);z+=u^j*liftres(nfmodpr(F,d/u^j,P)/den,P));my(z0=z*u^(v/2),d1=z0-nu,d2=-z0-nu);if(d1==0||d2&&idealval(F,d2,P)<idealval(F,d1,P),d1=d2);if(!d1,return(0));if(h!=z0^2&&idealval(F,h-z0^2,P)-v/2<idealval(F,d1,P)+m,error("Hensel too short"));d1};
+basisloc(cc,dim)={my(P=cc[1],u=cc[2],N=1+#cc[4],B=Mod(matrix(N,0),3),ws=List());for(i=0,1500,if(matrank(B)==dim,break);my(d=-2*nu,ii=if(i,1,0),x0=0);if(i,my(w0=nfbasistoalg(F,Col(vector(8,j,random(9)-4))));if(P.p==2,d=nu*(if(i%3,-2,0)+u^(random(7)-3)*w0);if(!d||!d*(d+2*nu)||coords3(cc,d*(d+2*nu))!=Mod(Col(vector(N,j,0)),3),next),x0=w0*u^(i%6-2);d=squarerootd(cc,x0);if(!d,next)));my(A=concat(B,coords3(cc,d)));if(matrank(A)>matrank(B),B=A;listput(ws,[i,x0,d]);listput(EW,[P,d])));if(matrank(B)!=dim,error("local image",P.p,P.f,matrank(B),dim));print(["local image",P.p,P.f,"rank",dim,"witness ids",apply(r->r[1],Vec(ws))]);B};
+EW=List();SP=Mod(matid(#G),3);for(i=1,#Sf,my(cc=mk(Sf[i]),W=basisloc(cc,Sdata[i][2]),M=Mat(apply(g->coords3(cc,g),G)),Z=if(Sdata[i][2]==0,M*SP,matker(W~)~*M*SP));if(matsize(Z)[1]&&Z!=0*Z,SP=SP*matker(Z));print(["remaining",matsize(SP)[2]]));
+sp=matsize(SP)[2];sdual=sp-TAM;print(["FULL Sel(phi),dual,rankUpper",sp,sdual,sp+sdual-1,lift(SP)]);
+

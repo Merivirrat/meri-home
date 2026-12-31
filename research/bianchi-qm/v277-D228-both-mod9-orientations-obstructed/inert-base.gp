@@ -1,0 +1,13 @@
+read("joint-base.gp");
+CM=matrix(12,12,i,j,polcoef(lift(wH^((j-1)%4)*rtH^((j-1)\4)),i-1));dc=matsolve(CM,Col(vector(12,i,polcoef(lift(dh),i-1))));if(sum(i=1,12,dc[i]*wH^((i-1)%4)*rtH^((i-1)\4))!=dh,error("relative Sel2"));
+fd(v,t)=sum(i=1,12,dc[i]*v^((i-1)%4)*t^((i-1)\4));
+ev(v,r)=subst(lift(v),y,r);
+evw(v,r)=subst(lift(v),z,r);
+poz(xs,x)={for(i=1,#xs,if(xs[i]==x,return(i)));error("not in roots")};
+sgn9(q,X,Y,n)={if(!Y,return(0));my(h=x^3-9*X*x^2+4*n^2,zp=Mod(x,h),fq=zp^q);if(fq==zp,return(0));my(v=27*Y*zp^3/(zp^3-8*n^2));if(v^2!=zp^3+n^2,error("lift y"));if(fq==2*n*(n-v)/zp^2,return(1));if(fq==2*n*(n+v)/zp^2,return(2));error("Frob sign")};
+options(k,inf,T,q)={my(t0=T[3],A=T[4],B=T[5],C=T[6],d=T[7],n=T[8],sc=T[9],want=T[10],et=T[11]);if(!inf&&k==t0,return(if(want,[],[[0*et,[0]]])));my(u=if(inf,0,1/(k-t0)),v=A*u^2+B*u+C,V=if(!v,[0*et],Vec(polrootsff(x^3-v))),ans=List());for(i=1,#V,my(W=V[i]);if(W^q!=W,next);my(X=4*A*W/d^2,Y=4*A*(2*A*u+B)/d^3);if(Y^2!=X^3-n^2/27,error("curve"));if(sgn9(q,X,Y,n)!=want,next);my(P=[0]);if(X,my(c=-n^2/27);P=[(X^3+4*c)/(X^2*sc^2),Y*(X^3-8*c)/(X^3*sc^3)];if(P[2]^2!=P[1]^3+(n/sc^3)^2,error("point isogeny")));listput(ans,[W*if(inf,1,k-t0),P]));Vec(ans)};
+ffdeg(x,p)={my(z=x^p,n=1);while(z!=x,z=z^p;n++;if(n>100,error("large residue degree")));n};
+bitsok(P,sgn,tr,ww,dhs,p,rg)={my(xv=if(#P==1,0,if(sgn,-P[1],P[1])),V=3);for(i=1,3,my(rr=tr[i],hh=if(sgn,-rr,rr),q=p^lcm(ffdeg(ww,p),ffdeg(rr,p)),h=if(#P==1,et0,xv-hh));if(!h,h=3*hh^2);if(h^q!=h,error("residue descent",p,q));my(b=h^((q-1)/2)!=1,d=dhs[i]^((q-1)/2)!=1);if(b,V=bitand(V,if(d,2,0)),if(d,V=bitand(V,1))));V};
+twom(P,ec,q)={my(c=ec.a6,roots=if(#P==1,Vec(polrootsff(x^3+c)),Vec(polrootsff(x^4-4*P[1]*x^3-8*c*x-4*P[1]*c))),out=List());if(#P==1,listput(out,[0]));for(i=1,#roots,my(r=roots[i],rr);if(r^q!=r||!issquare(r^3+c,&rr),next);for(h=0,(rr!=0),my(w=if(h,-rr,rr),Q=[r,w]);if(w^q==w&&ellmul(ec,Q,2)==P,listput(out,Q))));Vec(out)};
+tog(P,ii,sg)={if(#P==1,return(P));[-P[1],sg*ii*P[2]]};
+hflags(P,Q,U,ii,p)={my(e=U[4],z=U[1],q=p^ffdeg(z,p),nt=e.a6,ec=ellinit([0*nt,-nt],nt),aa=elladd(e,P,Q),bb=tog(ellsub(e,P,Q),ii,1),A=twom(aa,e,q),B=twom(bb,ec,q),out=0);for(i=1,#A,my(jp=bitsok(A[i],0,U[2],z,U[3],p,0));if(!jp,next);for(j=1,#B,my(V=tog(B[j],ii,-1));if(elladd(e,A[i],V)!=P,next);my(jm=bitsok(V,1,U[2],z,U[3],p,0));for(k=0,1,for(l=0,1,if(bittest(jp,k)&&bittest(jm,l),out=bitor(out,2^(2*k+l)))))));out};
