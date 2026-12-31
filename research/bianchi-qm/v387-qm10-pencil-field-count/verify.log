@@ -1,0 +1,3 @@
+squarefree n<=50000 all local tests agree. |D|<=50000 all,eligible [1181, 599]
+upper truncated constants: support, all fields, eligible fields [0.37813726120835339342512214259834302466, 0.072238486221407134121308711203928738202, 0.036119243110703567060654355601964369101]
+relative omitted Euler tail < 0.000002
