@@ -1,0 +1,50 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+v(T) at each prime[4, 7]
+m=1 t=2 classes [2, 2]
+m=1 t=6 classes [2, 2]
+m=1 t=10 classes [2, 2]
+m=1 t=14 classes [2, 2]
+m=2 t=4 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+matrix inverse denom 7
+wprec [114, 114, 114, 115, 114] vals [0, 0] CLASS 2
+rootprec 176
+S certificate [176, 5]
+matrix inverse denom 7
+wprec [118, 119, 116, 114, 114] vals [24, 12] CLASS 2
+m=2 t=12 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+matrix inverse denom 7
+wprec [114, 114, 114, 115, 114] vals [0, 0] CLASS 2
+rootprec 176
+S certificate [176, 5]
+matrix inverse denom 7
+wprec [118, 119, 116, 114, 114] vals [24, 12] CLASS 2
+m=2 t=20 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+matrix inverse denom 7
+wprec [114, 114, 114, 115, 114] vals [0, 0] CLASS 2
+rootprec 176
+S certificate [176, 5]
+matrix inverse denom 7
+wprec [118, 119, 116, 114, 114] vals [24, 12] CLASS 2
+m=2 t=28 classes [0, 2]
+rootprec 184
+S certificate [184, 0]
+matrix inverse denom 7
+wprec [114, 114, 114, 115, 114] vals [0, 0] CLASS 2
+rootprec 176
+S certificate [176, 5]
+matrix inverse denom 7
+wprec [118, 119, 116, 114, 114] vals [24, 12] CLASS 2
+PASS dual local: finite layer 2-adic nu=m; z is locally zero, so this is NOT full exclusion
+syldeg 128
+total 128
+binary z [1, 0, 1, 1, 1] #reps and orders 8 [4, 4, 4, 4, 4, 4, 4, 4]
+[11, 7, 2, [1, 1, 0, 0, 0, 1, 1, 1]]
+[13, 5, 2, [0, 0, 1, 1, 1, 1, 1, 1]]
+[19, 7, 4, [0, 1, 1, 1, 1, 1, 1, 1]]
+[43, 8, 2, [1, 1, 0, 0, 1, 1, 1, 1]]
