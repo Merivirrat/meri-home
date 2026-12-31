@@ -1,0 +1,5 @@
+mod 8 two CM Frobenius roots [(0, 3), (5, 5)] principal-unit parts [(3, 0), (3, 0)]
+mod 16 two CM Frobenius roots [(0, 11), (5, 5)] principal-unit parts [(11, 0), (11, 0)]
+mod 32 two CM Frobenius roots [(5, 21), (16, 11)] principal-unit parts [(11, 16), (27, 16)]
+mod 64 two CM Frobenius roots [(5, 21), (48, 43)] principal-unit parts [(43, 48), (59, 16)]
+PASS exact CM reduction, cubic disc and splitting, scalar 3 mod 8, no admissible elliptic trace.

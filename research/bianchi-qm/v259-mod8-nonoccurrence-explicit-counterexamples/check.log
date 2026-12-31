@@ -1,0 +1,2 @@
+PASS cubic irreducibility/discriminant, F41 splitting, cyclotomic sign and compatible character checks at levels 16 through 4096.
+PASS local elliptic degree obstruction: [(-10, 80), (-2, 56), (6, 32)]
