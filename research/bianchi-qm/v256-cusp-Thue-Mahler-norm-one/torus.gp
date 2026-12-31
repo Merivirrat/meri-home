@@ -1,0 +1,11 @@
+read("cert-H.gp");
+beta=Mod(x,pa);tC=k0/3;if(subst(f0,x,tC)!=0,error("bad generator"));relZ(i)=sum(k=0,6,polcoef(lift(polcoef(Z,k,x)),i,z)*tC^k);
+asub=-relZ(0)/relZ(1);if(asub^2-asub+8!=0,error("base map"));as=(22-63*asub)/3;bs=(2177*asub-22513)/108;ee=(k0^3-as*k0-2*bs)/(3*k0^2+as);ss=k0-ee;if(ee^3+as*ee+bs!=0||ss^2!=3*ee^2+as,error("pair"));etac=(3*ee-2*ss)/(3*ee+2*ss);
+powmat=matrix(12,12,i,j,polcoef(lift(k0^(j-1)),i-1,x));kt=2*ee-k0;kkvec=matsolve(powmat,vector(12,i,i==2)~);btau=sum(i=1,12,kkvec[i]*kt^(i-1));tau(xa)=subst(lift(xa),x,btau);
+if(tau(k0)!=kt||tau(ee)!=ee||tau(ss)!=-ss||tau(asub)!=asub||tau(btau)!=beta,error("bad quadratic involution"));
+SH=concat(apply(p->Vec(idealprimedec(BH,p)),[2,5,101]));UU=bnfunits(BH,SH);Elist=apply(u->nfbasistoalg(BH,nffactorback(BH,u)),UU[1]);rankH=#Elist-1;if(BH.tu[1]!=2||rankH!=23,error("expected rank"));NormM=matrix(rankH+1,rankH+1);for(j=1,rankH,NormM[,j]=bnfisunit(BH,Elist[j]*tau(Elist[j]),UU));NormM[rankH+1,rankH+1]=-2;KB=matkerint(NormM);BL=KB[1..rankH,];if(matsize(BL)!=[23,10],error("relative rank"));g0(v)=prod(i=1,rankH,Elist[i]^v[i]);
+unitgens=vector(10,j,g0(BL[,j]));if(prod(i=1,10,unitgens[i]*tau(unitgens[i])==1)!=1,error("wrong norm-one generators"));print(["certified free norm-one kernel basis columns",BL]);print(["torsion",-1,"rank",matsize(BL)[2],"H S rank",rankH,"Hclass",BH.no]);
+normcoord(u)={my(v=bnfisunit(BH,u,UU));if(#v!=rankH+1,error("not S unit"));my(c=matinverseimage(BL,v[1..rankH]));if(#c!=10||denominator(c)!=1,error("not lattice element"));my(s0=v[rankH+1]%2);if((-1)^s0*prod(i=1,10,unitgens[i]^c[i])!=u,error("coordinate failure"));concat(c~,s0);};
+toz(k)=(k-ee-ss)/(k-ee+ss);
+zzof(u,v,w)=if(!w,1,toz(3*(u+v*asub)/w));
+read("survivors.gp");print(["c unit coordinates",normcoord(etac)]);print(["controls infinity",normcoord(1)]);for(i=1,#SURV,my(v=SURV[i],zz=zzof(v[1],v[2],v[3]),vs=normcoord(zz));if(#bnfisunit(BH,1-etac*zz^4,UU)!=rankH+1,error("not good"));print(["control",v,vs,vecmax(abs(vs[1..10]))]));
