@@ -1,0 +1,2 @@
+aT=Mod(subst(lift(aT),x,y),TT.pol);th=Mod(subst(lift(th),x,y),TT.pol);
+{for(pj=1,2,my(p=[2,3][pj],ps=idealprimedec(TT,p),U=if(p==2,[aT],[4,1+3*aT]),g=concat([p],U),Lams=vector(3^#g,j,prod(k=1,#g,g[k]^((j-1)\3^(k-1)%3))),t0=if(p==2,0,12*aT),X=D9*(t0-th));my(ms=select(lam->prod(i=1,#ps,nfislocalpower(TT,ps[i],lam*X,3)),Lams));if(!#ms,error("missing local witness"));my(lam=ms[1],c= cv4(lam));if(c[2]||c[3]||c[4],error("lambda not base"));print(["certified local witness",p,if(p==2,0,12*A),c[1],apply(P->idealval(TT,lam*X,P),ps),apply(P->nfislocalpower(TT,P,lam*X,3),ps)]))}

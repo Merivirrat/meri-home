@@ -1,0 +1,2 @@
+["certified local witness", 2, 0, Mod(z, z^2 - z + 11), [0, 0], [1, 1]]
+["certified local witness", 3, Mod(12*z, z^2 - z + 11), Mod(108*z + 36, z^2 - z + 11), [6, 3], [1, 1]]
