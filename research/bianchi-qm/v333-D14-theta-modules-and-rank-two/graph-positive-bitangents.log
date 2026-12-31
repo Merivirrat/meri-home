@@ -1,0 +1,14 @@
+slope degrees powers [[1, 8], [1, 1], [3, 8], [12, 1], [15, 1]]
+verified orbit 1
+rational slope/intercept [-31624560000/2645215029691, 962530800/15652159939] contact quadratic x^2 + 134333316962/29578128525*x + 6106963482260264/512441076695625 discriminant class -7
+reduced x + 1
+verified orbit 12
+reduced x^12 - 6*x^11 + 33*x^10 - 110*x^9 + 355*x^8 - 826*x^7 + 1821*x^6 - 2968*x^5 + 4555*x^4 - 4940*x^3 + 4469*x^2 - 2384*x + 932
+subfield 1 x
+subfield 2 x^2 + 1
+subfield 6 x^6 - 2*x^5 + 5*x^4 + 45*x^2 + 34*x + 57
+verified orbit 15
+reduced x^15 - 5*x^13 - 20*x^12 + 85*x^11 - 170*x^10 + 135*x^9 + 310*x^8 - 1035*x^7 + 1850*x^6 - 2043*x^5 + 1380*x^4 - 520*x^3 + 100*x^2 - 20*x + 8
+same Tu pair field 1
+total 28
+

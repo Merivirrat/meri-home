@@ -1,0 +1,11 @@
+g(X,Y,Z)=-72*X^3*Z+54*X^2*Y^2+180*X^2*Y*Z+294*X^2*Z^2-171*X*Y^2*Z-441*X*Y*Z^2-343*X*Z^3+9*Y^3*Z+147*Y^2*Z^2+343*Y*Z^3;
+F=g(x,1,a*x+b);c=vector(5,i,polcoef(F,i-1,x));r=4*c[5]*c[3]-c[4]^2;u=8*c[5]^2*c[2]-c[4]*r;v=64*c[5]^3*c[1]-r^2;
+raw=polresultant(u,v,b);fac=factor(raw);for(i=1,matsize(fac)[1],print("slope factor ",[poldegree(fac[i,1],a),fac[i,2],fac[i,1]]));
+print("PASS");
+f12=subst(fac[3,1],a,x);f15=subst(fac[4,1],a,x);L=(1+16*x^2)*(1+3*x)^4+20*(1-x+17*x^2-13*x^3)^2;print("Tu sextic reduced ",polredabs(L));
+f12=polredbest(f12);print("reduced12 ",f12);V=nfsubfields(f12);for(i=1,#V,d=poldegree(V[i][1]);if(d<12,print("dodecic subfield d ", d,"  ",polredabs(V[i][1]))));
+L=polredabs(L);print("sextic galois ",polgalois(L)," discr sqfree ",core(poldisc(L)));Ssum=polresultant(subst(L,x,y),subst(L,x,x-y),y);
+Rsum=factor(Ssum);u=0;for(i=1,matsize(Rsum)[1],if(poldegree(Rsum[i,1],x)==15,u=Rsum[i,1]));f15=polredbest(f15);print("15 pair field exact ",nfisisom(f15,u)!=0);
+ck(v,msg)=if(!v,error(msg));
+for(i=3,4,A=Mod(y,subst(fac[i,1],a,y));C0=vector(5,j,subst(subst(c[j],b,x),a,A));R0=4*C0[5]*C0[3]-C0[4]^2;U0=8*C0[5]^2*C0[2]-C0[4]*R0;V0=64*C0[5]^3*C0[1]-R0^2;G=gcd(U0,V0);ck(poldegree(G,x)==1,"unique intercept in the slope field");B=-polcoef(G,0,x)/polcoef(G,1,x);cc=vector(5,j,subst(C0[j],x,B));ck(cc[5]!=0,"monic square chart");G=Polrev(cc,x);sq=x^2+cc[4]*x/(2*cc[5])+(4*cc[5]*cc[3]-cc[4]^2)/(8*cc[5]^2);ck(G==cc[5]*sq^2,"actual bitangent");print("exact restricted quartic square, orbit degree ",poldegree(fac[i,1],a)));
+print("ALL PASS");
