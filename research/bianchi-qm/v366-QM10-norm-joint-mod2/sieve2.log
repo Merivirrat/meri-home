@@ -1,0 +1,6 @@
+[11, 15, 61440]
+[17, 21, 60945]
+retained 1 [0, 9]
+retained 2 [0, 3]
+t0 masks at17 [[0, 8704], [0, 17408], [0, 34816]]
+F7 point not divisible by 2 PASS

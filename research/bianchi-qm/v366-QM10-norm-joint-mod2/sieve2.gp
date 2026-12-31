@@ -1,0 +1,16 @@
+GN=[[Mod(-155/81*y^2 + 365/27*y + 43/3, y^3 - 3), Mod(620/81*y^2 - 1460/27*y + 14372/243, y^3 - 3)], [Mod(2280949/57132*y^2 + 3302647/57132*y + 523621/6348, y^3 - 3), Mod(-1557888167/2628072*y^2 - 2255707901/2628072*y - 9729562381/7884216, y^3 - 3)]];
+g7(u)=[-3*(u+1)^2/4,9*u^2/8+9*u/4-9/28];
+Y=varhigher("Y",x);
+qr(elt,q)=if(elt==0,error("zero symbol"),elt^((q-1)/2)!=1);
+xd(e,aa,q,P)={if(#P==1,return(vector(#e)));vector(#e,i,qr(if(P[1]==e[i],3*e[i]^2+2*aa[1]*e[i]+aa[2],P[1]-e[i]),q))};
+addv(U,V)=(U+V)%2;
+bits(C,G,T)={my(Z=vector(#C),mask=0);for(i=0,3,if(addv(if(bittest(i,0),G,Z),if(bittest(i,1),T,Z))==C,mask+=2^i));mask;};
+rootfield(e,p)={for(j=1,6,if(e^(p^j)==e,return(j)));error("root field")};
+sieve(p)={my(ft=ffgen(ffinit(p,6),'v),s=polrootsmod(Y^2+3,ft)[1],zz=(s-1)/2,A=-1-3*s,L3=(1-3*s)/3,B=(1+3*s)/3,A0=Pol([1,0]),S0=A+B,eta0=A*B/(A*B)^p,kc=(3*s-13)/14,gam=polrootsmod(Y^3-kc,ft)[1],hh=polrootsmod(Y^3-3,ft),cN=124/27,c7=81/28,ns=[-27,-18*cN,-3*cN^2],es=[9,6*c7,c7^2],en=polrootsmod(Y^3+ns[1]*Y^2+ns[2]*Y+ns[3],ft),ee=polrootsmod(Y^3+es[1]*Y^2+es[2]*Y+es[3],ft),mark=List(),wits=List(),allmask=0);
+if(p%3!=2||p<=3||p==7||p==31,error("prime condition"));if(#hh!=3||#en!=3||#ee!=3,error("split extension"));for(t=0,p,my(rr=if(t==p,L3/A,(1-t/A)/(1-t/L3)),zzr=polrootsmod(Y^3-rr,ft));for(j=1,#zzr,my(z=zzr[j]);if(z^(p^2)!=z,next);my(Z=z*z^p,H=z/z^p,h=eta0*H^3,vv=if(t==p,(S0-S0^p),2*(1-h)*t-(S0-h*S0^p))/(A-B),yn=if(t==p,(1+3*Z^3),(9*Z^3-1)*t-(3*Z^3+1)),gn=15,ge=15);if(yn^2!=-243*Z^6+286*Z^3-27,error("norm point"));
+for(kk=1,3,my(ht=hh[kk],q=p^rootfield(ht,p),ert=select(a->a^q==a,en),X=ht*Z,P=if(X==1,[0],[cN*X/(X-1)^2,cN*yn/(3*(X-1)^3)]),G=vector(2,i,apply(b->subst(lift(b),y,ht),GN[i])));if(#P>1&&(P[1]^q!=P[1]||P[2]^q!=P[2]||P[2]^2!=P[1]^3+ns[1]*P[1]^2+ns[2]*P[1]+ns[3]),error("N model"));my(K=xd(ert,ns,q,P),L1=xd(ert,ns,q,G[1]),L2=xd(ert,ns,q,G[2]),Lout=List());my(b=bits(K,L1,L2));gn=bitand(gn,b));
+for(kk=0,2,my(gg=gam*zz^kk,uu=gg+1/gg,q=p^rootfield(uu,p),ert=select(a->a^q==a,ee),X=gg*H,u=X+1/X,w=vv*(X-1)/X^2,P=if(u==2,[0],[c7/(u-2),c7*w/(u-2)^2]),GG=g7(uu),rr=gg*zz,GG2=g7(rr+1/rr));if(#P>1&&(P[1]^q!=P[1]||P[2]^q!=P[2]||P[2]^2!=P[1]^3+es[1]*P[1]^2+es[2]*P[1]+es[3]),error("7 model"));my(K=xd(ert,es,q,P),L1=xd(ert,es,q,GG),L2=xd(ert,es,q,GG2),Lout=List());my(b=bits(K,L1,L2));ge=bitand(ge,b));
+my(b=0);for(i=0,3,for(k=0,3,if(bittest(gn,i)&&bittest(ge,k),b+=2^(4*i+k))));allmask=bitor(allmask,b);listput(wits,[t,b]);));print([p,#wits,allmask]);[allmask,Vec(wits)]};
+raw11=sieve(11);raw17=sieve(17);allm=bitand(raw11[1],raw17[1]);if(raw11[1]!=61440||allm!=57344,error("local mask"));
+for(j=1,2,R=[raw11,raw17][j];B=Set([v[1]|v<-R[2],bitand(v[2],allm)]);print("retained ",j," ",B));print("t0 masks at17 ",select(v->v[1]==0,raw17[2]));
+F=nfinit(y^3-147*y+637);u=Mod(y,F.pol)/7;c=81/28;e=ellinit([0,9,0,6*c,c^2],F);P=g7(u);if(!ellisoncurve(e,P)||ellisdivisible(e,P,2),error("F7 primitive"));print("F7 point not divisible by 2 PASS");
