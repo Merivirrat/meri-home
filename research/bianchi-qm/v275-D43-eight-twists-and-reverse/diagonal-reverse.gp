@@ -1,0 +1,11 @@
+read("sigma.gp");
+cv0(v)={my(lo=matinverseimage(V,Col(vector(8,i,polcoef(lift(v),i-1)))));if(!#lo,error("not in fixed field"));sum(i=1,4,lo[i]*zz^(i-1))};
+em0(v)=subst(lift(v),z,w);
+norm0(v)=cv0(v*sigc(v));
+redcube(v)={my(fac=idealfactor(F0,v),pu=1,c0=1);for(i=1,matsize(fac)[1],my(q=fac[i,1],e=fac[i,2],p=nfbasistoalg(F0,bnfisprincipal(F0,q,1)[2]),j=floor((e+1)/3));pu*=p^j;c0*=p^(e-3*j));my(uc=bnfisunit(F0,v/(pu^3*c0)));if(#uc!=3,error("units"));for(i=1,2,pu*=F0.fu[i]^floor((uc[i]+1)/3));if(uc[3],pu*=F0.tu[2]);[v/pu^3,pu]};
+if(!nfeltispower(F,aa/sigc(aa),3)||!nfeltispower(F,bb/sigc(bb),3),error("not descend diagonal"));
+Aa=redcube(norm0(aa)^2)[1];Ba=redcube(norm0(bb)^2)[1];
+if(!nfeltispower(F,aa/em0(Aa),3,&sa)||!nfeltispower(F,bb/em0(Ba),3,&sb),error("bad diagonal descent"));
+sa=nfbasistoalg(F,sa);sb=nfbasistoalg(F,sb);print(["reduced diagonal",Aa,Ba,nfalgtobasis(F0,Aa),nfalgtobasis(F0,Ba)]);
+print(["scale equality",aa==em0(Aa)*sa^3,bb==em0(Ba)*sb^3]);
+print(["A emb",nfeltembed(F0,Aa),"B emb",nfeltembed(F0,Ba),"units",apply(u->nfeltembed(F0,u),F0.fu)]);

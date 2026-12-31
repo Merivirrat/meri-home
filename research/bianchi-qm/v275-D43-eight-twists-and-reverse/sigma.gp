@@ -1,0 +1,11 @@
+read("torsor.gp");
+sigc(v)=subst(lift(v),y,1/r);
+print(["same cubic a3 class under sigma",nfeltispower(F,sigc(a3)/a3,3),"norm",norm(a3)]);
+print(["phi raw Galois action",Mat(vector(2,i,Col(sqbits(sigc(sg[i])))))]);
+csg=0;if(!nfeltispower(F,sigc(a3)/a3,3,&csg),error("no descend"));csg=nfbasistoalg(F,csg);if(csg*sigc(csg)!=1,error("norm"));ks=if(csg==-1,2*aT-1,1+1/csg);if(sigc(ks)/ks!=csg,error("Hilbert90"));nuv=a3/ks^3;if(sigc(nuv)!=nuv,error("not invariant"));
+w=r+1/r;F0=bnfinit(z^4-3*z^3+3*z^2+15*z-18,1);zz=Mod(z,F0.pol);V=matrix(8,4,i,j,polcoef(lift(w^(j-1)),i-1));vv=matinverseimage(V,Col(vector(8,i,polcoef(lift(nuv),i-1))));nu0=sum(i=1,4,vv[i]*zz^(i-1));print(["descended nu",nu0,"factor",apply(q->[q[1].p,q[2]],Vec(idealfactor(F0,nu0)~))]);
+my(fac=idealfactor(F0,nu0));sv=prod(i=1,matsize(fac)[1],nfbasistoalg(F0,bnfisprincipal(F0,fac[i,1],1)[2])^(fac[i,2]\3));nu0/=sv^3;ks*=subst(lift(sv),z,w);my(fac=idealfactor(F0,nu0));print(["nu reduced",nu0,"factor",apply(q->[q[1].p,q[2]],Vec(fac~))]);
+comp(c,dplus)={my(src=c/(-27),E0=ellinit([0,src],F0),EE0=ellinit([0,c],F0),sf=Vec(idealfactor(F0,E0.disc)[,1]),mn=0,fin=[]);for(j=1,#sf,my(l=elllocalred(E0,sf[j]),k=elllocalred(EE0,sf[j]),r=k[4]/l[4]*idealnorm(F0,sf[j])^idealval(F0,k[3][1]/l[3][1],sf[j]));mn+=valuation(r,3);fin=concat(fin,r));my(real=sum(i=1,F0.sign[1],nfeltsign(F0,src)[i]>0),cx=F0.sign[2],h0s=nfeltispower(F0,src,2),h0d=nfeltispower(F0,c,2),ratio=mn-real-cx+h0s-h0d,dual=dplus-ratio,upper=dplus+dual-h0s-h0d);print(["Selphi dual bound",dplus,dual,upper,"Cassels",fin,-real,-cx,h0s-h0d,ratio]);};
+comp(nu0^2,2);comp(nu0^2*(-43)^3,0);
+fac=idealfactor(F0,nu0);pu=prod(i=1,matsize(fac)[1],nfbasistoalg(F0,bnfisprincipal(F0,fac[i,1],1)[2])^fac[i,2]);uc=bnfisunit(F0,nu0/pu);if(#uc!=3,error("not unit"));ss0=prod(i=1,2,F0.fu[i]^floor((uc[i]+1)/3));nu0/=ss0^3;ks*=subst(lift(ss0),z,w);print(["small nu",nu0,nfalgtobasis(F0,nu0),"unit exps",uc,"scale verified",subst(lift(nu0),z,w)*ks^3==a3]);
+print(["Eplus a6",nu0^2,"Eminus a6",nu0^2*(-43)^3]);

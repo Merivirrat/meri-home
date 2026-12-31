@@ -1,0 +1,19 @@
+read("defect.gp");read("reverse-ref.gp");
+T=bnfinit(subst(F4[1],x,y),1);if(!bnfcertify(T)||#T.cyc,error("cusp class group"));rt=Mod(y,T.pol);aT=subst(lift(F4[2]),x,rt);th=subst(lift(F4[3]),x,rt)/3;
+if(aT^2-aT+11,error("wrong field"));
+thpol=x^4+2*Ealt[4]/9*x^2+4*Ealt[5]/27*x-Ealt[4]^2/243;
+if(sum(i=0,4,subst(lift(polcoef(thpol,i)),z,aT)*th^i),error("cusp"));
+S=concat(concat(Vec(idealprimedec(T,2)),Vec(idealprimedec(T,3))),Vec(idealprimedec(T,337)));G=concat(T.fu,apply(q->nfbasistoalg(T,bnfisprincipal(T,q,1)[2]),S));if(T.tu[1]%3==0,error("extra roots"));
+MT=matrix(8,8,i,j,polcoef(lift(th^((j-1)\2)*if(j%2,1,aT)),i-1));
+cv4(u)={my(v=matsolve(MT,Col(vector(8,i,polcoef(lift(Mod(u,T.pol)),i-1)))));vector(4,i,v[2*i-1]+a*v[2*i])};
+norm4(u)={my(v=cv4(u));norm(Mod(sum(i=1,4,v[i]*x^(i-1)),thpol))};
+KG=concat(concat(Vec(idealprimedec(K,2)),Vec(idealprimedec(K,3))),Vec(idealprimedec(K,337)));if(!bnfcertify(K)||#K.cyc,error("K class"));N=apply(v->norm4(v),G);NM=Mod(matrix(#KG,#G,i,j,idealval(K,N[j],KG[i])),3);kerN=matker(NM);H=vector(matsize(kerN)[2],j,prod(i=1,#G,G[i]^lift(kerN[i,j])));if(!prod(i=1,#H,nfeltispower(K,norm4(H[i]),3)),error("norm-one"));HC=apply(cv4,H);print(["S basis",#G,"norm kernel",#H]);
+vecs=[[1,0],[0,1],[1,1],[1,2]];
+lineindex(v)={my(w=Vec(lift(Mod(v,3))));if(w[1]==2||(w[1]==0&&w[2]==2),w=lift(Mod(2*w,3)));for(i=1,4,if(w==vecs[i],return(i)));error("line",w)};
+getpoint(E,v,P,Q)=elladd(E,ellmul(E,P,v[1]),ellmul(E,Q,v[2]));
+coords(E,Z,P,Q)={for(i=0,2,for(j=0,2,if(getpoint(E,[i,j],P,Q)==Z,return([i,j]))));error("no coords")};
+ord3(ap,q)={my(ord=1);for(a0=0,2,for(b0=0,2,for(c0=0,2,for(d0=0,2,my(M=Mod([a0,b0;c0,d0],3));if(matdet(M)==Mod(q,3)&&trace(M)==Mod(ap,3),my(V=M,n=1);while(V!=Mod(matid(2),3),V=V*M;n++);ord=lcm(ord,n))))));ord};
+LIFT=List();
+{for(i=1,#OBS,my(r=OBS[i],q=r[2],p=if(issquare(q),sqrtint(q),q),f=if(issquare(q),2,1));if(p==337,next);if(prod(k=1,#HC,prod(h=1,4,denominator(Vec(lift(HC[k][h])))%p!=0))==0,next);my(Pr=select(P->idealhnf(K,P)[1,2]==r[3],Vec(idealprimedec(K,p)))[1],ap=ellap(Ealt,Pr),target=ellap(E,Pr)+3*r[4]);if((target-ap)%3,error("not reverse3",i));my(obs=(target-ap)/3%3,ord=ord3(ap,q),u=ffgen(ffinit(p,f*ord,z0)),a0=if(f==1,-r[3]*u^0,-polcoef(factor((z^2-z+11)*u^0)[1,1],0)),aa=subst(lift(Ealt[4]),z,a0),bb=subst(lift(Ealt[5]),z,a0),EE=ellinit([aa,bb],u),Dpoly=3*x^4+6*aa*x^2+12*bb*x-aa^2,FF=factor(Dpoly),rr=vector(4,i0,-polcoef(FF[i0,1],0)));if(matsize(FF)[1]!=4,error("not split",p,q,ord));my(P=[rr[1],sqrt(rr[1]^3+aa*rr[1]+bb)],Q0=[rr[2],sqrt(rr[2]^3+aa*rr[2]+bb)],zp=ellweilpairing(EE,P,Q0,3));if(zp==1||zp^3!=1,error("pair",p));my(GG=Mat([Col(coords(EE,apply(x->x^q,P),P,Q0)),Col(coords(EE,apply(x->x^q,Q0),P,Q0))]),perm=vector(4,j,lineindex(GG*Col(vecs[j]))),X=vector(4,j,getpoint(EE,vecs[j],P,Q0)[1]/3));if(matdet(Mod(GG,3))!=Mod(q,3)||trace(Mod(GG,3))!=Mod(ap,3),error("Frobenius",p,GG,ap));my(st=List(),ans=vector(#H));for(j=1,4,if(setsearch(Set(Vec(st)),j),next);my(orb=List([j]),k=perm[j]);while(k!=j,listput(orb,k);k=perm[k]);for(k=1,#orb,listput(st,orb[k]));my(e=#orb,v=vecs[j],gv=GG*Col(v),lam=(v[1]*gv[2]-v[2]*gv[1])%3);if((q^e)%3!=1,if(lam,error("nonzero odd"));next);for(k=1,#H,my(d=sum(h=1,4,subst(lift(HC[k][h]),z,a0)*X[j]^(h-1)));if(d==0,error("zero D residue",i,k));my(val=d^((q^e-1)/3),m=if(val==1,0,if(val==zp,1,if(val==zp^2,2,error("not cube root")))));ans[k]=(ans[k]-lam*m)%3));listput(LIFT,[r[1],q,r[3],ap,target%9,obs,ans]);)}
+MM=Mod(matrix(#LIFT,#H,i,j,LIFT[i][7][j]),3);rhs=Mod(Col(vector(#LIFT,i,LIFT[i][6])),3);print(["rows/rank/aug",#LIFT,matrank(MM),matrank(concat(MM,rhs))]);if(matrank(MM)!=#H||matrank(concat(MM,rhs))!=#H,error("not unique"));
+sol=matsolve(MM,rhs);Drev=prod(j=1,#H,H[j]^lift(sol[j]));print(["solution",lift(sol),"Drev",Drev,"norm",norm4(Drev),"relative basis",cv4(Drev),"thpol",thpol]);print(["basis H",H]);print(["derived rows",Vec(LIFT)]);

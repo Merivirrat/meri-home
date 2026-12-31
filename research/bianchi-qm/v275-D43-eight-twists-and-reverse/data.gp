@@ -1,0 +1,2 @@
+read("reverse-g1.gp");
+F=T;r=rt;g=gg0;origb=bf;sc=prod(i=1,matsize(idealfactor(F,origb))[1],my(fac=idealfactor(F,origb),q=fac[i,1],e=fac[i,2]);nfbasistoalg(F,bnfisprincipal(F,q,1)[2])^(e\6));b=origb/sc^6;if(!nfeltispower(F,-27*b,2,&a3),error("wrong twist"));a3=nfbasistoalg(F,a3);E=ellinit([0,b],F);Ep=ellinit([0,-27*b],F);print(["normalized b primes",apply(i->[i[1].p,i[2]],Vec(idealfactor(F,b)~)),"a3 norm",norm(a3),"conductor norm",idealnorm(F,ellglobalred(E)[1])]);
