@@ -1,0 +1,44 @@
+remaining 4 486
+remaining 9 405
+remaining 7 204
+remaining 13 204
+remaining 19 112
+remaining 31 64
+remaining 37 40
+remaining 61 40
+remaining 73 40
+remaining 109 40
+no-cube witness -619 11
+no-cube witness -154 17
+no-cube witness -112 5
+no-cube witness -64 11
+no-cube witness -46 5
+no-cube witness -28 5
+no-cube witness -27 5
+no-cube witness -14 11
+no-cube witness -10 5
+no-cube witness -8 5
+no-cube witness -7 5
+no-cube witness -4 13
+no-cube witness -1 5
+no-cube witness 0 5
+no-cube witness 1 7
+no-cube witness 2 5
+no-cube witness 8 5
+no-cube witness 10 5
+no-cube witness 11 31
+no-cube witness 14 5
+no-cube witness 32 5
+no-cube witness 35 5
+no-cube witness 49 5
+no-cube witness 84 5
+no-cube witness 110 5
+no-cube witness 125 5
+no-cube witness 182 5
+no-cube witness 371 11
+no-cube witness 714 5
+no-cube witness 2520 5
+no-cube witness 4780 5
+no-cube witness 37232 5
+no-cube witness 237587 5
+PASS 972/40 forms and all 33 independent prime obstructions.
