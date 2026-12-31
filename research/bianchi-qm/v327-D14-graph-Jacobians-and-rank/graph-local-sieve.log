@@ -1,0 +1,15 @@
+3 1 2 1 cumulative permitted union 0.5
+11 10 4 4 cumulative permitted union 0.2916666666666667
+13 6 10 6 cumulative permitted union 0.17261904761904762
+17 10 16 10 cumulative permitted union 0.13558201058201058
+19 16 10 10 cumulative permitted union 0.08267195767195767
+23 15 12 11 cumulative permitted union 0.04670965608465608
+29 23 18 17 cumulative permitted union 0.032310956790123455
+31 18 16 14 cumulative permitted union 0.01750492587081129
+37 20 28 18 cumulative permitted union 0.01094329247598162
+41 29 24 15 cumulative permitted union 0.0070378874548723
+43 17 34 17 cumulative permitted union 0.004010290343646928
+47 26 34 24 cumulative permitted union 0.0026056794834971968
+complement exact 1004108045/1006731264 fraction 0.9973943205165028
+eligible and certified joint A5^2, all rational parameters: 1004108045/1342308352
+PASS

@@ -1,0 +1,1 @@
+Use the integer graph-equations.json from v324 (same file, SHA-256 a8480a5f prefix) in this directory, together with its GRAPH-EQUATIONS.md and GRAPH-PARITY.md. The exact normalization point counts, Frobenius field calculations and local sieve were replayed independently with matching outputs. No rank upper bound or complete rational-points result is claimed.
