@@ -1,0 +1,6 @@
+three(n)={for(a=0,sqrtint(n),for(b=0,sqrtint(n-a^2),my(c=sqrtint(n-a^2-b^2));if(a^2+b^2+c^2==n&&a^2+b^2>0,return([a,b,c]))));error("3 squares")};
+cw(z)={return([0,-z[3],z[2]; z[3],0,-z[1]; -z[2],z[1],0])};
+rot(h)={my(a=h[1],v=Col(h[2..4]));return((a^2-v~*v)*matid(3)+2*v*v~+2*a*cw(v));};
+cycle(pt,p)={my(w=pt[2]-pt[3]);if(!w,return(0));my(aa=5*(pt[2]+pt[3])/w,bb=10*pt[1]/w,t=aa^2+27);if(bb^2+2*aa^2+50,error("conic"));if(!t,return(0));my(Y=108/t-4,fac=factor(x^4+30*x^2-16*Y*x+225+48*Y),d=vecsort(apply(poldegree,Vec(fac[,1]))));if(vecmax(Vec(fac[,2]))>1,return(0));if(d==[2,2],return(2));if(d==[1,3],return(3));return(0);};
+run(n)={my(D=abs(quaddisc(-n)));if(kronecker(-D,2)==1||kronecker(-D,5)==1,error("ineligible"));my(abc=three(n),a=abc[1],b=abc[2],c=abc[3],q=nextprime(211));while(q%3!=1||kronecker(-n,q)!=1,q=nextprime(q+1));my(s=lift(sqrt(Mod(-n,q))),p0=Col([a*c+c*0,b*c,-a^2-b^2]),p1=Col([b,-a,0]),s0=Mod(1,q));forvec(h=vector(4,i,[0,3]),if(!sum(i=1,4,h[i]^2)||sum(i=1,4,h[i]^2)%q==0,next);my(M=rot(h));if(M~*M!=sum(i=1,4,h[i]^2)^2*matid(3),error("rotation"));my(u=s0*M*(p0+s*p1),v=s0*M*(p0-s*p1),d=[cycle(u,q),cycle(v,q)]);if(vecsort(d)==[2,3],return([n,D,abc,q,s,h,d])));error("no small trial rotation ",n);};
+{for(i=1,8,print(run([2,3,5,13,17,35,57,1697][i])));}
