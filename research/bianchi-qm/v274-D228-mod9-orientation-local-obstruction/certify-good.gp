@@ -1,0 +1,1 @@
+read("reverse3.gp");print(["model discr norm",factor(abs(norm(poldisc(sp)))),"D support",apply(q->[q[1].p,q[2]],Vec(idealfactor(TT,D9)~))]);if(poldegree(minpoly(s))!=8,error("degree"));print(["norm D",norm4(D9)]);print(["s absolute integral",denominator(minpoly(s))]);

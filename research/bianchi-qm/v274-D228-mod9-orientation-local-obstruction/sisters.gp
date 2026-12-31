@@ -1,0 +1,2 @@
+read("signed.gp");read("source4.gp");
+for(l=1,4,my(opts=List());for(j=1,#SQS,my(d=SQS[j],f=rnfdisc(K,x^2-d)[1],ok=1);if(idealnorm(K,f)!=3^valuation(idealnorm(K,f),3),next);for(i=1,#AP,my(r=L[i],p=r[3]);if(p==2||p==3,next);my(P=select(R->idealhnf(K,R)[1,2]==r[2],Vec(idealprimedec(K,p)))[1],v=idealval(K,d,P));if(v%2,error("ram"));my(t=nfbasistoalg(K,P[2]),u=nfmodpr(K,d/t^v,P),e=if(issquare(u),1,-1));if(AP[i]*e!=AP4[l][i],ok=0;break));if(ok,listput(opts,[d,idealnorm(K,f)])));print(["signed exact all",l,Vec(opts)]));

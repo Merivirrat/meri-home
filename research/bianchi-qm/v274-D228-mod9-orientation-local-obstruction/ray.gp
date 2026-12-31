@@ -1,0 +1,12 @@
+default(parisizemax,1000000000);
+read("source.gp");
+K=bnfinit(x^2+57,1);if(!bnfcertify(K),error("K"));M=bnfinit(z^4+120*z^2+2916,1);if(!bnfcertify(M),error("M"));Z=Mod(z,M.pol);w=(Z-54/Z)/2;a=w;mu=(Z+54/Z)/2;if(a^2+57||mu^2+3,error("embedding"));
+print(["M",M.disc,M.cyc]);
+S2=idealprimedec(M,2);S3=idealprimedec(M,3);modu=1;for(i=1,#S3,my(P=S3[i]);modu=idealmul(M,modu,idealpow(M,P,1+floor(3*P.e/2))));
+R=bnrinit(M,modu,1);C=R.cyc;idx=select(j->C[j]%3==0,[1..#C]);dim=#idx;print(["ray",C,dim,#S2,#S3]);
+L=List();forprime(p=2,2000,for(i=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[i],I=idealhnf(K,P));listput(L,[idealnorm(K,P),I[1,2],p,P.f])));L=vecsort(Vec(L));L=L[1..#AP];
+rows=List();for(i=1,#AP,my(r=L[i],p=r[3],q=r[1],t=AP[i]);if(p==3,next);my(typ=if(q%3==2||t%3==0,0,if((t*t-4*q)%9!=0,1,-1)));if(typ<0,next);my(ps=idealprimedec(M,p));for(j=1,#ps,my(P=ps[j]);if(r[4]==1&&nfmodpr(M,a+r[2],P)!=0,next);my(v=bnrisprincipal(R,P,0),c=vector(dim,k,v[idx[k]]%3));listput(rows,[i,r,t,typ,c])));
+V=List();for(n=1,3^dim-1,my(v=vector(dim,j,(n\3^(j-1))%3));my(first=0);for(j=1,dim,if(v[j],first=v[j];break));if(first!=1,next);my(ok=1);for(j=1,#rows,my(r=rows[j]);if((sum(k=1,dim,v[k]*r[5][k])%3!=0)!=r[4],ok=0;break));if(ok,listput(V,v)));
+print(["constraints",#rows,"nonzero",sum(i=1,#rows,rows[i][4]),"lines",Vec(V)]);
+for(i=1,#rows,if(rows[i][4],print(["witness",rows[i][1],rows[i][2],rows[i][4],rows[i][5]])));
+if(#V!=0||sum(i=1,#rows,rows[i][4])!=0,error("unexpected cubic line"));print("PASS projective resolvent exactly C2");

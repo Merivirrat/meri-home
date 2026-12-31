@@ -1,0 +1,4 @@
+["M", 51984, [2]]
+["ray", [6, 6, 3, 3], 4, 1, 2]
+["constraints", 129, "nonzero", 0, "lines", []]
+PASS projective resolvent exactly C2
