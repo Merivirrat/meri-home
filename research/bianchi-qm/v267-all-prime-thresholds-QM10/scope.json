@@ -1,0 +1,82 @@
+[
+  {
+    "label": "2.0.43.1-256.1-e",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-256.1-f",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-1936.1-a",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-1936.3-a",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-4096.1-f",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-4096.1-g",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-8464.1-a",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.43.1-8464.3-a",
+    "disc": 10,
+    "earlier": "v81-D43-35-equivariant-QM"
+  },
+  {
+    "label": "2.0.228.1-81.1-a",
+    "disc": 10,
+    "earlier": "v34-D228-exact-global-identification"
+  },
+  {
+    "label": "2.0.228.1-81.1-b",
+    "disc": 10,
+    "earlier": "v34-D228-exact-global-identification"
+  },
+  {
+    "label": "2.0.228.1-81.1-e",
+    "disc": 10,
+    "earlier": "v34-D228-exact-global-identification"
+  },
+  {
+    "label": "2.0.228.1-81.1-f",
+    "disc": 10,
+    "earlier": "v34-D228-exact-global-identification"
+  },
+  {
+    "label": "2.0.408.1-81.1-a",
+    "disc": 10,
+    "earlier": "v38-D408-independent-Hecke-rank"
+  },
+  {
+    "label": "2.0.408.1-81.1-b",
+    "disc": 10,
+    "earlier": "v38-D408-independent-Hecke-rank"
+  },
+  {
+    "label": "2.0.408.1-81.1-d",
+    "disc": 10,
+    "earlier": "v38-D408-independent-Hecke-rank"
+  },
+  {
+    "label": "2.0.408.1-81.1-e",
+    "disc": 10,
+    "earlier": "v38-D408-independent-Hecke-rank"
+  }
+]
