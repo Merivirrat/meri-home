@@ -1,0 +1,3 @@
+read("small.gp");
+count(f,u,p,n)={my(E=ffgen(ffinit(p,n,'j0)),F=sum(i=0,poldegree(f),polcoef(f,i)*E^0*x^i),q=p^n,N=0);for(k=0,q-1,my(v=sum(i=0,n-1,(k\(p^i)%p)*E^i),w=subst(F,x,v));N+=if(!w,1,if(issquare(w),2,0)));N+if(issquare(pollead(F)),2,0)};
+forprime(p=11,43,if(p==31||kronecker(-3,p)!=1,next);my(roots=polrootsmod(z^2+3,p));for(i=1,#roots,my(s0=roots[i],f=sum(j=0,6,subst(lift(polcoef(G,j)),z,s0)*x^j));if(!poldisc(f),next);my(n1=count(f,s0,p,1),n2=count(f,s0,p,2),aa=(p+1-n1)/2);if(denominator(aa)!=1||n2!=p^2+1-2*(aa^2-2*p),error("not square L",p,s0,n1,n2,aa));print(["verified local",p,lift(s0),n1,n2,aa,aa%3,aa^2])));

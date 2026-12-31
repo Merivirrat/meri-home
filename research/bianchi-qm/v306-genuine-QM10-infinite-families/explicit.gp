@@ -1,0 +1,10 @@
+K=bnfinit(z^2+3,1);s=Mod(z,K.pol);delta=Mod(y,y^2+10);sig(u)=subst(lift(u),y,-delta);
+tstar=(232+24*s)/9;AA=4/3+s;BB=2/3-4*s;j=tstar/8;if(AA^2!=tstar-27||BB^2!=4-2*tstar,error("conic"));
+ss=BB*delta/10;tt=AA^2/5;
+f=(tt^3*(ss^2+2*ss-10))*x^6-4*tt^3*(3*ss+4)*x^5+15*tt^2*(3*ss^2+2*ss+2)*x^4-40*tt^2*ss*x^3+15*tt*(-3*ss^2+2*ss-2)*x^2-4*tt*(3*ss-4)*x-(ss^2-2*ss-10);
+fbar=sum(i=0,6,sig(polcoef(f,i))*x^i);if(fbar!=-tt^3*sum(i=0,6,polcoef(f,i)*x^(6-i)/tt^i),error("reciprocal identity"));
+b=(10+5*s+(5-s)*delta)/7;if(b*sig(b)!=5,error("norm5"));r=AA/b;c=5*b/AA^3;h=c*r^3;w=-tt^3*c^2;if(h*sig(h)!=1||w*sig(w)!=1||r*sig(r)!=tt||c*sig(c)!=tt^-3,error("norms"));
+e=1+1/w;k=1+h;if(!e||!k||sig(e)/e!=w||sig(k)/k!=1/h,error("Hilbert90"));
+F=k^2*e/(2*delta)^6*sum(i=0,6,polcoef(f,i)*(delta+x)^i*(delta-x)^(6-i)/r^i);
+V=vector(7,i,polcoef(F,i-1));if(sum(i=1,7,sig(V[i])!=V[i]),error("descent not fixed"));G=sum(i=1,7,polcoef(lift(V[i]),0)*x^(i-1));print(["F descent polynomial",G]);if(poldegree(G)!=6||!poldisc(G),error("singular"));
+D=lcm(vector(7,i,denominator(lift(polcoef(G,i-1)))));G=G*D^2;I0=idealhnf(K,polcoef(G,0));for(i=1,6,I0=idealadd(K,I0,idealhnf(K,polcoef(G,i))));fac=idealfactor(K,I0);II=idealhnf(K,1);for(i=1,matsize(fac)[1],II=idealmul(K,II,idealpow(K,fac[i,1],fac[i,2]\2)));cl=bnfisprincipal(K,II,1);if(#cl[1],error("class"));u=nfbasistoalg(K,cl[2]);G=G/u^2;print(["integral primitive model",G,"scale",D/u]);print(["disc norm factors",factor(abs(norm(poldisc(G))))]);
