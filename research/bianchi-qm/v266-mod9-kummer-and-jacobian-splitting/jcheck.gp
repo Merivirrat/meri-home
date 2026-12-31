@@ -1,0 +1,1 @@
+a=Mod(z,z^2+3);j=(7317-18981*a)/2; jj=(7317+18981*a)/2;print([j,jj,subst(subst(polmodular(3),x,j),y,jj)]);if(subst(subst(polmodular(3),x,j),y,jj)!=0,error("not 3-isogenous"));print("PASS classical Phi_3 relation");

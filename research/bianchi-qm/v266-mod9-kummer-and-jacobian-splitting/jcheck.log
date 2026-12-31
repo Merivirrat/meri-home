@@ -1,0 +1,2 @@
+[Mod(-18981/2*z + 7317/2, z^2 + 3), Mod(18981/2*z + 7317/2, z^2 + 3), Mod(0, z^2 + 3)]
+PASS classical Phi_3 relation
