@@ -1,0 +1,8 @@
+V4 product degree 9 swap cycles 6 order3 cycles 3 genus D10 7 D22 7
+C3 product degree 16 swap cycles 10 order3 cycles 8 genus D10 7 D22 15
+C3 graph 1 degree 3 swap cycles 2 order3 cycles 1 genus D10 3 D22 3
+C3 graph -1 degree 3 swap cycles 3 order3 cycles 1 genus D10 2 D22 2
+A4 graph (0, 1, 2, 3) degree 12 swap cycles 8 order3 cycles 4 genus D10 9 D22 15
+A4 graph (1, 0, 2, 3) degree 12 swap cycles 9 order3 cycles 4 genus D10 8 D22 14
+split residues mod25 [1, 11, 16]
+PASS
