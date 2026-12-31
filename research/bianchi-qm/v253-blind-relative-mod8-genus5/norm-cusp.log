@@ -1,0 +1,5 @@
+P6=Norm(9Q) -A**3 - 5*A**2*k**2 - 4*A*B*k + 5*A*k**4 - 8*B**2 + 20*B*k**3 + k**6
+PASS duplication y^2 numerator P6²
+P6 mod f(k): -A**3 - 9*A**2*k**2 - 27*A*B*k - 27*B**2
+res(f,P6)= -(4*A**3 + 27*B**2)**3
+disc(P6)= 262144*(4*A**3 + 27*B**2)**5

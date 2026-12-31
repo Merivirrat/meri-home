@@ -1,0 +1,5 @@
+short p(s),q(s) -A**2/3 + 4*A*x**2 - 6*B*x -2*A**3/27 - 8*A**2*x**2/3 + 2*A*B*x - B**2 - 8*B*x**3
+sign 1 exact numerator ratios 6561/4 -531441/8 True True
+twist factor -81/(2*(-2*A*k - 2*B - 2*k**3))
+sign -1 exact numerator ratios 6561/4 531441/8 False False
+z=-9Q/2: True

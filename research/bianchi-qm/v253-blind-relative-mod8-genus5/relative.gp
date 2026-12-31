@@ -1,0 +1,12 @@
+read("reference.gp");
+BK=bnfinit(K.pol,1);if(!bnfcertify(BK),error("base class group"));Pbad=[2,5,31,101];SK=concat(apply(p->Vec(idealprimedec(BK,p)),Pbad));US=bnfsunit(BK,SK);if(US[5][1]%2==0,error("S-class 2"));GK=concat([BK.tu[2]],concat(BK.fu,US[1]));nk=#GK;
+bits(v,w,nf)={my(c=nfmodpr(nf,v,w));if(!c,error("not unit"));!issquare(c)};
+rp=List();rb=List();pre=List();
+{for(i=1,#PALL,my(v=PALL[i],p=v[3],av=TRALL[i]);if(v[4]!=1||setsearch(Pbad,p),next);my(h=(-v[2])%p,kk=select(q->nfmodpr(K,A,q)==h,Vec(idealprimedec(K,p)))[1],cd=ellap(E0,kk),kind=if(av%2,3,if(!issquare(nfmodpr(K,d0,kk)),2,1)));listput(pre,[p,h,kk,av,cd,kind]);if(kind!=3,next);if((cd-av)%2,error("residual mismatch"));listput(rb,((cd-av)/2)%2);listput(rp,vector(nk,j,bits(GK[j],kk,BK))));}
+Mk=Mod(1,2)*matrix(#rp,nk,i,j,rp[i][j]);xk=matinverseimage(Mk,Mod(1,2)*Vec(rb)~);if(#xk!=nk,error("no twist"));ker0=matker(Mk);if(matsize(ker0)[2]!=1,error("twist ambiguity"));vd=lift(ker0[,1]);if(!nfeltispower(BK,prod(j=1,nk,GK[j]^vd[j])/d0,2),error("not sign"));
+dw=prod(j=1,nk,GK[j]^lift(xk[j]));print(["mod4 twist",#rp,nk,matrank(Mk),dw]);ref=ellinit([0,dw*E0.a2,0,dw^2*E0.a4,dw^3*E0.a6],BK);print(["signed reference j & conductor",ref.j,ellglobalred(ref)[1]]);
+GN=vector(n,j,norm(rel(Mod(G[j],P))));R8=List();B8=List();typec=[0,0,0];data=List();
+{for(i=1,#pre,my(v=pre[i],p=v[1],h=v[2],kk=v[3],av=v[4],cd=ellap(ref,kk),kind=v[6]);if((cd-av)%4,error("not congruent mod4",p,h));my(op=vector(n,j,bits(GN[j],kk,K)),r8);if(kind==1,r8=vector(n,j,0),kind==3,r8=op,my(w=select(q->q.f==1&&nfmodpr(T,aT,q)==h,Vec(idealprimedec(T,p))));if(#w!=1,error("residual fixed prime"));r8=(Mod(1,2)*(op+vector(n,j,bits(G[j],w[1],T)))));listput(R8,r8);listput(B8,((av-cd)/4)%2);typec[kind]++;listput(data,[p,h,av,cd,kind]));}
+N8=Mod(1,2)*matrix(#R8,n,i,j,R8[i][j]);B8v=Mod(1,2)*Vec(B8)~;E8=matinverseimage(N8,B8v);if(#E8!=n,error("inconsistent"));H8=matker(N8);W8=rel(Mod(prod(j=1,n,G[j]^lift(E8[j])),P));print(["mod8 rows (identity,transposition,three-cycle),rank,dim",typec,matrank(N8),n,"defect bits",lift(E8),"D",lift(W8),"q",norm(W8)]);print(["mod8 ambiguities",matsize(H8)[2]]);
+{for(i=1,matsize(H8)[2],my(dh=prod(j=1,n,G[j]^lift(H8[j,i])));print(["kernel",i,lift(rel(Mod(dh,P))),"equal to residual discriminant",!!nfeltispower(T,dh/myis(d0),2)]));}
+print(["total row-mismatches beyond mod4 (witness reference not target)",sum(i=1,#data,(data[i][3]-data[i][4])%8!=0),#data]);print(["witnesses first six",select(v->(v[3]-v[4])%8!=0,Vec(data))[1..6]]);
