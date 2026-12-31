@@ -1,0 +1,2 @@
+surviving pair ((16, 0), (0, 0), False, None) ((16, 0), (0, 0), False, None) (Poly(1, x, modulus=17), Poly(0, x, modulus=17))
+PASS independent degree-two enumeration,12 candidates, unique W+W
