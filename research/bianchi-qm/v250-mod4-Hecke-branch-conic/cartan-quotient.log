@@ -1,0 +1,4 @@
+n,GL2 order, BD image,kernel: 1 96 24 4
+PASS all residual transpositions: four-cycle iff trace = 2 mod4
+n,GL2 order, BD image,kernel: 2 1536 384 4
+PASS integral section S3; F4 is two-dimensional, quotient image S4

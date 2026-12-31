@@ -1,0 +1,14 @@
+read("hecke-s4.gp");
+Delta=poldisc(RF);th=Mod(y,RF);A0=-Dstar*Delta/(3*th^2-2*th+2*A-1);
+G=matrix(3,3,i,j,polcoef(lift(A0*th^(i+j-2)),2,y));Gc=G/G[1,1];print(["raw Gram matrix",G,"scaled",Gc]);print(["det ratio",matdet(G)/norm(A0)]);if(nfeltispower(K,norm(A0),2)==0,error("norm square"));
+diagco=matrix(3,3,i,j,i==j);newG=G;for(i=1,2,for(j=i+1,3,my(aij=newG[i,j]/newG[i,i]);diagco[,j]-=aij*diagco[,i];newG=diagco~*G*diagco));print(["diagonal",newG]);
+vv=-newG[2,2]/newG[1,1];ww=-newG[3,3]/newG[1,1];print(["quadratic norm ratios",vv,ww]);
+vq=vv*5320^2;RN=rnfisnorminit(K.pol,y^2-vq,1);res=rnfisnorm(RN,ww);if(res[2]!=1,error("no exact norm witness"));mx=lift(res[1]);vs=[polcoef(mx,0,y),5320*polcoef(mx,1,y),1]~;w0=diagco*vs;if(w0~*G*w0!=0,error("bad conic point"));w0/=w0[3];print(["blind point",w0]);
+getz(v)=sum(j=1,3,v[j]*th^(j-1));
+getc(v)={my(h=lift(A0*getz(v)^2));if(poldegree(h,y)>1||polcoef(h,1,y)==0,error("not finite chart"));-polcoef(h,0,y)/polcoef(h,1,y)};
+getD(c)={my(Fc=subst(RF,y,c));-(3*th^2-2*th+2*A-1)*Fc/(Delta*(c-th))};
+at(v)=sum(j=0,2,subst(lift(polcoef(lift(v),j,y)),z,aT)*r^j);
+cb=getc(w0);if(!nfeltispower(T,at(getD(cb)/Dstar),2),error("wrong branch class"));print(["first source-only t",(1-cb)/2,"(t=(1-c)/2)"]);
+tp=(-39+5*A)/28;cc=1-2*tp;RR=(cc-th)/(A0*subst(RF,y,cc));if(!nfeltispower(T,at(RR),2,&Z0),error("known t is missing"));zr=lift(rel(nfbasistoalg(T,Z0)));w1=vector(3,j,polcoef(zr,j-1,y))~;if(w1~*G*w1!=0||getc(w1)!=cc,error("target conic point error"));w1/=w1[3];print(["target low-height norm-verified conic point",w1]);
+par(i,j)={my(v=[i,j,0]~);(v~*G*v)*w0-2*(v~*G*w0)*v};
+v=w1-w0;idx=if(v[2]!=0,v[1]/v[2],0);w2=par(v[1],v[2]);if(w2/w2[3]!=w1,error("parametrization misses target"));print(["inverse direction recovers stored t",tp]);
