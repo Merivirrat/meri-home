@@ -1,0 +1,10 @@
+ck(b,s)=if(!b,error(s));
+f(x)=-x^4+13*x^2-128;
+trr(P,s)={my(a=P[1],b=P[2],n=a^2+4);[2*(7*a+s*b)/n,14*((4-a^2)*b+s*a*(44-3*a^2))/n^2]};
+P=[Mod(x,x^4-13*x^2+y^2+128),y];
+Q=trr(P,1); ck(Q[2]^2==f(Q[1]),"on generic curve");ck(trr(Q,-1)==P&&trr(trr(Q,1),1)==P&&Q!=P,"order exactly three");
+forstep(s=-1,1,2,Xs=2*(7*x+s*y)/(x^2+4);Yd=deriv(Xs,x)*y+deriv(Xs,y)*deriv(f(x),x)/2;ck(subst(Yd,x,P[1])==trr(P,s)[2],"invariant differential"));
+w(P)=[P[1],-P[2]];
+ck(w(trr(P,1))==trr(w(P),-1),"conjugation relation");
+S=Mod(t,t^2+29); forstep(s=-1,1,2,Q=trr([1,2*S],s);ck(Q==[(14+s*4*S)/5,14*(6*S+s*41)/25],"seed");print("seed ",s,": ",Q));
+print("generic curve equation, differential, order=3, inverse and w14 checks PASS");

@@ -1,0 +1,15 @@
+ck(b,s)=if(!b,error(s));
+F(u)=-u^4+13*u^2-128;
+t5(h)=h*(1+16*x^2)*(1+3*x)^4+5*(1-x+17*x^2-13*x^3)^2;
+degs(f)={my(a=factor(f)); ck(poldegree(f)==6 && poldegree(gcd(f,deriv(f)))==0,"not finite etale six lines");ck(vecmin(Vec(a[,2]))==1&&vecmax(Vec(a[,2]))==1,"ramified");vecsort(vector(matsize(a)[1],j,poldegree(a[j,1])))};
+typ(p,s)={s=Mod(s,p);ck(s^2==-29&&p%5==1,"degree one in K(zeta5)");my(v=[1,(14+4*s)/5,(14-4*s)/5]);return(apply(a->degs(t5(-Mod(1,p)*a^2/16)),v))};
+A=[3,3]; B=[1,5];
+W=[[31,8,[A,B,A]],[31,-8,[A,A,B]],[181,40,[B,A,B]],[181,-40,[B,B,A]]];
+for(i=1,#W,v=W[i];a=typ(v[1],v[2]);ck(a==v[3],"wrong specialization");print([v[1],v[2],a]));
+orders=matrix(#W,3,i,j,vecmax(W[i][3][j]));
+for(j=1,3, ck(Set(Vec(orders[,j]))==[3,5],"projection not proven full"));
+for(j=1,3,for(k=1,j-1,ck(orders[,j]!=orders[,k],"possible graph")));
+E=ellinit([0,-26,0,-343,0]);d=-29;s=Mod(y,y^2+29);U=[29,16*s];ck(ellisoncurve(E,U),"point");Et=ellinit([0,-26*d,0,-343*d^2,0]);Ut=[d*U[1],polcoef(lift(d*s*U[2]),0)];ck(Ut==[-841,13456]&&ellisoncurve(Et,Ut)&&ellorder(Et,Ut)==0,"not proven infinite order");
+ck(gcd(poldisc(F(x)),31*181)==1,"bad quartic model");card=[ellcard(E,31),ellcard(E,181)];L=lcm(card);ck(card==[36,162]&&L==324,"period");
+ck(224*31*181==1256864,"CRT");print("U=(29,16sqrt(-29)) non-torsion; two reduction orders ",card,"; uniform multiplier ",L,"; integer progression modulus ",224*31*181);
+print("all 3 projected groups contain orders 3,5; 3 pairs differ in order at a common place: A5^3");print("PASS");

@@ -1,0 +1,7 @@
+[31, 8, [[3, 3], [1, 5], [3, 3]]]
+[31, -8, [[3, 3], [3, 3], [1, 5]]]
+[181, 40, [[1, 5], [3, 3], [1, 5]]]
+[181, -40, [[1, 5], [1, 5], [3, 3]]]
+U=(29,16sqrt(-29)) non-torsion; two reduction orders [36, 162]; uniform multiplier 324; integer progression modulus 1256864
+all 3 projected groups contain orders 3,5; 3 pairs differ in order at a common place: A5^3
+PASS

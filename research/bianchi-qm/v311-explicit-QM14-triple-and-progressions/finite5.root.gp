@@ -1,0 +1,1 @@
+for(j=1,2,my(p=[31,181][j],r=[8,40][j]);for(k=1,2,my(s=Mod(if(k==1,r,-r),p),xs=[s^0,(14+4*s)/5,(14-4*s)/5],res=List());for(h=1,3,my(t=-xs[h]^2/16,f= t*(1+16*x^2)*(1+3*x)^4+5*(1-x+17*x^2-13*x^3)^2,F=factor(f));if(poldegree(f)!=6||sum(i=1,matsize(F)[1],F[i,2]!=1),error("degenerate"));listput(res,apply(poldegree,Vec(F[,1]))));print([p,lift(s),Vec(res)])));
