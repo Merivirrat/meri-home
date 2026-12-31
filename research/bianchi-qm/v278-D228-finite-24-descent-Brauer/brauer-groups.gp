@@ -1,0 +1,3 @@
+read("audit-core.gp");
+check(p)={my(ed=lcm(apply(poldegree,Vec(factormod(subst(TT.pol,y,x),p)[,1]))),g=ffgen(ffinit(p,ed,'tt)),rr=Vec(polrootsff(subst(TT.pol,y,x)*g^0)),PP=idealprimedec(F,p));for(j=1,#PP,my(pr=PP[j],R=select(r->ev(nfbasistoalg(F,pr[2]),r)==0,rr),r=R[1],z0=ev(w,r),n=evw(Nsm,z0),E=ellinit([0*g^0,n^2],g),all=enumcurve(r,p,E),N=#all);if(ffdeg(r,p)!=pr.f,error("degree"));my(e2=valuation(N,2),ex=0);for(i=1,#all,my(Q=ellmul(E,all[i],N/2^e2),d=0);while(#Q!=1,d++;Q=ellmul(E,Q,2));ex=max(ex,d));my(si=Set(select(T->#ellmul(E,T,2)==1,apply(P->ellmul(E,P,4),all))));print(["residue group",p,j,"degree",pr.f,"cardinality",N,"max 2-power order",2^ex,"2-torsion in 4E",#si]));};
+check(5);check(7);
