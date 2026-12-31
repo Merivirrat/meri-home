@@ -1,0 +1,13 @@
+default(parisizemax,2000000000);
+setrand(20261231);
+T=bnfinit(y^6-2*y^5+y^4+7*y^3+24*y^2+31*y+20,1);
+if(!bnfcertify(T)||T.no!=3,error("field"));
+r=Mod(y,T.pol);a=4/25*r^5-2/5*r^4+9/25*r^3+11/25*r^2+103/25*r+17/5;tt=(5-3*a)/4;b=-(103*a+133)/16;e=-(r-tt)^2+b/3;A=22/3-21*a;B=(2177*a-22513)/108;Delta=-4*A^3-27*B^2;
+D1=(11336*a-40348)*r^2+(-28596*a+62128)*r-33927*a-156344;D2=(((-1403*a-63024)*r^2+(-10368*a+128296)*r-92977*a-25796)/5)*(172-63*a);
+C1=324*((25*a-200)/D1)^2*Delta/(3*e^2+A);
+C2=324*((285*a+280)*(172-63*a)^3/D2)^2*Delta/(3*e^2+A);
+Sprod(C)={my(F=idealfactor(T,2*C),S=Vec(F[,1]));setunion(S,Vec(idealprimedec(T,2)))};
+normu(x,Q)={my(v=idealval(T,x,Q),u=nfbasistoalg(T,Q[2]));[v,u]};
+hilvec(x,Q,b)=Col(vector(#b,j,(1-nfhilbert(T,x,b[j],Q))/2));
+read("input.gp");
+if(!nfeltispower(NF,C1/getmodel(1),4)||!nfeltispower(NF,C2/getmodel(2),4),error("mismatch of orientation models"));print("PASS 2-isogeny descent models and explicit points agree up to fourth-power scaling");

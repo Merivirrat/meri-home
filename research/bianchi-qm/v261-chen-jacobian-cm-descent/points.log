@@ -1,0 +1,7 @@
+E1 S factors [[2, 1, 22], [2, 1, 14], [2, 2, 8], [3, 6, 4], [5, 1, 4], [5, 1, 15], [5, 1, 7], [5, 1, 6], [5, 1, 6], [101, 1, 1], [101, 1, 1]]
+E2 S factors [[2, 1, 46], [2, 1, 14], [2, 2, 8], [3, 6, 4], [5, 1, 4], [5, 1, 37], [5, 1, 17], [5, 1, 6], [5, 1, 6], [101, 1, 11], [101, 1, 7]]
+fourth-power comparison orientation b2/b1=0
+["Hessian point", 1, "tor upper order gcd", 2, "E(T)torsion", [2, [2]], "order infinity?", 1]
+["point-count certificate", [[11, 2, 144], [13, 2, 146], [17, 2, 274], [19, 1, 20], [19, 1, 20], [19, 2, 324], [19, 2, 362], [23, 2, 576], [29, 2, 884], [37, 2, 1300], [41, 1, 34], [41, 1, 34], [41, 1, 52], [41, 1, 34], [41, 2, 1602], [43, 2, 1850]], "gcd=2 after dropping all rows at each single rational prime"]
+["Hessian point", 2, "tor upper order gcd", 2, "E(T)torsion", [2, [2]], "order infinity?", 1]
+["point-count certificate", [[11, 2, 144], [13, 2, 194], [19, 1, 20], [19, 1, 20], [19, 2, 324], [19, 2, 362], [23, 2, 576], [29, 2, 884], [37, 2, 1300], [41, 1, 50], [41, 1, 50], [41, 1, 52], [41, 1, 50], [41, 2, 1762], [43, 2, 1850]], "gcd=2 after dropping all rows at each single rational prime"]

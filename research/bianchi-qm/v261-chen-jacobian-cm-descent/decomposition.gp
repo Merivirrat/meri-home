@@ -1,0 +1,16 @@
+default(parisizemax,1000000000);
+numroot(v,qn)={if(v==0,1,if(v^((qn-1)/2)==1,2,0))};
+countone(p,h,m)={
+ my(q=p^m,U=ffgen(ffinit(p,m,u)),hh=h*U^0,A=22/3-21*hh,B=(2177*hh-22513)/108,t0=(5-3*hh)/4,b=-(103*hh+133)/16,de=-4*A^3-27*B^2,ND=25*hh-200,pol=x^3-x^2+(2*hh-1)*x+hh+3);
+ if(de==0||ND==0||poldisc(pol)==0,return(0));
+ my(ff=Vec(factor(pol)[,1]),rr=vector(#ff,j,Mod(x,ff[j])),ds=vector(#ff,j,(11336*hh-40348)*rr[j]^2+(-28596*hh+62128)*rr[j]-33927*hh-156344),ee=vector(#ff,j,-(rr[j]-t0)^2+b/3),deg=apply(poldegree,ff),nc=0,nx=0,sumell=0);
+ my(ecurves=List());for(j=1,#ff,if(deg[j]==1,my(e=lift(ee[j]),d=lift(ds[j]),h2=ND/d);listput(ecurves,324*h2^2*de/(3*e^2+A))));
+ for(n=0,q-1,my(d=digits(n,p),kk=sum(j=1,#d,d[j]*U^(#d-j)),PX=kk^6+5*A*kk^4+20*B*kk^3-5*A^2*kk^2-4*A*B*kk-A^3-8*B^2);
+ nc+=numroot(ND*PX,q);for(j=1,#ecurves,sumell+=1-numroot(kk^3+ecurves[j]*kk,q));
+ nx+=prod(j=1,#ff,numroot(ds[j]*(kk^2-2*ee[j]*kk-A-2*ee[j]^2),q^deg[j])));
+ nc+=numroot(ND,q);nx+=prod(j=1,#ff,numroot(ds[j],q^deg[j]));
+ my(ax=q+1-nx,ac=q+1-nc);if(ax!=ac+sumell,error("decomposition",p,h,m,ax,ac,sumell));
+ print(["PASS",p,h,m,deg,nx,nc,ax,ac,sumell]);
+};
+{forprime(p=7,83,if(setsearch([31],p),next);my(roots=select(h->(h*h-h+8)%p==0,[0..p-1]));for(j=1,#roots,countone(p,roots[j],1)));}
+{for(pidx=1,3,my(p=[7,19,41][pidx],roots=select(h->(h*h-h+8)%p==0,[0..p-1]));for(j=1,#roots,countone(p,roots[j],2);if(p==7,countone(p,roots[j],3))));}

@@ -1,0 +1,4 @@
+PASS quartic Jacobian invariants and discriminant
+PASS norm sextic one-cusp Mobius identity
+PASS both elliptic Bolza quotients j=8000
+PASS universal Hessian quotient map
