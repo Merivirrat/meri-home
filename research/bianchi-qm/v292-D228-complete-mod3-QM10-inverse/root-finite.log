@@ -1,0 +1,7 @@
+Q rank descent -234 -234 [-15, 1]
+Q rank descent -234 468 [1, 6]
+Q rank descent -18 -18 [-15, 1]
+Q rank descent -18 36 [1, 6]
+orientations, projective: at 19 the rejected class has no residues; at 13 the surviving class forces u=10.
+61 eligible inputs before [4]: [(20, 1), (26, 1), (27, 1), (52, 1), (54, 1), (58, 1)] projected P orders: [13, 1] after [4]: [(58, 1, [1, 12])]
+PASS finite part

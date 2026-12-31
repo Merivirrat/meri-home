@@ -1,0 +1,11 @@
+read("descent.gp");
+setrand(290);F=bnfinit(y^2+3,1);s=Mod(y,F.pol);ze=(s-1)/2;de=(-15-s)/2;rr=rund(de,[2,3,5,19]);if(matsize(rr[2])[2]!=3,error("Sel dimension"));
+E=ellinit([0,-59*de,0,864*de^2,0],F);P=[19*s-179,758-356*s];if(!ellisoncurve(E,P)||ellorder(E,P)!=0||elltors(E)[1]!=4,error("rank lower bound or torsion"));
+q(xc)=3*xc^2-2*xc+3;
+Q(xc)=9*xc^4+6*xc^3-5*xc^2+6*xc+9;
+H(xc)=4*(117*xc^4-354*xc^3-1001*xc^2-354*xc+117);
+G(xc)=5184*(xc-1)*(xc+1)*(xc^2+3*xc+1)*(3*xc^2+4*xc+3);
+x0=-3*ze;Y0=3*s-9;if(de*Y0^2!=Q(x0)||[de*(H(x0)/(12*Q(x0))+59/3),G(x0)/(24*Y0^3)]!=P||-q(x0)/de!=(3-4*s)^2/19,error("known point"));
+loc(r)={my(d=(-15-r)/2,z=(r-1)/2,Y=3*r-9,e=ellinit([0,-59*d,0,864*d^2,0]),pt=[19*r-179,758-356*r],m=ellmul(e,pt,48),tt=-m[1]/m[2],v=valuation(tt,13),vs=padicprec(tt,13));if(v!=1||vs<=2,error("insufficient precision",v,vs));[lift(Mod(r,169)),lift(Mod(tt/13,13)),lift(Mod(z,13)),lift(Mod(d,13)),lift(Mod(Y,13)),lift(Mod(13*48*z/(d*Y*tt),13))]};
+r=sqrt(-3+O(13^24));rows=Set([loc(r),loc(-r)]);if(rows!=[[45,11,9,9,9,6],[124,4,3,2,12,8]],error("log jets",rows));print(["s mod169,t([48]P)/13,zeta,delta,Y0,slope",rows]);
+print("PASS certified Sel2 and exact rank 1; known source point; p13 two first jets.");
