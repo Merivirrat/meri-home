@@ -1,0 +1,1 @@
+for(j=1,3,my(f=[z^2-z+8,z^2-z+15,z^2+102][j],K=nfinit(f),L=List());forprime(p=2,3000,for(i=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[i],I=idealhnf(K,P));listput(L,[idealnorm(K,P),I[1,2],p,P.f])));L=vecsort(Vec(L))[1..100];print([K.disc,select(i->L[i][4]==2,[1..100]),apply(i->L[i],select(i->L[i][4]==2,[1..100]))]));

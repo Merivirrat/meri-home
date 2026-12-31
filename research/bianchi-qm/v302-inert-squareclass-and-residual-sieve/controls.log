@@ -1,0 +1,4 @@
+D43 (p,a_(p),r_p,n) with r_p=10 n^2: [(3, 4, 10, 1), (5, 0, 10, 1), (7, -4, 10, 1), (19, 2, 40, 2)]
+D228 (p,a_(p),r_p,n) with r_p=10 n^2: [(5, 0, 10, 1), (7, 4, 10, 1), (13, 26, 0, 0), (17, 6, 40, 2)]
+D408 (p,a_(p),r_p,n) with r_p=10 n^2: [(5, 0, 10, 1), (7, 4, 10, 1)]
+PASS all computable original-good odd inert primes in the three pinned packets.
