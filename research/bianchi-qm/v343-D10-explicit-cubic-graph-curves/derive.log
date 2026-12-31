@@ -1,0 +1,5 @@
+Cardano Kummer element 1728*(B + 10)**3/((B - 2)**2*(B + 2))
+Kummer ratio on pencil (-3*t**2 - 2*t - 2*z + 24)/(9*t**2 - 6*t + 28) norm (t**2 + 2*t + 28)/(9*t**2 - 6*t + 28)
+norm genus two RHS -(243*c**6 - 286*c**3 + 27) squarefree True
+ratio graph smooth quartic at11 -1248*a**4 + 200*a**3*b - 312*a**3*h - 2300*a**2*b**2 + 24*a**2*b*h + 72*a**2*h**2 + 192*a*b**3 - 612*a*b**2*h - 6*a*b*h**2 + 2*a*h**3 + 306*b**4 - 9*b**2*h**2
+PASS
