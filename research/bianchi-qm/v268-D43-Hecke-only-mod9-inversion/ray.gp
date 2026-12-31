@@ -1,0 +1,14 @@
+default(parisizemax,1000000000);
+read("source.gp");
+K=bnfinit(x^2-x+11,1);if(!bnfcertify(K)||K.no!=1,error("K"));M=bnfinit(z^4+92*z^2+1600,1);if(!bnfcertify(M),error("M"));Z=Mod(z,M.pol);w=(Z-40/Z)/2;a=(1+w)/2;mu=(Z+40/Z)/2;if(a^2-a+11||mu^2+3,error("embedding"));
+print(["M",M.disc,M.cyc]);
+S2=idealprimedec(M,2);S3=idealprimedec(M,3);modu=1;for(i=1,#S2,modu=idealmul(M,modu,S2[i]));for(i=1,#S3,my(P=S3[i]);modu=idealmul(M,modu,idealpow(M,P,1+floor(3*P.e/2))));
+R=bnrinit(M,modu,1);C=R.cyc;idx=select(j->C[j]%3==0,[1..#C]);dim=#idx;print(["ray",C,dim,#S2,#S3]);
+L=List();forprime(p=2,2000,for(i=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[i],I=idealhnf(K,P));listput(L,[idealnorm(K,P),I[1,2],p,P.f])));L=vecsort(Vec(L));L=L[1..#AP];
+rows=List();for(i=1,#AP,my(r=L[i],p=r[3],q=r[1],t=AP[i]);if(p==2||p==3,next);my(typ=if(q%3==2||t%3==0,0,if((t*t-4*q)%9!=0,1,-1)));if(typ<0,next);my(ps=idealprimedec(M,p));for(j=1,#ps,my(P=ps[j]);if(r[4]==1&&nfmodpr(M,a+r[2],P)!=0,next);my(v=bnrisprincipal(R,P,0),c=vector(dim,k,v[idx[k]]%3));listput(rows,[i,r,t,typ,c])));
+V=List();for(n=1,3^dim-1,my(v=vector(dim,j,(n\3^(j-1))%3));my(first=0);for(j=1,dim,if(v[j],first=v[j];break));if(first!=1,next);my(ok=1);for(j=1,#rows,my(r=rows[j]);if((sum(k=1,dim,v[k]*r[5][k])%3!=0)!=r[4],ok=0;break));if(ok,listput(V,v)));
+print(["constraints",#rows,"nonzero",sum(i=1,#rows,rows[i][4]),"lines",Vec(V)]);
+for(i=1,#rows,if(rows[i][4],print(["witness",rows[i][1],rows[i][2],rows[i][4],rows[i][5]])));
+if(#V!=1||V[1]!=[1,2,2,2,0],error("nonunique or changed"));v=V[1];HH=matid(#C);HH[1,1]=3;for(j=2,#C,HH[1,j]=-v[j]);HH=mathnf(HH);POL=bnrclassfield(R,HH,2);POL=polredabs(POL);print(["normal field",POL]);NN=nfinit(subst(POL,x,y));if(#nfroots(NN,K.pol)!=2,error("K not contained"));SS=nfsubfields(NN,6);print(["sextic fields",apply(r->r[1],SS)]);for(i=1,#SS,my(P=SS[i][1]);if(#nfroots(nfinit(subst(P,x,y)),K.pol)==2,print(["cubic-over-K",P,poldisc(P)])));
+for(i=1,#SS,my(P=SS[i][1]);if(#nfroots(nfinit(subst(P,x,y)),K.pol)==2,print(["reduced sextic",polredabs(P)])));
+GI=galoisinit(POL);if(type(GI)!="t_VEC"||#GI.group!=12,error("not normal over Q"));print(["normal Galois group",galoisidentify(GI)]);
