@@ -1,0 +1,2 @@
+PASS five chars separate all 5376 admissible local tuples and annihilate every global generator
+PASS all 651 possible free rank-two subgroup reductions fail the necessary coset condition; five characters minimal for this fixed test

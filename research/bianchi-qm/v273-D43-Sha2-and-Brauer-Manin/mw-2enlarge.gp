@@ -1,0 +1,7 @@
+read("mw-2sat.gp");
+Gfree=G8[1..4];
+halfpoint(Pt)={if(#Pt==1,return([0]));my(X=Pt[1],Y=Pt[2],fht=x^4-4*X*x^3-8*B*x-4*B*X,rt=nfroots(F,fht));for(k=1,#rt,my(xx=rt[k],yy=0);if(!nfeltispower(F,xx^3+B,2,&yy),next);yy=nfbasistoalg(F,yy);my(Q=[xx,yy]);if(ellmul(E8,Q,2)==Pt,return(Q));if(ellmul(E8,Q,2)==ellneg(E8,Pt),return(ellneg(E8,Q))));[]};
+sumpts(m)={my(Pt=[0]);for(k=1,4,if(bittest(m,k-1),Pt=elladd(E8,Pt,Gfree[k])));Pt};
+localkernel()={my(S0=[0..15]);forprime(p=5,1001,if(p==43,next);for(j=1,#idealprimedec(F,p),my(q=idealprimedec(F,p)[j]);if(q.f>2,next);my(ec=ellinit([0,nfmodpr(F,B,q)]),ex=ellgroup(ec)[1],proj=ex/gcd(2,ex),bs=apply(P0->ellmul(ec,reduc(q,P0),proj),Gfree),N=select(m->my(v=vector(4,k,bittest(m,k-1)),zz=[0]);for(k=1,4,zz=elladd(ec,zz,ellmul(ec,bs[k],v[k])));#zz==1,S0));if(#N<#S0,print(["local rank",p,j,q.f,#N]);S0=N);if(#S0==1,break(2))));S0};
+idx=1;for(it=1,20,my(ker0=localkernel(),hit=0);print(["remaining local kernel",ker0]);if(#ker0==1,break);for(j=2,#ker0,my(m=ker0[j],Pt=sumpts(m),Q=halfpoint(Pt));if(!#Q,next);if(#Q==1,error("relation among independent points"));my(k=valuation(m,2)+1);if(ellmul(E8,Q,2)!=Pt,error("wrong half"));Gfree[k]=Q;hit=1;idx*=2;print(["halving",m,k,"new point",apply(v->nfalgtobasis(F,v),Q)]);break);if(!hit,print("all possible exact halves absent; index odd by exhaustive direct halving");break));
+print(["index improvement",idx]);print(["new free point basis",apply(q->apply(v->nfalgtobasis(F,v),q),Gfree)]);

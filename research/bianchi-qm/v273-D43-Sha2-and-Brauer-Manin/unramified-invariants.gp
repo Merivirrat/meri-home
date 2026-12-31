@@ -1,0 +1,3 @@
+read("point-direct.gp");
+if(abs(F.disc/F0.disc^2)!=1,error("finite ramification"));if(#nfroots(F,x^3+emb4(bu)),error("2-torsion"));if(vecmin(nfeltsign(F0,bu))< -1,error("sign"));for(i=1,F0.sign[1],if(nfeltsign(F0,-432*bu^2)[i]>=0,error("real components")));
+EB=ellinit([0,B],bnfinit(F.pol,1));di=idealfactor(F,EB.disc);if(!vecprod(apply(A->setsearch([2,3],A[1][1])>0,Vec(di~))),error("additional bad primes"));rr=concat(Vec(idealprimedec(F,2)),Vec(idealprimedec(F,3)));tp=apply(q->elllocalred(EB,q)[4],rr);if(!vecprod(apply(c->c%2,tp)),error("even component group"));print(["unramified quadratic",abs(F.disc/F0.disc^2),"no rational 2-torsion",#nfroots(F,x^3+emb4(bu)),"bad local component orders",tp,"real connected"]);

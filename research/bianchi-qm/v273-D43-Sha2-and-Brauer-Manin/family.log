@@ -1,0 +1,12 @@
+discrepancy images 3198 of 4096
+free subgroups (5, 63, 0, 0, None)
+free subgroups (4, 651, 0, 0, None)
+free subgroups (3, 1395, 0, 0, None)
+free subgroups (2, 651, 0, 0, None)
+free subgroups (1, 63, 19, 19, [[1, 1, 0, 2, 3, 0]])
+minimal number of Z/4 functionals 5 third- and fourth-place coordinates [(0, 0, 0, 0, 0, 1), (0, 0, 0, 1, 2, 0), (0, 0, 1, 0, 0, 0), (0, 1, 0, 0, 1, 0), (1, 0, 0, 0, 1, 0)]
+full local character (3, 3) (3, 3) (0, 0) (0, 0, 0, 1)
+full local character (0, 3) (3, 3) (0, 0) (0, 1, 2, 0)
+full local character (0, 0) (1, 2) (0, 0) (1, 0, 0, 0)
+full local character (3, 0) (2, 0) (0, 1) (0, 0, 1, 0)
+full local character (0, 0) (1, 3) (1, 0) (0, 0, 1, 0)
