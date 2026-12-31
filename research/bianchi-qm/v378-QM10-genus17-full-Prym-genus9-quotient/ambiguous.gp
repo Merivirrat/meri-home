@@ -1,0 +1,1 @@
+{qs=select(pr->!nfislocalpower(H,pr,217,2),S);Rr=Mod(matrix(#qs,#V,i,j,(1-nfhilbert(H,217,V[j],qs[i]))/2),2);print("non-split and rank ",#qs," ",matrank(Rr)," inferred ambiguous 2-exponent ",#qs-1-matrank(Rr));print(apply(pr->[pr.p,pr.e,pr.f],qs));}
