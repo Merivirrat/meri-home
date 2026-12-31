@@ -1,0 +1,5 @@
+["absolute source field", -43, y^8 - 3*y^7 + 7*y^6 + 6*y^5 - 6*y^4 + 6*y^3 + 7*y^2 - 3*y + 1]
+["star", -16, "quartic", x^4 + 30*x^2 + 172*x - 291, "exact root", 8/3*y^7 - 7*y^6 + 16*y^5 + 22*y^4 - 8*y^3 + 12*y^2 + 62/3*y - 2, "K-basis determinant", -10783368]
+["absolute source field", -228, y^8 + 16*y^6 + 60*y^4 + 25*y^2 + 4]
+["star", -54/169, "quartic", x^4 + 30*x^2 + 5472*x - 16191, "exact root", -104/43*y^7 + 4/43*y^6 - 1644/43*y^5 + 50/43*y^4 - 5904/43*y^3 + 22/43*y^2 - 1028/43*y - 321/43, "K-basis determinant", -4570328573411328/1849]
+PASS direct K-isomorphism of both full quartic algebras, independently of the Kummer identification

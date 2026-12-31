@@ -1,0 +1,4 @@
+check(disc,mp,src,ty)={my(py=polresultant(src,mp,z),absP=subst(py,x,y),K8=nfinit(absP),r=Mod(y,absP),sl=subst(lift(polcoef(src,1,z)),x,r),ct=subst(lift(polcoef(src,0,z)),x,r),a=-ct/sl);if(subst(mp,z,a)||subst(subst(src,z,a),x,r),error("base embedding"));if(!polisirreducible(absP),error("not field"));my(Y=108/ty-4,quart=x^4+30*x^2-16*Y*x+225+48*Y,rs=nfroots(K8,quart));if(!#rs,error("no quartic embedding"));my(q0=rs[1],B=vector(8,j,a^((j-1)%2)*q0^((j-1)\2)),M=matrix(8,8,i,j,polcoef(lift(B[j]),i-1)));if(matrank(M)!=8||subst(quart,x,q0),error("not K-isom"));print(["absolute source field",disc,absP]);print(["star",ty,"quartic",quart,"exact root",lift(q0),"K-basis determinant",matdet(M)]);};
+check(-43,z^2-z+11,x^4+(z-2)*x^3-3*x^2-(z+1)*x+1,-16);
+check(-228,z^2+57,x^4+8*x^2+z*x-2,-54/169);
+print("PASS direct K-isomorphism of both full quartic algebras, independently of the Kummer identification");
