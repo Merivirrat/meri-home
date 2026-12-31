@@ -1,0 +1,19 @@
+D43 100 first norms [4, 9, 11, 11, 13, 13, 17, 17, 23, 23, 25, 31]
+r 11 split (9, 23, -3, ('split', 5)) nonsplit (2, 9, 4, ('nonsplit', 6)) order>5 (2, 9, 4, ('nonsplit', 6)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 13 split (3, 11, -3, ('split', 4)) nonsplit (2, 9, 4, ('nonsplit', 7)) order>5 (2, 9, 4, ('nonsplit', 7)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 17 split (3, 11, -3, ('split', 16)) nonsplit (2, 9, 4, ('nonsplit', 9)) order>5 (2, 9, 4, ('nonsplit', 9)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 19 split (5, 13, 5, ('split', 18)) nonsplit (2, 9, 4, ('nonsplit', 5)) order>5 (5, 13, 5, ('split', 18)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 23 split (2, 9, 4, ('split', 11)) nonsplit (3, 11, -3, ('nonsplit', 24)) order>5 (2, 9, 4, ('split', 11)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 29 split (2, 9, 4, ('split', 7)) nonsplit (5, 13, 5, ('nonsplit', 15)) order>5 (2, 9, 4, ('split', 7)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 31 split (5, 13, 5, ('split', 10)) nonsplit (2, 9, 4, ('nonsplit', 16)) order>5 (2, 9, 4, ('nonsplit', 16)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 37 split (5, 13, 5, ('split', 36)) nonsplit (2, 9, 4, ('nonsplit', 19)) order>5 (2, 9, 4, ('nonsplit', 19)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+r 41 split (2, 9, 4, ('split', 20)) nonsplit (3, 11, -3, ('nonsplit', 42)) order>5 (2, 9, 4, ('split', 20)) rival witnesses {'a': (2, 9, 4, -2, 12), 'b': (2, 9, 4, -2, 12), 'c': (2, 9, 4, 0, 16), 'd': (2, 9, 4, 0, 16)}
+D228 101 first norms [2, 3, 11, 11, 19, 23, 23, 25, 29, 29, 31, 31]
+r 11 split (5, 19, -6, ('split', 10)) nonsplit (11, 31, -3, ('nonsplit', 3)) order>5 (5, 19, -6, ('split', 10)) rival witnesses {'c': (5, 19, -6, -7, -13), 'd': (5, 19, -6, 7, -13)}
+r 13 split (3, 11, -1, ('split', 12)) nonsplit (11, 31, -3, ('nonsplit', 14)) order>5 (3, 11, -1, ('split', 12)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}
+r 17 split (3, 11, -1, ('split', 16)) nonsplit (5, 19, -6, ('nonsplit', 3)) order>5 (3, 11, -1, ('split', 16)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}
+r 23 split (3, 11, -1, ('split', 22)) nonsplit (9, 29, -9, ('nonsplit', 4)) order>5 (3, 11, -1, ('split', 22)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}
+r 29 split (6, 23, 2, ('split', 7)) nonsplit (3, 11, -1, ('nonsplit', 10)) order>5 (3, 11, -1, ('nonsplit', 10)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}
+r 31 split (3, 11, -1, ('split', 30)) nonsplit (5, 19, -6, ('nonsplit', 16)) order>5 (3, 11, -1, ('split', 30)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}
+r 37 split (5, 19, -6, ('split', 36)) nonsplit (3, 11, -1, ('nonsplit', 19)) order>5 (3, 11, -1, ('nonsplit', 19)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}
+r 41 split (3, 11, -1, ('split', 40)) nonsplit (6, 23, 2, ('nonsplit', 21)) order>5 (3, 11, -1, ('split', 40)) rival witnesses {'c': (3, 11, -1, 0, 1), 'd': (3, 11, -1, 0, 1)}

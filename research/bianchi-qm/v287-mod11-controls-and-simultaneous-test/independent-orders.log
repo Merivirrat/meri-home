@@ -1,0 +1,5 @@
+D43 23 -3 ('split', 5)
+D43 9 4 ('nonsplit', 6)
+D228 19 -6 ('split', 10)
+D228 31 -3 ('nonsplit', 3)
+PASS independent exact eigenvalue ratios
