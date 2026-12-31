@@ -1,0 +1,14 @@
+ck(c,s)=if(!c,error(s));
+D=351232;f=(x+8)^2*(x^3+24*x^2+692*x-5488);
+dd=divisors(D);dd=concat(-dd,dd);ck(#dd==88,"divisor count");
+sing=List();pair=List();lifts=0;
+for(i=1,#dd,z=dd[i];w=-subst(f,x,z)/(12500*z);if(denominator(w)==1&&issquare(w,&a),listput(sing,[z,abs(a)])));
+for(i=1,#dd,v=dd[i];G=x^3+40*x^2+(1140-2*v)*x+7120-40*v+D/v;R=nfroots(,G);lifts+=#R;for(j=1,#R,s=R[j];C=s^4+40*s^3-3*s^2*v+1140*s^2-80*s*v+7120*s+v^2-1140*v-43520;w=-C/12500;if(denominator(w)==1&&issquare(w,&a),listput(pair,[s,v,abs(a)]))));
+ck(vecsort(Vec(sing))==[[-8,0],[2,4]],"roots");ck(Vec(pair)==[[-16,64,0]],"pairs");
+print("signed divisors ",#dd,"; integer pair-root candidates ",lifts);
+print("five-stabilizer coordinates/absolute x ",vecsort(Vec(sing)));
+print("pair-stabilizer coordinates/absolute x ",Vec(pair));
+P=(f+12500*16*x)/(x-2);grp=polgalois(P);ck(grp[1]==8,"order8 transitive quartic");
+N=nfsplitting(P);D2=vecsort(apply(z->quaddisc(poldisc(z[1])),nfsubfields(N,2)));ck(D2==[-55,-11,5],"three quadratic fields");
+print("x=4 quartic ",P,"; group ",grp,"; quadratic subdiscriminants ",D2);
+print("PASS exact eligible integer unshifted exceptions 0,+4,-4");

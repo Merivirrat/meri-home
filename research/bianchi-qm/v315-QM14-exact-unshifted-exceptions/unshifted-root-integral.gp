@@ -1,0 +1,10 @@
+F=(z+8)^2*(z^3+24*z^2+692*z-5488);
+S=concat(Vec(divisors(351232)),-Vec(divisors(351232)));
+if(#S!=88,error("divisors count"));
+L=List();Q=List();
+for(i=1,#S,my(v=S[i],n=-subst(F,z,v)/(12500*v));if(n>=0&&issquare(n),listput(L,[v,sqrtint(n)])));
+for(i=1,#S,my(v=S[i],p=s^3+40*s^2+(1140-2*v)*s+7120-40*v+351232/v,ss=nfroots(,p));for(j=1,#ss,my(h=ss[j]);if(denominator(h)!=1,next);my(b=z^2-h*z+v,r=lift(Mod(F,b)),r0=polcoef(r,0,z),n=-polcoef(r,1,z)/12500);if(!r0&&n>=0&&issquare(n),listput(Q,[h,v,sqrtint(n)]))));
+print("linear integral roots ",Vec(L));
+print("quadratic integral factors ",Vec(Q));
+if(Set(Vec(L))!=Set([[2,4],[-8,0]])||Set(Vec(Q))!=Set([[-16,64,0]]),error("unexpected result"));
+print("PASS");

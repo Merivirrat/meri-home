@@ -1,0 +1,3 @@
+imag coefficients: [(3, -2*(-h + p0 + r0)), (2, -2*(-h*p0 + h*r0 + p0**2 + p0*r0 + q0 - 7)), (0, -2*(-7*h**2 + h*q0*r0 + q0**2))]
+z2 reduced -2*(h*r0 + q0 - 7)
+septic mod11 no rational root

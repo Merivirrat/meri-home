@@ -1,0 +1,5 @@
+signed divisors 88; integer pair-root candidates 5
+five-stabilizer coordinates/absolute x [[-8, 0], [2, 4]]
+pair-stabilizer coordinates/absolute x [[-16, 64, 0]]
+x=4 quartic x^4 + 42*x^3 + 1224*x^2 + 9568*x + 175616; group [8, -1, 1, "D(4)"]; quadratic subdiscriminants [-55, -11, 5]
+PASS exact eligible integer unshifted exceptions 0,+4,-4
