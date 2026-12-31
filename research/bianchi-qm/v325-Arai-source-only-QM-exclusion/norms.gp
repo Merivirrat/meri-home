@@ -1,0 +1,1 @@
+for(i=1,10,my(D=[-15,-20,-23,-24,-31,-35,-39,-40,-47,-51][i],K=nfinit(quadpoly(D,z)),L=List());forprime(p=2,3000,for(j=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[j]);listput(L,[idealnorm(K,P),p])));print([D,vecsort(Vec(L))[1..100]]));
