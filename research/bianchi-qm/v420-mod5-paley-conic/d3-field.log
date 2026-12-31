@@ -1,0 +1,12 @@
+pk x^12 + 10*x^10 + 35*x^8 + 60*x^6 + 55*x^4 + Mod(-9*y + 27, y^2 - y + 1)*x^2 + 5
+start compositum
+reduce48
+nfinit compositum48
+H disc factors[3, 24; 5, 48; 73, 16]
+factor over H
+degrees [1, 1, 5, 5]
+quintic coefficient calculation
+S=[Mod(1, y^2 - y + 1), Mod(-6, y^2 - y + 1), Mod(-9*y + 52, y^2 - y + 1), Mod(63*y - 308, y^2 - y + 1), Mod(-324*y + 1602, y^2 - y + 1), Mod(1584*y - 8052, y^2 - y + 1); Mod(0, y^2 - y + 1), Mod(-1, y^2 - y + 1), Mod(60, y^2 - y + 1), Mod(-420, y^2 - y + 1), Mod(2238, y^2 - y + 1), Mod(-11220, y^2 - y + 1); Mod(0, y^2 - y + 1), Mod(0, y^2 - y + 1), Mod(60, y^2 - y + 1), Mod(-427, y^2 - y + 1), Mod(2250, y^2 - y + 1), Mod(-11154, y^2 - y + 1); Mod(0, y^2 - y + 1), Mod(0, y^2 - y + 1), Mod(35, y^2 - y + 1), Mod(-246, y^2 - y + 1), Mod(1278, y^2 - y + 1), Mod(-6270, y^2 - y + 1); Mod(0, y^2 - y + 1), Mod(0, y^2 - y + 1), Mod(10, y^2 - y + 1), Mod(-70, y^2 - y + 1), Mod(361, y^2 - y + 1), Mod(-1760, y^2 - y + 1); Mod(0, y^2 - y + 1), Mod(0, y^2 - y + 1), Mod(1, y^2 - y + 1), Mod(-7, y^2 - y + 1), Mod(36, y^2 - y + 1), Mod(-175, y^2 - y + 1)]
+eig -1 V=[Mod(3, y^2 - y + 1), Mod(-28, y^2 - y + 1), Mod(-9*y + 852, y^2 - y + 1); 1, 0, 0; 0, Mod(7, y^2 - y + 1), Mod(-186, y^2 - y + 1); 0, 1, 0; 0, 0, Mod(10, y^2 - y + 1); 0, 0, 1] Gram=[-40, Mod(45*y + 435, y^2 - y + 1), Mod(-1575*y - 13305, y^2 - y + 1); Mod(45*y + 435, y^2 - y + 1), Mod(-1260*y - 4700, y^2 - y + 1), Mod(41850*y + 143630, y^2 - y + 1); Mod(-1575*y - 13305, y^2 - y + 1), Mod(41850*y + 143630, y^2 - y + 1), Mod(-1385910*y - 4388770, y^2 - y + 1)]
+eig 1 V=[1, 0, 0; 0, Mod(39, y^2 - y + 1), Mod(-330, y^2 - y + 1); 0, Mod(27, y^2 - y + 1), Mod(-209, y^2 - y + 1); 0, Mod(9, y^2 - y + 1), Mod(-55, y^2 - y + 1); 0, 1, 0; 0, 0, 1] Gram=[-10, Mod(45*y + 195, y^2 - y + 1), Mod(-540*y - 1690, y^2 - y + 1); Mod(45*y + 195, y^2 - y + 1), Mod(-2430*y - 3730, y^2 - y + 1), Mod(25020*y + 31855, y^2 - y + 1); Mod(-540*y - 1690, y^2 - y + 1), Mod(25020*y + 31855, y^2 - y + 1), Mod(-253440*y - 270060, y^2 - y + 1)]
+PASS exact Paley involution and conic trace matrices
