@@ -1,0 +1,13 @@
+sextic S-class1
+EXACT TRACE QUOTIENT 1002.1-col1 good rank 8 with Steinberg tame inertia 8 / 8 inertia rows [[3, 1, 2, 1, [0, 0, 0, 1, 0, 0, 0, 0, 0]], [167, 22, 2, 1, [0, 0, 0, 0, 1, 0, 0, 0, 0]]]
+1002.1-col1 S3 K rank 3/3 line rank 9/9 counts [2, 13, 8] field x^6 - 2*x^5 + 13*x^4 - 8*x^3 + 32*x^2 + 24*x + 72
+sextic S-class1
+EXACT TRACE QUOTIENT 1002.1-col2 good rank 8 with Steinberg tame inertia 8 / 8 inertia rows [[3, 1, 2, 1, [0, 0, 0, 1, 0, 0, 0, 0, 0]], [167, 22, 2, 1, [0, 0, 0, 0, 1, 0, 0, 0, 0]]]
+1002.1-col2 S3 K rank 3/3 line rank 9/9 counts [2, 13, 8] field x^6 - 2*x^5 + 13*x^4 - 8*x^3 + 32*x^2 + 24*x + 72
+sextic S-class1
+EXACT TRACE QUOTIENT 1014.2-col1 good rank 9 with Steinberg tame inertia 10 / 10 inertia rows [[13, 10, 2, 1, [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]], [13, 3, 2, 1, [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]]]
+1014.2-col1 S3 K rank 4/4 line rank 10/11 counts [3, 8, 10] field x^6 - 2*x^5 - x^4 + 12*x^3 + 59*x^2 - 146*x + 93
+sextic S-class1
+EXACT TRACE QUOTIENT 1023.3-col1 good rank 11 with Steinberg tame inertia 11 / 11 inertia rows [[3, 1, 2, 1, [0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0]], [31, 13, 2, 1, [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]]]
+1023.3-col1 S3 K rank 4/4 line rank 12/12 counts [2, 10, 9] field x^6 + 5*x^4 - 2*x^3 + 2*x^2 + 12*x + 18
+END OF RANK AUDIT 4

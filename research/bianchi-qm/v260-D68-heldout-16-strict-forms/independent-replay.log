@@ -1,0 +1,8 @@
+source.log PASS six immutable Cremona raw blobs, eight 25-coefficient columns, four exact conjugate pairs.
+residual.log RESULT 1023.3-col1 possible cubic ray lines: 0
+compile.log (ok)
+model-search.log RESULT 2490 1
+signed.log PASS models 1
+isogeny.log PASS exact Velu 5-isogeny with kernel x^2+1 and genus-field discriminant 68^2.
+strict.log END OF RANK AUDIT 4
+PASS all stages; eight raw eigenpackets by four explicit comparisons and conjugation.
