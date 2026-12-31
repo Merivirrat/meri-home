@@ -1,0 +1,5 @@
+pair algebra polynomial u**12 - 372*u**10 + 62304*u**8 - 5917760*u**6 + 335847936*u**4 - 10811876352*u**2 + 156790657024
+PASS beta²/(alpha gamma)=-12 and R=-3*(beta/(6alpha))²
+mu3 absent witness (11, 9)
+noncube witness (109, 76, 15, 45)
+PASS W(zeta3,cuberoot(R))/W is S3 of degree 6
