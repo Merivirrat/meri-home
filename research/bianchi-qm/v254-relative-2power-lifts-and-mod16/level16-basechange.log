@@ -1,0 +1,4 @@
+  ***   Warning: new maximum stack size = 2000003072 (1907.352 Mbytes).
+["absolute field", y^6 - y^5 - 131*y^4 + 613*y^3 + 5876*y^2 - 54862*y + 134114, "class group", [3], "base", [3]]
+["K LEVEL16", 645, [46, 172, 136], "all", 354, "basis", 15, "rank", 14, "mismatches", 162, "D", Mod(-512480630/3*z - 2173319872/3, z^2 - z + 8)*y^2 + Mod(-565992126*z - 2871529216, z^2 - z + 8)*y + Mod(30055803839/3*z + 114040145572/3, z^2 - z + 8), "norm", Mod(45*z - 360, z^2 - z + 8), "kernel discr and basechanged class PASS"]
+["K LEVEL16", 23349, [46, 174, 136], "all", 356, "basis", 14, "rank", 13, "mismatches", 164, "D", -11/3*y^2 - 12*y + 611/3, "norm", -4887, "kernel discr and basechanged class PASS"]

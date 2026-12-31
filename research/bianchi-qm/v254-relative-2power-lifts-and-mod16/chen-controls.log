@@ -1,0 +1,4 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+["residual cubic", y^3 - 2*y^2 - 76*y + 314, "disc", -172, "class group", [], "A B", -58/3, 3547/108]
+["DIRECT8 EXACT", 1, "parameter", 31/18, "sqrt Q", Mod(-1/18*y^2 + 49/18, y^3 - 2*y^2 - 76*y + 314), "scale", 4, "source target short", 5444/3, 15188507/108]
+["DIRECT8 EXACT", 2, "parameter", 109/126, "sqrt Q", Mod(-11/126*y^2 - 2/7*y + 611/126, y^3 - 2*y^2 - 76*y + 314), "scale", 196, "source target short", -188914468/3, -20775061860373/108]
