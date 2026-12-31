@@ -1,0 +1,35 @@
+# Certified equations of the two residual genus-three graph quotients
+
+The smooth projective normalizations, not the generally singular affine plane models, are meant. Use GRAPH-PARITY.md for the five-letter S₅ cover, orientations, arithmetic descent, and genus-three computation. The two curves here are **not** claimed to have been solved for rational points.
+
+## A primitive element and exact denominator/degree control
+
+Write h=(ν+4)⁻¹. In this coordinate the two shifted t-parameters have sum (1−70h+392h²)/2 and product (1+28h)²/16; this is direct expansion of t±=−ξ±²/16. Also ξ₊ξ₋=4(1+28h). Let (zᵢ), (wⱼ) be the two root lists of the canonical quintic f₀(z)−200000 t z, where f₀=(z+8)²(z³+24z²+692z−5488). For a bijection λ set
+
+    L(λ)=Σᵢ zᵢ w_{λ(i)}.
+    Rε(h,S)=∏_{relative sign(λ)=ε} (S−L(λ)),   ε=+,−.
+
+L(λ) is invariant under swapping the branches and inverting the comparison, and under v, hence defined on the desired signed cover. In the regular A₅² action its stabilizer contains the graph of the comparison. Such a graph is maximal: adding any element not in it gives a nontrivial normal subgroup of the first factor in the generated subgroup, hence the full product. The values are not all equal on a relative-sign orbit: the span of differences of the even permutations of the w-vector is the entire sum-zero subspace since the standard four-dimensional A₅ representation is irreducible and the w’s are not all equal; the z-vector with distinct coordinates cannot annihilate that span. (Apply this argument over the common splitting field as scalars, with index permutations acting linearly.) Thus the stabilizer is exactly the graph. Graphs attached to bijections of different relative parities are also distinct because the centralizer of A₅ in its five-letter action is trivial. All 120 values are distinct generically. Each Rε is monic degree 60 and defines the actual graph quotient birationally over Q(h), not a further quotient or a different form. At particular fibers the planar L coordinate can collide.
+
+The two b-parameters b±=200000 t± have sum 100000(1−70h+392h²) and product 2500000000(1+28h)². Thus all zᵢ,wⱼ are integral over Z[h]. The monic coefficients already known to lie in Q(h) consequently lie in Z[h] by integral closure. In the coefficient of S^(60−n) the root variables have bi-degree (n,n). Average the two signed coefficients: this polynomial is separately symmetric and is symmetric under exchange of the lists. Each of the two t variables appears only in the weight-four elementary symmetric coefficient of its quintic. Therefore the average has degree ≤d=⌊n/4⌋ in each t separately. By symmetry under interchange it has total degree ≤d in the pair (sum of t’s, product of t’s), using e.g. the symmetric monomial basis. Both these functions have h-degree at most 2, so this contribution has h-degree ≤2d.
+
+The half-difference, alternating separately in each root list, is divisible by both Vandermondes. The remaining symmetric coefficient is again symmetric under exchange and has bidegree (n−10,n−10). The oriented product of Vandermondes is
+
+    5·(2000000000000)²·4(1+28h) H(t₊)H(t₋),   H(t)=16t²+13t+8,
+
+which has h-degree ≤5. Thus the alternating contribution vanishes if n<10 and has degree at most 5+2⌊(n−10)/4⌋ otherwise. Combining both bounds gives deg_h coefficient≤⌊n/2⌋. Thirty-one integral evaluations h=1,…,31 are therefore sufficient for all coefficients.
+
+## Exact audit by isolation, integer rounding, and interpolation
+
+For integral h=1,…,31 the two t values are positive, real, distinct. The script requests 3400-bit *guesses* in PARI for the ten roots of the integral monic decic f₀²−(b₊+b₋)z f₀+b₊b₋z². No accuracy assumption on PARI's approximate roots is needed. Write Q=2^2048 and let the centers have Gaussian numerator scaled by Q. Using exact integer computations, the program verifies that the ten disjoint disks of radius 4/Q each contain one, and only one, root. In detail, at a center c, the inequality |F(c)|+M(4/Q)²<|F′(c)|·4/Q is sufficient by Rouché; a simultaneous upper bound M for all remaining Taylor terms divided by the radius squared is 2¹⁰ Σ|Fⱼ|Rʲ, with R an integer greater than the absolute value of every disk and at least one. The programmed lower derivative bound uses the maximum of the absolute real and imaginary parts; upper bounds use their sum. A second rational derivative bound for f₀(z)/z proves correct the root assignment by sign of the real part of 2 f₀(c)/c−(b₊+b₋). In each fiber the three real roots are ordered increasingly, followed by the lower then upper conjugate roots. Its Vandermonde is positive imaginary: mixed real-conjugate products are positive, and the final pair difference is positive imaginary. The product of the two Vandermondes is negative real whereas the oriented product above is positive. Relative parity is consequently minus the parity in these two sorted lists.
+
+The code computes the two 60-factor products using Gaussian fixed-point numerators with rounding at every multiplication. A dot product for L differs from the true root by at most δ/Q, δ=40R+10, while |L|≤5R²=M₀. Using the coefficient-sum norm, after each step multiplication by S−L has norm ≤1+M₀; the rounded dot product perturbs this by at most δ/Q, and rounding of all polynomial coefficient products contributes ≤122/Q per step. Induction or telescoping gives a total error ≤60(δ+122)(M₀+3)^59/Q, checked strictly <1/4 at each h. Because the true coefficients are rational integers, the nearest integer to each real part is exact. This is a certificate, not numerical recognition. Integral interpolation in the Newton falling-factorial basis then tests divisibility of each finite difference by its factorial and the vanishing of every difference above the theoretical degree bound.
+
+## Reproduction and an independent exact finite-field audit
+
+Run from the directory containing bianchi-genus-one-qm14:
+
+    python bianchi-genus-one-qm14/graph-equations.py bianchi-genus-one-qm14/graph-equations.json
+    python bianchi-genus-one-qm14/graph-equations-audit.py
+
+Both scripts accept GP as the environment variable giving a PARI/GP executable; only standard Python is otherwise used. The JSON encodes first ε=+, then ε=−; each array is in descending order of S degree, and each integer vector within an array gives coefficients in ascending order of h. File length 261696 bytes, SHA-256 a8480a5fccd8da73aba7db35662af2622fb8f8925fa7474430e55f6fbb6d83da; the largest absolute coefficient has 686 bits. The second program independently reconstructs each specialized polynomial from all 120 bijections over degree-12 extensions of F₉₇,F₁₀₁,F₁₆₇,F₂₁₁ at twelve held-out h-values, verifying every coefficient with the signed Vandermonde formula. It also verifies that the canonical identity L=Σzᵢ²=−680 at h=0,1/4 is on the negative and not on the positive equation. Neither this finite cross-check nor the occurrence of particular rational points substitutes for the function-field identification.

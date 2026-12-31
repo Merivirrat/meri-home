@@ -1,0 +1,15 @@
+identity at h=0,1/4; parity 1 : [0, 0]
+identity at h=0,1/4; parity 2 : [1, 1]
+p 97 h 43 both equations exact
+p 97 h 46 both equations exact
+p 97 h 48 both equations exact
+p 101 h 44 both equations exact
+p 101 h 45 both equations exact
+p 101 h 46 both equations exact
+p 167 h 44 both equations exact
+p 167 h 45 both equations exact
+p 167 h 46 both equations exact
+p 211 h 43 both equations exact
+p 211 h 45 both equations exact
+p 211 h 49 both equations exact
+PASS

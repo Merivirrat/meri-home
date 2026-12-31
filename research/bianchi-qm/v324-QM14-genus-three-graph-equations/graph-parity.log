@@ -1,0 +1,3 @@
+relative parity 1 w inertia fixed 16 v at both ends fixed 10 g 15 g/sign 3
+relative parity -1 w inertia fixed 10 v at both ends fixed 16 g 21 g/sign 3
+PASS

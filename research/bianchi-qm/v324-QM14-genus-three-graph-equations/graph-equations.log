@@ -1,0 +1,5 @@
+EQUATIONS primitive monic degree 60, h=1/(nu+4), coefficients highest S-power first; integer vectors ascending in h.
+relative parity + coefficient height bits 686 coefficient rows 0,1,2 [[1], [-19200], [173748000, 0]]
+relative parity - coefficient height bits 686 coefficient rows 0,1,2 [[1], [-19200], [173748000, 0]]
+JSON bytes 261696 sha256 a8480a5fccd8da73aba7db35662af2622fb8f8925fa7474430e55f6fbb6d83da
+PASS
