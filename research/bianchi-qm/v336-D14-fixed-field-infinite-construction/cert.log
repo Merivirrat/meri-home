@@ -1,0 +1,7 @@
+x=1 split residual units and norm disc factors [2, 36; 3, 12; 5, 80; 7, 40; 11, 12; 13, 30]
+geometric branch stabilizer trivial at 19 residue sqrt(-29)=3
+x=152/7 split residual units and norm disc factors [2, 36; 3, 24; 5, 84; 7, 20; 13, 30; 233, 6; 257, 12; 367, 12]
+geometric branch stabilizer trivial at 19 residue sqrt(-29)=3
+x=437/118 split residual units and norm disc factors [2, 36; 3, 24; 5, 66; 7, 40; 11, 12; 13, 30; 191, 12; 313, 12; 19289, 12; 49333, 6]
+geometric branch stabilizer trivial at 11 residue sqrt(-29)=2
+PASS
