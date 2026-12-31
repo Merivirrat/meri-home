@@ -1,0 +1,2 @@
+F7 y^3 - y^2 - 2*y + 1 discr 49 cubic conjugate x [Mod(27/28*y^2 - 27/7, y^3 - y^2 - 2*y + 1), Mod(-27/28*y - 27/14, y^3 - y^2 - 2*y + 1), Mod(-27/28*y^2 + 27/28*y - 27/28, y^3 - y^2 - 2*y + 1)]
+rational model [0, 1, 0, -4573, 104831] rank 0; F7 torsion order 3, witness order infinite
