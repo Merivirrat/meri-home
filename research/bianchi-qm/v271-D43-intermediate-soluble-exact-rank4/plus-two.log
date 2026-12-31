@@ -1,0 +1,4 @@
+original degree-eight quotient has F-point; parameter has degree 8 over Q
+non-torsion quartic F0-points in both +/- parts, independent over F
+["two plus points", [[25859/1521, -19060/1521, -6400/1521, 1288/1521]~, [864733/6591, -1621747/19773, -97547/2197, 421946/19773]~], [[993937/80802, -446207/80802, -324167/80802, 139505/80802]~, [82274912/902289, -92585212/2706867, -52268191/1804578, 62414317/5413734]~]]
+["finite 2-descent independent image", [[11, 1, 2, Mat([0, 1])], [11, 2, 10, Mat([1, 1])]]]

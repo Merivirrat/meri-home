@@ -1,0 +1,5 @@
+original degree-eight quotient has F-point; parameter has degree 8 over Q
+non-torsion quartic F0-points in both +/- parts, independent over F
+["ternary cubic coefficient triples", [[3, 0, 0], [2, 1, 0], [1, 2, 0], [0, 3, 0], [2, 0, 1], [1, 1, 1], [0, 2, 1], [1, 0, 2], [0, 1, 2], [0, 0, 3]], "nonzero coefficients", 10]
+["exact cardano parity", [0, 0, 1, 0]]
+intermediate cubic fiber field = F times root field of m=x^3-3x-w^3-3w^2+w+4

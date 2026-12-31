@@ -1,0 +1,17 @@
+read("point-direct.gp");
+B4=bnfinit(f0,1); nu4=unit4; zz=zet;
+C0=-zz^3-3*zz^2+zz+4; m=x^3-3*x+C0;
+ct0=b4([2645,89,1196,718])/3;X0=b4([0,1,0,0]);W0=b4([-4,0,-1,-1]);
+gc=ct0*m;if(subst(gc,x,X0)!=W0^3,error("point equation"));
+cdisc=16*poldisc(gc);if(!nfeltispower(B4,cdisc/(nu4^2),6,&sc),error("model scale"));sc=nfbasistoalg(B4,sc);
+A=polcoef(gc,3);B=polcoef(gc,2);C=polcoef(gc,1);D0=polcoef(gc,0);H=(B^2-3*A*C)*x^2+(B*C-9*A*D0)*x+C^2-3*B*D0;J=2*deriv(gc)*H-3*gc*deriv(H);
+Q0=[4*subst(H,x,X0)/(W0^2*sc^2),-4*subst(J,x,X0)/(W0^3*sc^3)];Edd=ellinit([0,-27*nu4^2],B4);if(!ellisoncurve(Edd,Q0),error("isogeny map"));print(["point on dual target",Q0,ellorder(Edd,Q0)]);
+Ppre=x^3-Q0[1]*x^2+4*nu4^2;if(#nfroots(B4,Ppre),error("rational preimage"));
+APL=rnfequation(B4,m,1);PL=subst(APL[1],x,y);LL=nfinit(PL);rL=Mod(y,PL);wL=subst(lift(APL[2]),x,rL);if(APL[3]||subst(f0,z,wL)||rL^3-3*rL-wL^3-3*wL^2+wL+4,error("wrong absolute field"));
+embL(t)=subst(lift(t),z,wL);
+Pover=x^3-embL(Q0[1])*x^2+4*embL(nu4)^2;Roots=nfroots(LL,Pover);if(#Roots!=3,error("not split in cyclic field"));
+ML=matrix(12,12,i,j,polcoef(lift(wL^((j-1)%4)*rL^((j-1)\4)),i-1));MI=ML^-1;
+relL(v)={my(c=MI*Col(vector(12,i,polcoef(lift(v),i-1))));Mod(sum(j=0,2,sum(i=0,3,c[i+1+4*j]*zz^i)*x^j),m)};
+beta=2*embL(nu4)/Roots[1];if(trace(relL(beta))||norm(relL(beta))!=-2*nu4,error("trace norm"));
+print(["trace-zero norm witness",nfalgtobasis(LL,beta)]);print(["trace & norm",trace(relL(beta)),norm(relL(beta))]);
+print("PASS nontrivial cyclic cubic dual class realized by exact point");

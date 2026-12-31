@@ -1,0 +1,7 @@
+read("ray-orthog.gp");
+wi=r+1/r;p4=z^4-3*z^3+3*z^2+15*z-18;B4=bnfinit(p4,1);zz=Mod(z,p4);nu4=-1308*zz^3+6973*zz^2-18391*zz+16439;
+SM=Mod(bnrgaloismatrix(BR,lift(1/r)),3);kk=Mod(Poss[1],3);if(SM~*kk!=kk,error("not pure anti"));print(["anti ray dimensions",lift(matinverseimage(ns,-SM~*ns))]);
+S4=concat(Vec(idealprimedec(B4,2)),Vec(idealprimedec(B4,3)));md4=matid(4);for(i=1,#S4,md4=idealmul(B4,md4,idealpow(B4,S4[i],condexp(S4[i]))));rb=bnrinit(B4,md4,1);ids=select(i->rb.cyc[i]%3==0,[1..#rb.cyc]);M=Mod(matrix(0,#ids),3);tar=Mod(matrix(0,1),3);
+{forprime(p=5,300,if(p==43,next);my(ps=select(P->P.f==1,Vec(idealprimedec(F,p))),qs=select(P->P.f==1,Vec(idealprimedec(B4,p))));for(j=1,#ps,my(P=ps[j],res=nfmodpr(F,wi,P),Q=select(q->nfmodpr(B4,zz,q)==res,qs)[1],cs=bnrisprincipal(rb,Q,0),new=matconcat([M;Mod(Mat(vector(#ids,i,cs[ids[i]])),3)]),rhs=(bnrisprincipal(BR,P,0)~*kk));if(matrank(new)>matrank(M),M=new;tar=matconcat([tar;Mat(rhs)]);if(matrank(M)==#ids,break(2)))));}
+k4e=matsolve(M,tar);k4=Mod(Col(vector(#rb.cyc,j,if(setsearch(Set(ids),j),k4e[setsearch(Set(ids),j),1],0))),3);if(k4==k4*0,error("zero class"));print(["F0 ray",rb.cyc,"char",lift(k4)]);
+HH=mathnf(concat(lift(matker(Mat(k4~))),3*matid(#rb.cyc)));print(["subgroup",HH,"det",matdet(HH)]);cubic=bnrclassfield(rb,HH,1);print(["anti cubic extension",cubic]);cr=rnfpolredbest(B4,cubic);if(!nfeltispower(B4,poldisc(cr),2,&dres),error("disc not square"));dr=nfbasistoalg(B4,dres);ct=4*dr/nu4;print(["reduced",cr,"scaled cubic",ct,"witness Jacobian",16*poldisc(ct*cr)==ct^6*nu4^2]);

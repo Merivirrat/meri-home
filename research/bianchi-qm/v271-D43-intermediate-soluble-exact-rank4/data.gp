@@ -1,0 +1,3 @@
+P=y^8-3*y^7+7*y^6+6*y^5-6*y^4+6*y^3+7*y^2-3*y+1;F=bnfinit(P,1);if(!bnfcertify(F),error("F class"));r=Mod(y,P);
+a=(7*r^7-18*r^6+39*r^5+69*r^4-41*r^3+45*r^2+82*r-11)/8;th=(25*r^7-30*r^6+57*r^5+411*r^4+249*r^3-45*r^2+334*r+243)/24;d=(5*r^7-22*r^6+61*r^5-37*r^4-27*r^3+79*r^2-54*r+11)/4;
+f=x^4+(-18*a-84)*x^2+(-144*a-344)*x+(-279*a-291);if(a^2-a+11||subst(f,x,th),error("field data"));g=-divrem(f,x-th)[1]/d;b=16*poldisc(g);if(!nfeltispower(F,-27*b,2,&a3),error("wrong twist"));a3=nfbasistoalg(F,a3);E=ellinit([0,b],F);Ep=ellinit([0,-27*b],F);print(["base class",F.cyc,"b primes",apply(i->[i[1].p,i[2]],Vec(idealfactor(F,b)~)),"b root norm",norm(a3),"cond norm",idealnorm(F,ellglobalred(E)[1])]);

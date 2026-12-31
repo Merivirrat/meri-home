@@ -1,0 +1,9 @@
+read("point-direct.gp");
+A0=matrix(8,8,i,j,polcoef(lift(th^((j-1)\2)*a^((j-1)%2)),i-1));dc=matsolve(A0,Col(vector(8,i,polcoef(lift(D),i-1))));Dc=vector(4,j,dc[2*j-1]+dc[2*j]*a);if(sum(i=1,4,Dc[i]*th^(i-1))!=D,error("recover D(T)"));
+f3=divrem(f,x-th)[1];be=Mod(x,f3);de=sum(i=1,4,Dc[i]*be^(i-1));if(norm(de)!=-1/D,error("wrong cubic norm"));H2=vector(10);ctr=0;for(k=0,3,for(j=0,3-k,my(i=3-j-k);ctr++;H2[ctr]=[i,j,k,3!/(i!*j!*k!)*polcoef(lift(be^(j+2*k)/de),2)]));print(["ternary cubic coefficient triples",apply(v->v[1..3],H2),"nonzero coefficients",#select(v->v[4]!=0,H2)]);
+GG=varhigher("Z",y);XX=varhigher("X",GG);BG=bnfinit(p,1);GGred=rnfpolredbest(BG,GG^2+GG+1,3);GPOL=GGred[1];Gnf=nfinit(GPOL);gr=GGred[2];gu=GGred[3];EF(t)=subst(lift(t),y,gr);
+f3g=sum(i=0,3,EF(polcoef(f3,i))*XX^i);bb=Mod(XX,f3g);dg=sum(i=1,4,EF(Dc[i])*bb^(i-1));H=dg*(EF(tp)-bb)/EF(wp);if(norm(H)!=1,error("not norm one"));if(!nfeltispower(F,-poldisc(f3)/3,2,&dd),error("wrong cubic character"));dd=nfbasistoalg(F,dd);Z3=2*gu+1;ds=EF(dd)*Z3;ta=(-polcoef(f3g,2)-bb+ds/subst(deriv(f3g),XX,bb))/2;if(subst(f3g,XX,ta)||ta==bb,error("not generator"));act(c)=subst(lift(c),XX,ta);
+if(act(act(act(bb)))!=bb,error("not cyclic"));xi=1+H+H*act(H);if(!xi||xi!=H*act(xi),error("Hilbert90"));AA=norm(xi);if(H/act(H)*act(xi)^3!=AA,error("ratio radical"));
+wi0=EF(wi);bm=-wi0^3-3*wi0^2+wi0+4;c0=XX^3-3*XX+bm;B0=-zet^3-3*zet^2+zet+4;dd0=0;if(!nfeltispower(F0,-27*(B0^2-4),2,&dd0),error("bad classfield"));sqb=EF(emb4(nfbasistoalg(F0,dd0)))/(3*Z3);if(sqb^2!=bm^2-4,error("cardano discriminant"));BB=(-bm+sqb)/2;
+tests=apply(t->nfeltispower(Gnf,t,3),[AA,BB,AA/BB,AA*BB]);print(["exact cardano parity",tests]);if(tests[1]||tests[2]||tests[3]+tests[4]!=1,error("field not identified"));print("intermediate cubic fiber field = F times root field of m=x^3-3x-w^3-3w^2+w+4");
+
