@@ -1,0 +1,1 @@
+f=x^4+30*x^2-1088*x+3489;if(poldisc(f)!=-2^24*3^7*17^2,error("discriminant"));{for(i=1,2,my(p=[37,61][i],fac=factor(Mod(1,p)*f),ds=vector(#fac[,1],j,poldegree(fac[j,1])));if(kronecker(-3,p)!=1||kronecker(-102,p)!=1||ds!=[[1,3],[2,2]][i]||vecmax(fac[,2])!=1,error("Frobenius"));print("split prime ",p,": ",lift(fac[,1]));)} 

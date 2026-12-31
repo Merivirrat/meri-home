@@ -1,0 +1,2 @@
+split prime 37: [x + 3, x^3 + 34*x^2 + 2*x + 16]~
+split prime 61: [x^2 + 29*x + 22, x^2 + 32*x + 56]~
