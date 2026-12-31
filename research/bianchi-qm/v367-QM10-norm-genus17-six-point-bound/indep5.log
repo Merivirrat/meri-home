@@ -1,0 +1,4 @@
+common multiple 15872
+orders 0..2 rank 3 with known logarithm 4
+scaled log [v^5 + v^2 + 3, 4*v^5 + 4*v^4 + 4*v^3 + 4*v^2 + 2, v^4 + v^3 + 3, 4*v^5 + v^2 + v + 4, v^5 + 2*v^4 + v^3 + v^2 + 2*v, v^4 + 4*v^3 + v^2 + 4, 4*v^4 + 4*v^3 + 3*v^2 + 4*v + 3, 4*v^5 + 4*v^4 + 4*v^2 + 3*v + 3, v^5 + 4*v^4 + v^3 + 4]
+Nine Jacobian chart scalar multiples exactly agree with division polynomials at precision 25. PASS.
