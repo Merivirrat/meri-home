@@ -1,0 +1,4 @@
+Direct norm cubic: 3*u^3+4*v^3-5*w^3=0
+Reverse norm cubic: 3*u^3+4*v^3-150*w^3=0
+Reverse impossible e=1,2; Jac scaling and all constants verified.
+Reverse specialization at j=0: exact polynomial identity and discriminant factor PASS.
