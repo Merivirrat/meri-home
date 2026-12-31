@@ -1,0 +1,13 @@
+product 5 1 2 6
+product 6 2 0 16
+product 10 2 1 46
+graph 16 33
+graph 10 36
+resolution 6 integer exclusion fraction 5/64
+resolution 7 integer exclusion fraction 5/64
+resolution 8 integer exclusion fraction 11/128
+resolution 9 integer exclusion fraction 43/512
+resolution 10 integer exclusion fraction 43/512
+resolution 11 integer exclusion fraction 171/2048
+resolution 12 integer exclusion fraction 341/4096
+PASS
