@@ -1,0 +1,9 @@
+mod 4 q 1 quartic pairs 88 bad 24
+mod 4 q 3 quartic pairs 88 bad 24
+mod 4 q 5 quartic pairs 88 bad 24
+mod 4 q 7 quartic pairs 88 bad 24
+mod 8 q 1 quartic pairs 64 bad 0
+mod 8 q 3 quartic pairs 64 bad 0
+mod 8 q 5 quartic pairs 64 bad 0
+mod 8 q 7 quartic pairs 64 bad 0
+PASS real lifts: 96 involutions, nonidentity S4 action

@@ -1,0 +1,4 @@
+PASS exact cyclotomic field homomorphism SL2(Z/8): 384 elements, 768 generator edges, image 48
+PASS exact semilinear extension to GL2(Z/8), all 1536 conjugation identities
+PASS exact labeled projective identification on SL2, alignment ((0, -1, 0), (-1, 0, 0), (0, 0, -1))
+PASS all determinant-section actions compensate cyclotomic action on i; full conic descent

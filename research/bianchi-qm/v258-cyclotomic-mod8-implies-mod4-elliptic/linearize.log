@@ -1,0 +1,2 @@
+PASS exact Q(zeta8) linear matrices for all 384 elements, 768 right multiplication edges in SL2(Z/8). Scalars dI mapped to (2/d)I; all 1536 cyclotomic determinant compatibilities hold.
+PASS Pauli-triple adjoint rotations S: X<->Z,Y->-Y and T: X->Y,Y->-X,Z->Z; conjugate i gives Y->-Y.
