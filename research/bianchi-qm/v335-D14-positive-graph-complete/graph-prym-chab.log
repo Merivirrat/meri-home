@@ -1,0 +1,6 @@
+delta 0 k 3 section dim 20 ambient jets 49 D1-D2 rational over F3 dim 1
+result 0 no lift
+delta 3 k 3 section dim 20 ambient jets 49 D1-D2 rational over F3 dim 1
+result 3 no lift
+delta 6 k 3 section dim 20 ambient jets 49 D1-D2 rational over F3 dim 1
+result 6 no lift

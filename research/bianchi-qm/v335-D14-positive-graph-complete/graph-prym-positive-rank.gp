@@ -1,0 +1,13 @@
+ck(v,s)=if(!v,error(s));
+f=-12005*x^6+24010*x^5-29155*x^4+93100*x^3-191835*x^2+160874*x-54269;
+K=y^6-2*y^5+20*y^4-20*y^3+105*y^2-42*y+154;rt=polredbest(f,1);ck(subst(rt[1],x,y)==K,"same field");th=subst(lift(rt[2]),x,Mod(y,K));ck(subst(f,x,th)==0,"specific branch root");
+B=bnfinit(K,1);ck(bnfcertify(B)==1,"certified class group and units");SS=concat(vector(3,i,idealprimedec(B,[2,5,7][i])));SP=bnfsunit(B,SS);ck(B.cyc==[6]&&SP[5][1]==1,"S-class group trivial");U=concat(concat([B.tu[2]],B.fu),SP[1]);ck(B.tu[1]==2&&#U==9,"2-S-unit generators");U=apply(a->Mod(a,K),U);print("certified class,S-class,unit number ",[B.cyc,SP[5][1],#U]);
+P2=idealprimedec(B,2);ck(vecsort(vector(#P2,j,P2[j].e*P2[j].f))==[2,4],"dyadic factors");QR2=[-1,2,-2,5,-5,10,-10];common=select(d->vecmin(vector(#P2,j,nfislocalpower(B,P2[j],d,2))),QR2);ck(#common==0,"no common quadratic");print("dyadic quadratic subfields ",vector(#P2,i,[P2[i].e,P2[i].f,select(d->nfislocalpower(B,P2[i],d,2),QR2)]));
+lc(q)={for(i=0,7,my(s=(-1)^bittest(i,0)*2^bittest(i,1)*5^bittest(i,2));if(vecmin(vector(#P2,j,nfislocalpower(B,P2[j],q*s,2))),return(1)));return(0);};
+wit(dd,a,b,den)={my(N=nfinit(z^2-dd),pp=idealprimedec(N,2),r=Mod(z,N.pol),t=(a+b*r)/den);ck(#pp==1 && nfislocalpower(N,pp[1],subst(f,x,t),2),"actual local quadratic divisor");(a/den-th)^2-dd*(b/den)^2};
+a1=wit(-1,-5,4,5);a2=wit(5,-5,2,3);H=[Mod(1,K),a1,a2,a1*a2];ck(!vecmax(vector(3,i,lc(H[i+1]))),"two independent local witnesses");print("exact dyadic fake-image basis from two quadratic divisors");
+mc(m)=prod(i=1,#U,if(bittest(m,i-1),U[i],1));
+L=List();LN=List();for(m=0,511,q=Mod(1,K)*mc(m);if(issquare(norm(q)),listput(LN,m);if(vecmax(vector(4,j,lc(q*H[j]))),listput(L,m))));
+sc=vector(16,j,(-1)^bittest(j-1,0)*2^bittest(j-1,1)*5^bittest(j-1,2)*7^bittest(j-1,3));actual=List();for(j=1,16,k=0;for(i=1,#L,if(#nfroots(B,x^2-sc[j]*mc(L[i])),listput(actual,L[i]);k++));ck(k==1,"unique global scalar mask"));
+ck(#LN==64&&#L==16&&Set(Vec(actual))==Set(Vec(L)),"all allowed masks are global scalars");print("norm-square masks ",#LN," local-compatible masks ",Vec(L)," all rational scalar masks verified");
+tors=[11,13,17,19];nums=vector(#tors,i,subst(hyperellcharpoly(Mod(1,tors[i])*f),x,1));ck(gcd(nums)==1 && vecmin(vector(#tors,i,poldisc(f)%tors[i]!=0)),"torsion check");for(i=1,#tors,ck(gcd(vector(#tors,j,if(j==i,0,nums[j])))%tors[i]!=0,"prime-to-p injection at distinct prime"));print("Prym torsion bound 1: ",[tors,nums]);print("PASS");
