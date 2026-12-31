@@ -1,0 +1,79 @@
+11 split 2 a -3 zeta8 exponent 1 omega i exponent 1
+11 split 9 a -3 zeta8 exponent 1 omega i exponent 1
+17 inert a_v 13 zeta8 exp 2 omega i exp 3 a_p²/omega 21 squareclass 21
+19 split 3 a 5 zeta8 exponent 5 omega i exponent 1
+19 split 16 a 5 zeta8 exponent 5 omega i exponent 1
+23 inert a_v -25 zeta8 exp 4 omega i exp 2 a_p²/omega 21 squareclass 21
+31 split 8 a -5 zeta8 exponent 5 omega i exponent 1
+31 split 23 a 5 zeta8 exponent 1 omega i exponent 1
+37 inert a_v -53 zeta8 exp 2 omega i exp 1 a_p²/omega 21 squareclass 21
+41 inert a_v -2 zeta8 exp 6 omega i exp 1 a_p²/omega 84 squareclass 21
+47 split 21 a 3 zeta8 exponent 7 omega i exponent 3
+47 split 26 a -3 zeta8 exponent 3 omega i exponent 3
+53 split 17 a -3 zeta8 exponent 4 omega i exponent 0
+53 split 36 a 3 zeta8 exponent 0 omega i exponent 0
+59 inert a_v 97 zeta8 exp 0 omega i exp 2 a_p²/omega 21 squareclass 21
+61 inert a_v -101 zeta8 exp 6 omega i exp 3 a_p²/omega 21 squareclass 21
+67 inert a_v 113 zeta8 exp 4 omega i exp 0 a_p²/omega 21 squareclass 21
+71 inert a_v -58 zeta8 exp 0 omega i exp 0 a_p²/omega 84 squareclass 21
+73 inert a_v -43 zeta8 exp 6 omega i exp 1 a_p²/omega 189 squareclass 21
+79 split 34 a -5 zeta8 exponent 5 omega i exponent 1
+79 split 45 a 5 zeta8 exponent 1 omega i exponent 1
+83 inert a_v 82 zeta8 exp 0 omega i exp 2 a_p²/omega 84 squareclass 21
+89 inert a_v -11 zeta8 exp 2 omega i exp 3 a_p²/omega 189 squareclass 21
+97 inert a_v -142 zeta8 exp 6 omega i exp 1 a_p²/omega 336 squareclass 21
+101 inert a_v -181 zeta8 exp 6 omega i exp 3 a_p²/omega 21 squareclass 21
+103 inert a_v -185 zeta8 exp 4 omega i exp 2 a_p²/omega 21 squareclass 21
+107 inert a_v 25 zeta8 exp 0 omega i exp 2 a_p²/omega 189 squareclass 21
+109 split 25 a 11 zeta8 exponent 2 omega i exponent 2
+109 split 84 a -11 zeta8 exponent 6 omega i exponent 2
+113 inert a_v 142 zeta8 exp 6 omega i exp 1 a_p²/omega 84 squareclass 21
+127 split 15 a 10 zeta8 exponent 1 omega i exponent 1
+127 split 112 a -10 zeta8 exponent 5 omega i exponent 1
+131 split 44 a 3 zeta8 exponent 3 omega i exponent 3
+131 split 87 a 3 zeta8 exponent 3 omega i exponent 3
+137 inert a_v 253 zeta8 exp 2 omega i exp 3 a_p²/omega 21 squareclass 21
+139 inert a_v 194 zeta8 exp 0 omega i exp 2 a_p²/omega 84 squareclass 21
+149 split 57 a 9 zeta8 exponent 6 omega i exponent 2
+149 split 92 a -9 zeta8 exponent 2 omega i exponent 2
+151 inert a_v -281 zeta8 exp 0 omega i exp 0 a_p²/omega 21 squareclass 21
+157 inert a_v -125 zeta8 exp 2 omega i exp 1 a_p²/omega 189 squareclass 21
+163 split 42 a 7 zeta8 exponent 3 omega i exponent 3
+163 split 121 a 7 zeta8 exponent 3 omega i exponent 3
+167 inert a_v -250 zeta8 exp 0 omega i exp 0 a_p²/omega 84 squareclass 21
+173 split 12 a 9 zeta8 exponent 2 omega i exponent 2
+173 split 161 a -9 zeta8 exponent 6 omega i exponent 2
+179 inert a_v 337 zeta8 exp 4 omega i exp 0 a_p²/omega 21 squareclass 21
+181 split 40 a 4 zeta8 exponent 0 omega i exponent 0
+181 split 141 a -4 zeta8 exponent 4 omega i exponent 0
+191 split 60 a 9 zeta8 exponent 1 omega i exponent 1
+191 split 131 a -9 zeta8 exponent 5 omega i exponent 1
+193 inert a_v 365 zeta8 exp 2 omega i exp 3 a_p²/omega 21 squareclass 21
+197 split 94 a 18 zeta8 exponent 4 omega i exponent 0
+197 split 103 a -18 zeta8 exponent 0 omega i exponent 0
+199 inert a_v -377 zeta8 exp 4 omega i exp 2 a_p²/omega 21 squareclass 21
+211 split 56 a 2 zeta8 exponent 3 omega i exponent 3
+211 split 155 a 2 zeta8 exponent 3 omega i exponent 3
+223 inert a_v 310 zeta8 exp 4 omega i exp 2 a_p²/omega 756 squareclass 21
+227 inert a_v -71 zeta8 exp 0 omega i exp 2 a_p²/omega 525 squareclass 21
+229 inert a_v 67 zeta8 exp 2 omega i exp 1 a_p²/omega 525 squareclass 21
+233 split 37 a 9 zeta8 exponent 4 omega i exponent 0
+233 split 196 a 9 zeta8 exponent 4 omega i exponent 0
+239 inert a_v -394 zeta8 exp 4 omega i exp 2 a_p²/omega 84 squareclass 21
+241 split 104 a -23 zeta8 exponent 2 omega i exponent 2
+241 split 137 a -23 zeta8 exponent 2 omega i exponent 2
+251 split 67 a 18 zeta8 exponent 5 omega i exponent 1
+251 split 184 a 18 zeta8 exponent 5 omega i exponent 1
+257 split 75 a -3 zeta8 exponent 4 omega i exponent 0
+257 split 182 a -3 zeta8 exponent 4 omega i exponent 0
+263 split 51 a 27 zeta8 exponent 5 omega i exponent 1
+263 split 212 a -27 zeta8 exponent 1 omega i exponent 1
+269 inert a_v -13 zeta8 exp 2 omega i exp 1 a_p²/omega 525 squareclass 21
+271 split 28 a -11 zeta8 exponent 7 omega i exponent 3
+271 split 243 a 11 zeta8 exponent 3 omega i exponent 3
+277 split 91 a -1 zeta8 exponent 4 omega i exponent 0
+277 split 186 a 1 zeta8 exponent 0 omega i exponent 0
+281 split 50 a 0 zeta8 exponent 0 omega i exponent 0
+281 split 231 a 0 zeta8 exponent 0 omega i exponent 0
+283 inert a_v -463 zeta8 exp 4 omega i exp 0 a_p²/omega 1029 squareclass 21
+293 inert a_v 170 zeta8 exp 6 omega i exp 3 a_p²/omega 756 squareclass 21

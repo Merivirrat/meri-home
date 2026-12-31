@@ -1,0 +1,4 @@
+p11 split Morita trace -3
+p17 inert trace 13
+a11=-3*zeta8, a17^2=-21*i; field degree 8
+PASS

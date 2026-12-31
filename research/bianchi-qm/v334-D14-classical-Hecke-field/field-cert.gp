@@ -1,0 +1,11 @@
+C=[[-12750385648,752242904],[3549580776,-873176472],[-2680387220,937597360],[-826728980,-308070840],[266808430,96632410],[-183303414,1347108],[913132,-2951961]];
+l(u,q)=if(u==0,0,if(u^((q-1)/2)==1,1,-1));
+co=apply(v->Mod(v[1]+2*v[2],11),C);f=Polrev(co,x);g=Mod(161-58,11);a=-l(g,11)*(sum(j=0,10,l(subst(f,x,j),11))+l(co[7],11))/2;if(a!=-3,error("split control"));print("p11 split Morita trace ",a);
+F=ffgen(ffinit(17,2,'a));s=polrootsmod(x^2+29,F)[1];co=apply(v->v[1]+s*v[2],C);f=Polrev(co,x);g=161-29*s;a=-l(g,289)*(sum(i=0,16,sum(j=0,16,l(subst(f,x,i+j*F),289)))+l(co[7],289))/2;if(a!=13,error("inert control"));print("p17 inert trace ",a);
+K=bnfinit(y^2+29,1);P=idealprimedec(K,2)[1];Q=idealprimedec(K,29)[1];M0=idealmul(K,idealpow(K,P,5),Q);R=bnrinit(K,M0,1);cy=R.cyc;w=[21,3,0];B=abs(K.disc)*idealnorm(K,M0);QF=bnfinit(z,1);RQ=bnrinit(QF,B,1);CQ=RQ.cyc;ch=[3248,1];
+m=bnrisprincipal(R,idealprimedec(K,11)[1],0);e=8*frac(sum(i=1,#cy,w[i]*m[i]/cy[i]));if(e!=1,error("xi11"));
+m=bnrisprincipal(R,idealprimedec(K,17)[1],0);e=8*frac(sum(i=1,#cy,w[i]*m[i]/cy[i]));if(e!=2,error("xi17"));
+m=bnrisprincipal(RQ,17,0);e=4*frac(sum(i=1,#CQ,ch[i]*m[i]/CQ[i]));if(e!=3,error("omega17"));
+print("a11=-3*zeta8, a17^2=-21*i; field degree 8");
+F=bnfinit(polcyclo(8,y));if(#nfroots(F,x^2-21),error("unexpected square"));
+print("PASS");
