@@ -1,0 +1,37 @@
+place, slope, count, trace: 13 6 1 4 5
+place, slope, count, trace: 13 7 6 20 -3
+place, slope, count, trace: 19 4 4 14 3
+place, slope, count, trace: 19 15 14 24 -2
+place, slope, count, trace: 37 16 6 20 9
+place, slope, count, trace: 37 21 18 16 11
+signature, gcd: 0 0 67184640000
+signature, gcd: 0 8 147456
+signature, gcd: 0 12 26873856
+signature, gcd: 0 16 147456
+signature, gcd: 0 24 67184640000
+signature, gcd: 8 0 147456
+signature, gcd: 8 8 829440000
+signature, gcd: 8 12 36864
+signature, gcd: 8 16 147456
+signature, gcd: 8 24 147456
+signature, gcd: 12 0 26873856
+signature, gcd: 12 8 36864
+signature, gcd: 12 12 67184640000
+signature, gcd: 12 16 36864
+signature, gcd: 12 24 26873856
+signature, gcd: 16 0 147456
+signature, gcd: 16 8 147456
+signature, gcd: 16 12 36864
+signature, gcd: 16 16 829440000
+signature, gcd: 16 24 147456
+signature, gcd: 24 0 67184640000
+signature, gcd: 24 8 147456
+signature, gcd: 24 12 26873856
+signature, gcd: 24 16 147456
+signature, gcd: 24 24 67184640000
+exception check 3 first irreducible Frob (13, 7, -3)
+exception check 13 first irreducible Frob (19, 4, 3)
+exception check 19 first irreducible Frob (13, 7, -3)
+exception check 37 first irreducible Frob (13, 7, -3)
+seventh place exact 3-cycle: 43 30 38 30 7
+PASS: no prime outside 2,5 admits a K-rational Morita residual line.
