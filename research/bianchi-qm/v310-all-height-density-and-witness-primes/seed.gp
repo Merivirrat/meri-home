@@ -1,0 +1,2 @@
+K=bnfinit(z^2+2,1);s=Mod(z,K.pol);A=(-25-10*s)/9;B=(10-50*s)/9;t=(2612+500*s)/81;if(A^2!=t-27||B^2!=4-2*t,error("conic"));print(["Qsqrt-2",t,A,B,kronecker(-8,5),kronecker(-8,13)]);
+{for(i=1,2,my(r=[6,13][i],s0=Mod(r,19),tt=subst(lift(t),z,s0),yy=108/tt-4,f=x^4+30*x^2-16*yy*x+225+48*yy,F=factor(f));print([r,lift(tt),F,apply(poldegree,Vec(F[,1]))]);if(i==1&&apply(poldegree,Vec(F[,1]))!=[2,2]||i==2&&apply(poldegree,Vec(F[,1]))!=[1,3],error("cycles")));}
