@@ -1,0 +1,13 @@
+ck(c,s)=if(!c,error(s));
+f0=(y+8)^2*(y^3+24*y^2+692*y-5488);M=200000*2310;
+q0=13^5*subst(f0,y,y/13)+200000*7516*y;N=q0^2+29*M^2*y^2;
+ck(polisirreducible(N),"degree-ten compositum");
+s=Mod(-q0,N)/Mod(M*y,N);Z=Mod(y,N);ck(s^2==-29,"embedded quadratic field");
+K=nfinit(N);q=lift(subst(q0,y,x)-M*s*x);fac=nffactor(K,q);print("factor degrees ",vector(matsize(fac)[1],i,poldegree(fac[i,1],x)));
+L=select(z->poldegree(z,x)==1,Vec(fac[,1]));ck(#L==1,"unique K-isomorphism");w=Mod(-polcoef(L[1],0,x),N);ck(subst(q0,y,w)-M*s*w==0,"factor identity");
+mat=matrix(10,10,i,j,polcoef(lift(Z^((j-1)%5)*s^((j-1)\5)),i-1,y));b=vector(10,i,polcoef(lift(w),i-1,y))~;v=matsolve(mat,b); W=Polrev(Vec(v[1..5]),x)+u*Polrev(Vec(v[6..10]),x);
+print("exact interpolation conjugate generator W(Z,s)=",W);ck(subst(subst(W,u,s),x,Z)==w,"unscaled interpolation");
+K5S=Mod(u,u^2+29); QA=subst(q0,y,x)+M*K5S*x;QB=subst(q0,y,x)-M*K5S*x;
+ZB=Mod(x,QB);ZA=Mod(x,QA);Wf=subst(subst(W,u,K5S),x,ZA);Wb=subst(subst(W,u,-K5S),x,ZB);ck(subst(QB,x,Wf)==0 && subst(QA,x,Wb)==0,"two K-embeddings");
+ck(subst(subst(W,u,-K5S),x,Wf)==ZA,"conjugate inverse");ck(trace(ZA*Wf)==13^2*(8660/13),"trace-pairing invariant");
+print("pairing trace/169 = ",trace(ZA*Wf)/169,". PASS");
