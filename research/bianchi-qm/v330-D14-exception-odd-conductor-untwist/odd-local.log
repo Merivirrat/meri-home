@@ -1,0 +1,20 @@
+disc ideal [[2, [1, 1]~, 2, 1, [1, -29; 1, 1]], 36; [3, [1, 1]~, 1, 1, [-1, -29; 1, -1]], 24; [5, [-1, 1]~, 1, 1, [1, -29; 1, 1]], 30; [5, [1, 1]~, 1, 1, [-1, -29; 1, -1]], 42; [7, [7, 0]~, 1, 2, 1], 20; [13, [-6, 1]~, 1, 1, [6, -29; 1, 6]], 42; [43, [-10, 1]~, 1, 1, [10, -29; 1, 10]], 12]
+good sextic 3 [-1, 1]~
+separable cubic 3 [1, 1]~ d 2 center 6 x^3 + 2*x^2 + x + 1
+separable cubic 3 [1, 1]~ d 2 center 8 2*x^3 + 2*x^2 + 1
+removed integral x scale, square y scale 5 [-1, 1]~
+good sextic 5 [-1, 1]~
+removed integral x scale, square y scale 5 [1, 1]~
+separable cubic 5 [1, 1]~ d 1 center 0 3*x^3 + 3*x^2 + 3*x + 4
+separable cubic 5 [1, 1]~ d 1 center 4 2*x^3 + 3*x^2 + 2*x + 2
+removed integral x scale, square y scale 13 [-6, 1]~
+separable cubic 13 [-6, 1]~ d 1 center 12 12*x^3 + 2*x^2 + 8*x + 9
+separable cubic 13 [-6, 1]~ d 1 center 1 x^3 + 8*x^2 + 2*x + 4
+good sextic 13 [6, 1]~
+separable cubic 43 [-10, 1]~ d 1 center 24 37*x^3 + 17*x^2 + 11*x
+separable cubic 43 [-10, 1]~ d 1 center 15 6*x^3 + 18*x^2 + 19*x + 3
+good sextic 43 [10, 1]~
+p7 depth 2/3, potential good tame e3 [4, 4, 3, 2, 2, 2, 0]
+gam factors [[2, [1, 1]~, 2, 1, [1, -29; 1, 1]], 1; [3, [-1, 1]~, 1, 1, [1, -29; 1, 1]], 2; [5, [1, 1]~, 1, 1, [-1, -29; 1, -1]], 1; [13, [-6, 1]~, 1, 1, [6, -29; 1, 6]], 1; [43, [-10, 1]~, 1, 1, [10, -29; 1, 10]], 1]
+class group [6, [6]] dyadic ideal class [3]~
+PASS
