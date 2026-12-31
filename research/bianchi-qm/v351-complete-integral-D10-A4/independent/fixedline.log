@@ -1,0 +1,8 @@
+det:  36*L*M*(L + 4*M)*(8*L + 5*M)
+cone cross determinant: 4*u**3 + 4*u**2*v + 6*u*v + 9*u - 36*v => 4*u**4 + 16*u**3 - 87*u**2 - 144*u + 432
+smooth ruling: k**4 + 648*k**2 + 2304*k - 66096
+smooth ruling: k**4 + 648*k**2 - 6912*k - 314928
+no projective Fp root at p= 5
+no projective Fp root at p= 11
+no projective Fp root at p= 5
+PASS all identities

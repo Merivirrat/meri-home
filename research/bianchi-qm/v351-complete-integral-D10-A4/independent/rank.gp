@@ -1,0 +1,1 @@
+E=ellinit([0,37,0,160,0]); r=ellrank(E);V=elltors(E);if(r[1]!=0||r[2]!=0||V[1]!=12,error("rank or tors"));C=Set(concat(vector(6,i,vector(2,j,elladd(E,ellmul(E,V[3][1],i),ellmul(E,V[3][2],j))))));if(Set([P[1]|P<-C,#P==2])!=[-32,-20,-8,-5,0,4,40],error("missing slopes"));print("E rank ",r[1..2],", tors ",V,", all points ",C);print("PASS 12")
