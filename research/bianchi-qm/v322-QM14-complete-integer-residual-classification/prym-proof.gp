@@ -1,0 +1,15 @@
+ck(c,s)=if(!c,error(s));
+p=(x+8)^2*(x^3+24*x^2+692*x-5488);d=200000*x;
+H=5*x*(x^2+36*x+1024)*(x^3+24*x^2+692*x-5488);
+R=800*(x+8)*(x^4+22*x^3+394*x^2-1372*x+10976);
+ck(p*d*(16*p^2+13*p*d+8*d^2)==H*R^2,"genus2 model");
+ck(factor(poldisc(H))==[2,67;5,32;7,7],"good support");
+E0=ellinit([0,13,0,128,0]);EP=ellinit([1,-1,0,-4492,126416]);J=ellinit([0,-26,0,-343,0]);
+ck(ellglobalred(E0)[1]==14&&ellglobalred(EP)[1]==350,"conductors");
+ck(ellrank(EP)[1..2]==[0,0]&&elltors(EP)[1]==1,"Prym rank");
+ck(3+1-ellap(EP,3)==1&&11+1-ellap(EP,11)==17,"torsion of any isogenous Jacobian trivial");
+ck(ellrank(J)[1..2]==[0,0]&&elltors(J)[1]==6&&ellap(J,5)==0,"degeneracy map");
+ck(3+1-ellap(J,3)==6&&5+1-ellap(J,5)==6,"tors upper 6");
+forprime(l=3,47,if(350%l,T=-kronecker(5,l)-sum(a=0,l-1,kronecker(subst(H,x,a),l));ck(T==ellap(E0,l)+ellap(EP,l),"Frobenius trace")));
+ck(subst(p-2*d,x,-28)==0&&subst(deriv(p-2*d),x,-28)!=0,"diagonal rational point");
+print("PASS Z sextic identity, marked nonsingular diagonal, Prym trace, ranks, torsion and 18-degree Hecke input");

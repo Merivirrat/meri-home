@@ -1,0 +1,7 @@
+A = [x^2 + 1/14*x + 1/784, 650/7*x + 75/98]
+input OK
+gcd table [[3, 2], [6, 1], [10, 2], [11, 8]]
+degree<=2 []
+higher degree<=6 [t^3 + 64*t^2 + 1792*t + 100352, t^6 - 32*t^5 + 640*t^4 + 204800*t^3 + 5160960*t^2 + 102760448*t + 822083584]
+single-prime degree<=2 exclusion: 167
+PASS
