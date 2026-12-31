@@ -1,0 +1,7 @@
+ck(b,s)=if(!b,error(s));
+tracepow(a,q,n)={my(v=2,w=a);for(i=2,n,my(k=a*w-q*v);v=w;w=k);w};
+vals(q,h,b)={my(C=Set(vector(2*sqrtint(4*q)+1,j,tracepow(j-1-sqrtint(4*q),q,12*h))),c1=trace(b^12),c2=q^(4*h)*trace(b^4),c3=2*q^(6*h));[apply(v->v-c1,C),apply(v->v-c2,C),apply(v->v-c3,C)]};
+primeunion(L)={my(P=Set());for(i=1,#L,if(L[i],P=setunion(P,Set(Vec(factor(abs(L[i]))[,1])))));ck(vecprod(apply(isprime,P)),"prime factors");P};
+prune(P,L)={select(p->sum(i=1,#L,L[i]!=0&&L[i]%p==0)>0,P)};
+work(D)={my(K=bnfinit(quadpoly(D,z),1),cl=K.cyc,hK=K.no,PS,PS2,PS3,g1=0,g3=0,nq=0,ng=0);ck(bnfcertify(K)&&#cl==1&&hK>1,"class group");forprime(q=2,149,if(kronecker(D,q)!=1,next);my(P=idealprimedec(K,q)[1],c=bnfisprincipal(K,P,0)[1]);if(!c,next);my(h=hK/gcd(hK,c),R=bnfisprincipal(K,idealpow(K,P,h),1),b=nfbasistoalg(K,R[2]),L=vals(q,h,b));ck(R[1]==[0]~&&norm(b)==q^h&&idealhnf(K,b)==idealhnf(K,idealpow(K,P,h)),"class witness");nq++;if(!g1,PS=primeunion(L[1]);PS2=primeunion(L[2]);g1=1,PS=prune(PS,L[1]);PS2=prune(PS2,L[2]));if(h==hK,ng++;if(!g3,PS3=primeunion(L[3]);g3=1,PS3=prune(PS3,L[3])));if(nq<=4||ng<=4,print(["witness",D,q,h,c,nfalgtobasis(K,b),PS,PS2,if(g3,PS3,[])])));ck(g1&&g3,"missing generators");my(A=setunion(setunion(PS,PS2),PS3),U=setunion(setunion(A,[2,3,5,7]),Set(Vec(factor(abs(D))[,1]))));print(["result",D,hK,nq,ng,PS,PS2,PS3,select(p->kronecker(D,p)!=1,U)])};
+for(i=1,10,work([-15,-20,-23,-24,-31,-35,-39,-40,-47,-51][i]));

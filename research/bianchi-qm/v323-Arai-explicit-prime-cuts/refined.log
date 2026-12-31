@@ -1,0 +1,10 @@
+-15 unconditional [3, 5, 7, 11, 13] max candidates 15
+-20 ERH conditional [2, 5, 11, 13, 17, 19, 31, 71] max candidates 127
+-23 ERH conditional [5, 7, 11, 17, 23] max candidates 15
+-24 unconditional [2, 3, 13, 17, 19, 23, 47, 71] max candidates 127
+-31 ERH conditional [3, 11, 13, 17, 23, 31] max candidates 31
+-35 unconditional [2, 5, 7, 19, 31, 107] max candidates 31
+-39 unconditional [3, 7, 13, 17, 19, 23] max candidates 31
+-40 unconditional [2, 3, 5, 17, 29, 71] max candidates 31
+-47 ERH conditional [5, 11, 23, 47] max candidates 7
+-51 unconditional [2, 3, 7, 17, 47] max candidates 15
