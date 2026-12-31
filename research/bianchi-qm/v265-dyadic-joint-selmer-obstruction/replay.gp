@@ -1,0 +1,10 @@
+read("full.gp");
+read("fixed-span.gp");
+if(matrank(concat(Cfirst,Mod(SCC1,2)))!=5||matrank(concat(Csecond,Mod(SCC2,2)))!=5||matrank(Mod(SCC1,2))!=5||matrank(Mod(SCC2,2))!=5,error("cached-control and derived Selmer global spans differ"));
+read("points.gp");
+read("dyadic.gp");
+read("adaptive.gp");
+Tfirst=paired(1,Cfirst,12);Tsecond=paired(2,Csecond,12);
+if(Tfirst[2..6]!=[2279424,1139712,2271232,1135616,0]||Tsecond[2..6]!=[51200,21504,43008,21504,21504],error("joint sieve count mismatch"));
+for(i=1,2,my(Q=if(i==1,Tfirst,Tsecond));for(j=1,2,my(V=Q[1][j],acc=0);for(k=1,#V,if(V[k][5],acc=bitor(acc,V[k][4])));print(["place class union",i,j,acc,hammingweight(acc)])));
+print("PASS BOTH");
