@@ -1,0 +1,4 @@
+primes [521, 1951, 3041, 31, 2521, 1601, 61, 241, 859, 3121, 41, 769]
+periods [26, 390, 160, 30, 120, 160, 60, 240, 78, 520, 40, 192]
+odd residues 6240; mask counts [0, 0, 0, 0, 0, 0, 0, 6240]
+PASS every odd Pell index gives independent full A5 pair

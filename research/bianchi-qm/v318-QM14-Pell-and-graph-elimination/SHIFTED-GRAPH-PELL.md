@@ -1,0 +1,21 @@
+# All eligible integer QM14 parameters: exclude every pure graph failure
+
+For an eligible integer x let y²=F(x)=−x⁴+13x²−128, K=Q(y), k=Q(ζ₅). Write ξ₊=2(7x+y)/(x²+4), ξ₋=2(7x−y)/(x²+4), and consider the two shifted six-line splitting fields over Kk. Except for x=0, **these fields are distinct for every eligible integer**. In particular, if the two conjugate projected images are A₅, their joint image is always A₅². Additionally, the *entire* Pell family x²+4=5b² (including ineligible integers for the full marking) has joint group A₅². Thus the remaining integer failures are exclusively proper individual-image cases; the two graph quotient curves are no longer needed as unknown exceptions.
+
+## One-sided ramification
+
+Suppose p∤2·5·7 divides x²+4 to odd order e. Then p≠3 (−1 is nonsquare mod 3) and p splits in K, since F(x)≡−196≡(7x)²≠0. Choose a place with y≡7x. There v(ξ₊)=−e whereas ξ₋=2(x²+32)/(7x+y)≡4/x≡−x mod p. The six-line sextic of the latter is unramified: its *binary* discriminant 2³⁸5²⁵ ξ₋⁶(ξ₋⁴−13ξ₋²+128)² is a unit. This suffices also if a root specializes to infinity, because a primitive binary sextic with unit discriminant cuts out a finite étale scheme in the projective line over the local ring.
+
+For the former set h=1/ξ₊. Locally the equation is (1+16Z²)(1+3Z)⁴=80h²(1−Z+17Z²−13Z³)². The special fiber has a quadruple root at Z=−1/3, distinct from the quadratic roots, finite with unit leading coefficient. Each of the four roots reducing there has v(1+3Z)=e/2, since at −1/3 the other two displayed factors are respectively 25/9 and 100/27. This half-integral valuation forces ramification in the splitting field. The extension by k is unramified here, so the two fields over Kk remain distinct.
+
+For eligible x the 2-adic valuation of x²+4 is even (x odd gives 0, x divisible by four gives 2; valuation one of x is ineligible). The prime 7 cannot divide x²+4. Consequently the preceding test applies unless x²+4 is a square or is five times a square. The square case has only x=0 by factoring the difference of squares. It remains to handle one Pell equation.
+
+## A 12-prime certificate for the whole Pell equation
+
+Every integral solution x²−5b²=−4 is, up to sign of x and b, x=Lₙ=φⁿ+φ̄ⁿ for odd integers n>0, φ=(1+√5)/2. Indeed x,b have the same parity and (x+b√5)/2 is a unit of norm −1 in Z[φ]; its units are ±φ^j (e.g. the least real unit >1 is φ, by taking its integral trace). Exponent parity is forced by the norm. Thus use the sequence L₀=2,L₁=1,Lₙ₊₂=Lₙ₊₁+Lₙ. Replacing the sign of x negates and exchanges ξ± for a fixed choice of y, without changing the two six-line tests.
+
+For each listed good p and n take x=Lₙ mod p. If F(x) is a nonzero square and x²+4≠0 mod p, evaluate the two six-line sextics at ξ± using either square root. If each sextic is degree six and separable, a Frobenius at a prime of K above p acts with order the lcm of its factor degrees. Raising to the residue degree ord₅(p) gives Frobenius in Kk, hence orders d₊,d₋. Set bit 1 when the orders differ, bit 2 when an order is 3, bit 4 when an order is 5. Other fibers give no information and set no bits. The two projections have conjugate images, so witnessing orders 3 and 5 in *either* column yields both orders in each projected subgroup. Within A₅ this forces fullness. Different orders at one place exclude both automorphism graphs, proving independence by Goursat.
+
+For p=521,1951,3041,31,2521,1601,61,241,859,3121,41,769, the exact sequence periods modulo p are respectively 26,390,160,30,120,160,60,240,78,520,40,192; each divides 12480. Taking bitwise unions over these primes gives mask 7 on **all 6240 odd residues modulo 12480**. The PARI certificate uses exact irreducible factorization. A second standalone standard-library Python audit uses no factorization: the least j with T^(p^j)=T mod the sextic is the Frobenius order (a repeated-root polynomial never divides T^(p^j)−T); all possible orders in the six-letter S₅ action are at most 6. Both replays pass and verify periods by recurrence. This proves the whole Pell family, not just a range of indices.
+
+Combining the two cases rules out any graph-only obstruction for every eligible nonzero integer. It does not by itself prove that all individual shifted projections are surjective. No numerical or unstated Faltings bound is used in this note.
