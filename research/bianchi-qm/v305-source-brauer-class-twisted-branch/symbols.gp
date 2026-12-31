@@ -1,0 +1,2 @@
+go(a,t,d,W)={my(P=factor(abs(2*a*t*d))[,1],R=List());for(i=1,#P,my(p=P[i],h=hilbert(a,t*d,p));if(h!=hilbert(t,a,p)*hilbert(d,a,p),error("tensor"));if(h==-1,listput(R,p)));if(hilbert(a,t*d)!=1||Vec(R)!=W,error("symbol",R));print([a,t,d,"ramified places",Vec(R)]);};
+go(-43,43,10,[2,5]);go(-228,19,10,[2,5]);go(-408,34,10,[2,5]);go(-3,7,1,[]);go(-7,1,2,[]);print("PASS: division/split and both cocycle factors.");
