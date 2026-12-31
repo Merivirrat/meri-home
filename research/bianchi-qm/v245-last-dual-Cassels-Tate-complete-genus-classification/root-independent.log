@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+["independent torsion count", 11, 2, 142]
+["independent torsion count", 13, 2, 172]
+["independent torsion count", 47, 1, 43]
+["direct local squareness independently checked", 1, 17]
+["direct local squareness independently checked", 2, 22]
+["direct local squareness independently checked", 3, 22]
+["independent Hilbert symbols", 40, [[2, 1], [2, 3], [5, 5], [101, 1], [142391, 5], [2425039, 1], [1846921387, 1]], -1]
