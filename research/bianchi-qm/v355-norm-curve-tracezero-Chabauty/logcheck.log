@@ -1,0 +1,2 @@
+[13, 2268, [Mod(0, 13), Mod(0, 13); Mod(3, 13), Mod(5, 13); Mod(5, 13), Mod(3, 13)], 2]
+PASS log span is tracezero at 13
