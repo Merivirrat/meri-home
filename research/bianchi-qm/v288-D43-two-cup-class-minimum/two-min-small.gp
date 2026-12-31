@@ -1,0 +1,21 @@
+read("two-quartic-field.gp");
+Dg=Mod(168503/6651*y^11 + 52/3*y^10 + 1741/739*y^9 - 844599/739*y^8 - 781*y^7 - 76397/739*y^6 + 12403127/739*y^5 + 11458*y^4 + 1096035/739*y^3 - 537946894/6651*y^2 - 165521/3*y - 5180685/739, y^12 - 45*y^9 + 657*y^6 - 3107*y^3 - 432);
+BAS=vector(12,j,wf^((j-1)%4)*xt^((j-1)\4));CM0=matrix(12,12,i,j,polcoef(lift(BAS[j]),i-1));CO=matsolve(CM0,Col(vector(12,j,polcoef(lift(Dg),j-1))));if(BAS*CO!=Dg||denominator(CO)%5==0,error("basis coordinate"));
+fd(v,t)=sum(j=1,12,CO[j]*v^((j-1)%4)*t^((j-1)\4));
+ev(v,r0)=subst(lift(v),y,r0);
+evw(v,r0)=subst(lift(v),z,r0);
+ffdeg(v,p)={my(n=1,t=v^p);while(t!=v,n++;t=t^p;if(n>96,error("degree")));n};
+fld(r,p)=vector(p^ffdeg(r,p),m,sum(j=0,ffdeg(r,p)-1,((m-1)\p^j%p)*r^j));
+poz(v,r)={for(i=1,#v,if(v[i]==r,return(i)));error("not in roots")};
+tau=sc*ks;cn=evw(nu0,w);Eu=ellinit([0,cn^2],F);if(F.disc%F0.disc^2||sigc(w)!=w||tau^6*cn^2!=-27*origb||sigc(cn)!=cn||sigc(aT)!=1-aT,error("descent"));
+tts=elltors(Eu);if(tts[1]!=3||ellorder(Eu,[0,cn])!=3||#nfroots(F,x^3+cn^2),error("torsion"));SS=concat(Vec(idealprimedec(F,2)),Vec(idealprimedec(F,3)));print(["relative disc",F.disc/F0.disc^2,"E T torsion",tts[1..2],"plus C3","component numbers",apply(v->elllocalred(Eu,v)[4],SS)]);
+[c3,c2,c1,c0]=vector(4,j,polcoef(g,4-j));Hh=(c2^2-3*c3*c1)*x^2+(c2*c1-9*c3*c0)*x+c1^2-3*c2*c0;Jj=2*deriv(g)*Hh-3*g*deriv(Hh);if(16*Jj^2-64*Hh^3!=-27*origb*g^2,error("covariant map"));
+
+ffdegree(z,p)={my(j=1,u=z^p);while(z!=u,j++;u=u^p);j};
+evH(P,k,rjs,d,inf)=if(inf,ev(polcoef(P,d),rjs),sum(j=0,d,ev(polcoef(P,j),rjs)*k^j));
+hscan(p,side)={my(prs=Vec(idealprimedec(F,p)),ed=lcm(apply(v->v.f,prs)),G=ffgen(ffinit(p,6*ed,'vv)),R8=Vec(polrootsff(subst(F.pol,y,x)*G^0)),AV=apply(r0->ev(aT,r0),R8));if(#R8!=8,error("need relative primitive/root chart"));my(a0=Set(AV)[side],dk=ffdegree(a0,p),q=p^dk,J=select(h->AV[h]==a0,[1..8]),kv=if(dk==1,vector(p,j,(j-1)*G^0),vector(q,m,(m-1)%p+((m-1)\p)*a0)),cs=List(),orb=List(),used=0,nr=evw(rootN,a0),V=vector(8),CO=vector(13),hits=List());if(#J!=4,error("side"));for(h=1,4,my(j=J[h]);if(bittest(used,j),next);my(o=List([j]),d=poz(R8,R8[j]^q));while(d!=j,listput(o,d);d=poz(R8,R8[d]^q));for(j=1,#o,used=bitor(used,2^o[j]));listput(orb,Vec(o)));
+for(h=1,4,my(j=J[h],w0=R8[j]+1/R8[j],b=evw(nu0,w0)^2,rrt=Vec(polrootsff(x^3+b*G^0)),ET=ellinit([0*G^0,b],G));if(!b||!nr||!ev(tau,R8[j])||!ev(Drev,R8[j])||#rrt!=3,error("normalized model required"));V[j]=[ev(th,R8[j]),ev(Drev,R8[j]),ev(tau,R8[j]),b,rrt,ET]);if(#Set(vector(4,i,V[J[i]][1]))!=4,error("merge"));
+for(j=1,#kv,if(kv[j]&&!sum(h=1,#cs,(kv[j]/cs[h])^((q-1)/gcd(q-1,3))==1),listput(cs,kv[j])));for(kid=0,q,my(inf=kid==q,k=if(inf,0*G^0,kv[kid+1]));for(ic=1,#cs,my(lm=cs[ic],options=vector(#orb,h,my(o=orb[h],j=o[1],u=lm*V[j][2]*if(inf,1,k-V[j][1]),rs=if(u,Vec(polrootsff(x^3-u)),[0*G^0]));select(z->z^(q^#o)==z,rs)));if(!vecprod(apply(v->#v,options)),next);forvec(id=vector(#orb,h,[1,#options[h]]),my(Z=vector(8),bits=0);for(h=1,#orb,my(o=orb[h],z=options[h][id[h]]);for(i=1,#o,Z[o[i]]=z;z=z^q));for(h=1,4,my(j=J[h],r0=R8[j],EC=V[j][6],dx=V[j][5],tt=V[j][3],wv=prod(i=1,4,if(i==h,1,Z[J[i]]))/(lm*nr),P=if(!wv,[0],[4*evH(Hh,k,r0,2,inf)/(wv*tt)^2,-4*evH(Jj,k,r0,3,inf)/(wv*tt)^3]));if(wv^3!=evH(g,k,r0,3,inf)||!ellisoncurve(EC,P),error("wrong quotient"));for(l=1,3,my(rr=dx[l],nu=p^lcm(ffdegree(r0,p),ffdegree(rr,p)),xc=if(#P==1,rr^0,P[1]-rr));if(!xc,xc=3*rr^2);if(xc^nu!=xc,error("bad residue field"));if(xc^((nu-1)/2)!=1,bits=bitor(bits,2^(3*(h-1)+l-1)))));my(c=bits+4096);forstep(sv=12,0,-1,if(bittest(c,sv),if(CO[sv+1],c=bitxor(c,CO[sv+1]),CO[sv+1]=c;listput(hits,bits);break)));c=4096;forstep(sv=12,0,-1,if(bittest(c,sv),c=bitxor(c,CO[sv+1])));if(!c,print(["AFFINE ZERO",p,side,q,Vec(hits)]);return(1)))));print(["affine zero NOT certified",p,side,q,Vec(hits)]);0};
+
+smalltotal=0;separate=0;done=0;{forprime(p=5,1444,my(ss=kronecker(-43,p),q=if(ss<0,p^2,p),n=if(ss>0,2,1));if(q>1444,next);smalltotal+=n;if(p==43||p==337,separate+=n;next);for(h=1,n,if(!hscan(p,h),error("zero not in affine hull",p,h));done++));}
+if([smalltotal,separate,done]!=[220,3,217],error("small-place coverage",smalltotal,separate,done));print(["PASS all ordinary small places have zero in affine hull",done,"special places handled separately",separate]);
