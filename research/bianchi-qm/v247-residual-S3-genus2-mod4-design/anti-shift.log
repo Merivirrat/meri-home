@@ -1,0 +1,2 @@
+["anti-shift, total,good exact doubled mod4,exact doubled mod8 survivors,all O2 mod8 survivors,exact survivors", [144, 4488, 0, 0, 0, 0]]
+["first flexible mod8 failure index", [1, 104; 2, 6; 3, 7; 4, 19; 5, 1; 7, 1; 8, 3; 9, 1; 10, 2], "latest", [10, 4, 8, [59, 11, 0]]]

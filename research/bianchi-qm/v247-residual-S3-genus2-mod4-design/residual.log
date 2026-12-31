@@ -1,0 +1,6 @@
+["family total,remain mod4/8/16/equality,good prime checks", 1, [144, 0, 0, 0, 0, 520]]
+["first failures at prime index", [3, 92; 4, 22; 5, 12; 7, 13; 10, 2; 12, 2; 13, 1], "latest", [13, 5, 7, [71, 45, 6]]]
+["first failures mod8 at prime index", [1, 82; 2, 54; 3, 6; 4, 2], "latest", [4, 2, 4, [19, 6, -4]]]
+["family total,remain mod4/8/16/equality,good prime checks", 2, [144, 144, 0, 0, 0, 4392]]
+["first failures at prime index", [;], "latest", []]
+["first failures mod8 at prime index", [1, 83; 2, 51; 3, 1; 4, 3; 5, 1; 7, 2; 8, 3], "latest", [8, 3, -1, [47, 22, 9]]]
