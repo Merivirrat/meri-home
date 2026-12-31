@@ -1,0 +1,8 @@
+SL2 order=120, Z1 dim=4, H1 dim=1; GL2 order=480, Z1 dim=3, H1 dim=0
+char (0, 0, 1) orbit 12 branch 10 degree +,- 5 genus 16
+char (1, 0, 0) orbit 60 branch 8 degree +,- 6 genus 12
+char (0, 1, 1) orbit 60 branch 8 degree +,- 6 genus 12
+char (0, 1, 4) orbit 60 branch 8 degree +,- 6 genus 12
+char (0, 1, 2) orbit 40 branch 12 degree +,- 9 genus 20
+All character-stabilizer arithmetic cusp labels PASS
+Explicit nilpotent cusp ratio (s^5-a)/(s^5-b) PASS
