@@ -1,0 +1,1 @@
+{for(i=1,3,my(D=[43,228,408][i],K=nfinit(quadpoly(-D)),L=List());forprime(p=2,29,for(j=1,#idealprimedec(K,p),my(P=idealprimedec(K,p)[j]);listput(L,[idealnorm(K,P),p,P.f,idealhnf(K,P)[1,2]])));my(V=vecsort(Vec(L)),idx=select(j->V[j][2]==5&&V[j][3]==2,[1..#V]));if(idx!=[[11],[8],[6]][i],error("bad ordering",D,idx));print([D,idx,V[idx[1]]]) )}

@@ -1,0 +1,4 @@
+PASS 519 pinned data blobs plus schema; independent integer parser and norm indexing; distinct labels 233674
+{'rows': 233674, 'genuine': 215166, 'good_inert_tests': 1145225, 'genuine_good_inert_tests': 1091488}
+Hasse failures 0
+Waterhouse forbidden 16 Counter({('-10', '0', 5, 0): 16})
