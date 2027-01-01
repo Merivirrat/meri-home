@@ -1,0 +1,3 @@
+orientation 1 removed extra Gaussian content Mod(1, y^2 + 1) norm 1
+orientation 2 removed extra Gaussian content Mod(1, y^2 + 1) norm 1
+PASS raw exact equality & primitive projective equivalence to independently reconstructed Gaussian quartics

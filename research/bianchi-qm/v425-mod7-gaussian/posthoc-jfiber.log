@@ -1,0 +1,7 @@
+orientation 1 start affine resultant
+resultant degree 168 start rational roots
+rational target-j fiber points 1 []
+orientation 2 start affine resultant
+resultant degree 168 start rational roots
+rational target-j fiber points 2 [[-17738/5, 1176/17, 1]]
+PASS exact complete rational j-reference fiber (posthoc)

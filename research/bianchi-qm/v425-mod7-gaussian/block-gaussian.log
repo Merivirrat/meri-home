@@ -1,0 +1,5 @@
+B 256 Gaussian invariant disk bound 120259084288
+CRT 1000000032137 1000000035329 candidates 654
+prime 1000000077413 candidates 1
+invariant (-5445468, -7260624)
+PASS all split primes uniquely labeled; both complex embeddings handled by Gaussian CRT
