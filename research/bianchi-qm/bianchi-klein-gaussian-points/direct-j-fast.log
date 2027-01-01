@@ -1,0 +1,2 @@
+exact new point j=Mod(-5592888/1681*w - 3434616/1681, w^2 + 1)
+PASS exact direct modular j from normalized covariants

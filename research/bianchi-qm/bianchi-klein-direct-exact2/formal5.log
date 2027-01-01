@@ -1,0 +1,12 @@
+residue points [(0, 1, 0), (1, 0, 4), (1, 1, 4), (1, 3, 2), (1, 3, 3), (1, 4, 4)]
+chosen tangent lifts [(0, 1, 0), (1, 0, 4), (1, 23, 2)]
+generated kernel class representatives 125
+generator formal log coordinates (2, 2, 3) (3, 4, 2)
+annihilator row (2, 0, 2)
+disk (0, 1, 0) base lift (0, 1, 0) formal (0, 0, 0) tangent (1, 0, 0) equation [0, 2] possible digits [0] coefficients [(0, 0)]
+disk (1, 0, 4) base lift (1, 0, 4) formal (3, 4, 1) tangent (0, 1, 0) equation [3, 0] possible digits [] coefficients []
+disk (1, 1, 4) base lift (1, 6, 4) formal (1, 2, 2) tangent (2, 2, 0) equation [1, 4] possible digits [1] coefficients [(0, 1)]
+disk (1, 3, 2) base lift (1, 23, 2) formal (0, 1, 1) tangent (0, 0, 1) equation [2, 2] possible digits [4] coefficients [(1, 1)]
+disk (1, 3, 3) base lift (1, 3, 3) formal (4, 4, 2) tangent (1, 2, 1) equation [2, 4] possible digits [2] coefficients [(0, 2)]
+disk (1, 4, 4) base lift (1, 9, 4) formal (4, 2, 4) tangent (3, 2, 0) equation [1, 1] possible digits [4] coefficients [(2, 4)]
+PASS formal log annihilator and all residue first-layer equations

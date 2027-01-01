@@ -1,0 +1,11 @@
+PASS reduction group annihilation
+saturated-primary generator order 52
+saturated-primary generator order 52
+saturated-primary image size 52 multiplier 1
+residue disk (0, 1, 0) compatible True
+residue disk (1, 0, 4) compatible True
+residue disk (1, 1, 4) compatible True
+residue disk (1, 3, 2) compatible False
+residue disk (1, 3, 3) compatible False
+residue disk (1, 4, 4) compatible True
+PASS exact saturated-primary residue sieve [(0, 1, 0), (1, 0, 4), (1, 1, 4), (1, 4, 4)]

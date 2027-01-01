@@ -1,0 +1,2 @@
+PASS exact field-point counts [6, 36, 126] Jac(F5) order 156
+PASS exact field-point counts [12, 122, 1536] Jac(F11) order 1400

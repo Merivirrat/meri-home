@@ -1,0 +1,5 @@
+squareclass generators [Mod(w, w^2 + 1), Mod(w - 1, w^2 + 1), Mod(3, w^2 + 1), Mod(2*w - 1, w^2 + 1), Mod(7, w^2 + 1), Mod(-2*w - 3, w^2 + 1), Mod(-4*w - 5, w^2 + 1)]
+unique correction at 41 2 d=Mod(33*w - 9, w^2 + 1)
+new model [Mod(0, w^2 + 1), Mod(0, w^2 + 1), Mod(0, w^2 + 1), Mod(4*w - 7, w^2 + 1), Mod(-8*w + 6, w^2 + 1)] conductor [1312, 1168; 0, 16] norm 20992 factors [[2, [1, 1]~, 2, 1, [1, -1; 1, 1]], 9; [41, [-9, 1]~, 1, 1, [9, -1; 1, 9]], 1]
+signed heldout good split primes 1217
+PASS actual Gaussian direct congruent curve reconstruction

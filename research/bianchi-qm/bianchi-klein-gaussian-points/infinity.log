@@ -1,0 +1,5 @@
+orientation 1 infinity [x:1:0] roots [0]~
+[1:0:0] value Mod(-w - 2, w^2 + 1)
+orientation 2 infinity [x:1:0] roots []~
+[1:0:0] value Mod(-4*w - 3, w^2 + 1)
+PASS exact infinity roots

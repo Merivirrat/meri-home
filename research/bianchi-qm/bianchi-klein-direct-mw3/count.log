@@ -1,0 +1,5 @@
+p=3 point counts [4, 10, 28] #J=28
+p=5 point counts [6, 36, 126] #J=156
+p=11 point counts [12, 122, 1536] #J=1400
+p=17 point counts [18, 290, 4914] #J=4914
+PASS exact reduction group orders

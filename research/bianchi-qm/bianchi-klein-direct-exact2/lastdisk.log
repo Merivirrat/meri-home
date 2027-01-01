@@ -1,0 +1,14 @@
+PASS reduction group annihilation
+point (0, 1, 0) 5-primary coefficient (0, 0) any forbidden coefficient: False
+point (0, 1, 10) 5-primary coefficient (1, 0) any forbidden coefficient: False
+point (1, 1, 6) 5-primary coefficient (0, 0) any forbidden coefficient: False
+point (1, 2, 0) 5-primary coefficient (4, 2) any forbidden coefficient: False
+point (1, 3, 8) 5-primary coefficient (1, 0) any forbidden coefficient: False
+point (1, 3, 9) 5-primary coefficient (1, 0) any forbidden coefficient: False
+point (1, 5, 8) 5-primary coefficient (0, 1) any forbidden coefficient: False
+point (1, 5, 9) 5-primary coefficient (3, 4) any forbidden coefficient: False
+point (1, 9, 0) 5-primary coefficient (0, 3) any forbidden coefficient: False
+point (1, 9, 7) 5-primary coefficient (4, 0) any forbidden coefficient: False
+point (1, 9, 9) 5-primary coefficient (0, 1) any forbidden coefficient: False
+point (1, 10, 8) 5-primary coefficient (3, 4) any forbidden coefficient: False
+PASS all 12 F11 points exclude all three extra p5 disks via 5-primary coefficients
