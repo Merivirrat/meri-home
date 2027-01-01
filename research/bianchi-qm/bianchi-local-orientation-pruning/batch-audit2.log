@@ -1,0 +1,3 @@
+D31 independent checks 192 A4 104/120 V4 34/42
+D59 independent local/absolute norm checks 18 A4 2 V4 12 labels ["1088.1-a", "1088.2-a"] ["1024.1-i", "1024.1-f", "1024.1-e", "1024.1-h", "1024.1-m", "1024.1-a", "1024.1-j", "1024.1-d", "1024.1-l", "1024.1-c", "1024.1-k", "1024.1-b"]
+D4 independent local/absolute norm checks 1 A4 1 V4 0 labels ["Gaussian-control"] []

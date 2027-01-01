@@ -1,0 +1,8 @@
+5 [96, 96, 48] Q8/binary tetra determinants [1, 4] binary dihedral determinants [1, 4]
+7 [144, 144, 72] Q8/binary tetra determinants [1] binary dihedral determinants [1, 6]
+11 [240, 240, 120] Q8/binary tetra determinants [1, 10] binary dihedral determinants [1]
+13 [288, 288, 144] Q8/binary tetra determinants [1, 12] binary dihedral determinants [1]
+17 [384, 384, 192] Q8/binary tetra determinants [1] binary dihedral determinants [1, 16]
+19 [432, 432, 216] Q8/binary tetra determinants [1, 18] binary dihedral determinants [1, 18]
+23 [528, 528, 264] Q8/binary tetra determinants [1] binary dihedral determinants [1]
+PASS exact finite-group normalizer determinant checks

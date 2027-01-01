@@ -1,0 +1,5 @@
+31 {'curves': 232, 'A4_curves': 104, 'A4_places': 120, 'V4_curves': 34, 'V4_places': 42, 'both_curves': 12, 'union_curves': 126, 'union_places': 162}
+59 {'curves': 100, 'A4_curves': 2, 'A4_places': 2, 'V4_curves': 12, 'V4_places': 12, 'both_curves': 0, 'union_curves': 14, 'union_places': 14}
+4 {'curves': 1, 'A4_curves': 1, 'A4_places': 1, 'V4_curves': 0, 'V4_places': 0, 'both_curves': 0, 'union_curves': 1, 'union_places': 1}
+PASS exact full scope and independent ramification/resolvent checks
+2-pruning 140 3-pruning 2 union 142
