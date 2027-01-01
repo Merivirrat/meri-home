@@ -1,0 +1,14 @@
+Native nflist full signed equality 356 8.1 2
+2.0.356.1-8.1-a column 1 extra inert [(11, -6), (13, 10), (29, -6), (37, 10), (41, 18), (47, -94)] g 518400 prime list [2] square witnesses [(2, (121, -6))] remainder []
+2.0.356.1-8.1-b column 1 extra inert [(11, -6), (13, 10), (29, -6), (37, 10), (41, 18), (47, -94)] g 518400 prime list [2] square witnesses [(2, (121, -6))] remainder []
+Native nflist full signed equality 516 8.1 4
+2.0.516.1-8.1-a column 1 extra inert [(17, 34), (31, -46), (37, 10), (41, 66), (53, 90), (61, 58)] g 103680 prime list [2, 3] square witnesses [(2, (149, 10)), (3, (11, 3))] remainder []
+2.0.516.1-8.1-b column 1 extra inert [(17, 34), (31, -46), (37, 10), (41, 66), (53, 90), (61, 58)] g 103680 prime list [2, 3] square witnesses [(2, (149, 10)), (3, (11, -3))] remainder []
+2.0.516.1-8.1-c column 1 extra inert [(17, 34), (31, -46), (37, 10), (41, 66), (53, 90), (61, 58)] g 103680 prime list [2, 3] square witnesses [(2, (149, 10)), (3, (11, -3))] remainder []
+2.0.516.1-8.1-d column 1 extra inert [(17, 34), (31, -46), (37, 10), (41, 66), (53, 90), (61, 58)] g 103680 prime list [2, 3] square witnesses [(2, (149, 10)), (3, (11, 3))] remainder []
+Native nflist full signed equality 804 9.1 14
+2.0.804.1-9.1-e column 2 extra inert [(11, -6), (13, 10), (17, 25), (19, -13), (29, 49), (61, 58)] g 34560 prime list [2, 3] square witnesses [(2, (121, -6)), (3, (2, 0))] remainder []
+2.0.804.1-9.1-f column 2 extra inert [(11, -6), (13, 10), (17, 25), (19, -13), (29, 49), (61, 58)] g 34560 prime list [2, 3] square witnesses [(2, (121, -6)), (3, (2, 0))] remainder []
+2.0.804.1-9.1-i column 2 extra inert [(11, -6), (13, 10), (17, 25), (19, -13), (29, 49), (61, 58)] g 34560 prime list [2, 3] square witnesses [(2, (121, -6)), (3, (2, 0))] remainder []
+2.0.804.1-9.1-j column 2 extra inert [(11, -6), (13, 10), (17, 25), (19, -13), (29, 49), (61, 58)] g 34560 prime list [2, 3] square witnesses [(2, (121, -6)), (3, (2, 0))] remainder []
+ALL TEN zero-gcd source Schur exclusions PASS

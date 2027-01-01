@@ -1,0 +1,30 @@
+Program moreap1: for given field and level, assumes that the newforms file exists, and computes more individual Hecke eigenvalues.
+---------------
+
+Enter field: Verbose? Enter level (ideal label or generator): >>>> Level 9.1 = (3), norm = 9 <<<<
+
+4 newform(s) at level 9.1 = (3) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ -1 ];	aplist SHA256=f00b2f8cdab7891b3422c7330decb6c0690dac81126725a79d4094ff41232eb8 ABS_SHA256=658ad892da6a09111d21616e8e6393297574cbb8ae28ef17cbe868784cac7bd3
+Sign of F.E. = 1
+Unramified self-twist by discriminant -67
+2:	basis = [];	aqlist = [ -1 ];	aplist SHA256=3d0a66c8d349ab90e59711d184b890b85861a6045a6661de20b33c1f50ea46fc ABS_SHA256=a662131e33bb29067715b166ac32bad114dba79b84550eaeda1a94c5100b0efa
+Sign of F.E. = 1
+3:	basis = [];	aqlist = [ -1 ];	aplist SHA256=57d4f5049ccf1190da38aaae690450b40e0c88afb2021fa7078711fac1788477 ABS_SHA256=cb615471014684b043fddcd82ae7ec96452f88161fd0360a917e4e4a2e45ca5b
+Sign of F.E. = 1
+4:	basis = [];	aqlist = [ -1 ];	aplist SHA256=bc6fb7ae586939c05fa126383d626745150da6370197181f6b638fc4190055f4 ABS_SHA256=1dc4f2839912815a6731b63f2278181ad71a6cf136f23ada0234c1d2c30e6f20
+Sign of F.E. = 1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P11: [ -22 -6 14 -6 ]
+Enter a rational prime p (0 to finish): 
+ap for P13: [ 26 10 10 10 ]
+Enter a rational prime p (0 to finish): 
+ap for P17: [ 33 25 -30 30 ]
+Enter a rational prime p (0 to finish): 
+ap for P19: [ -29 -13 -34 26 ]
+Enter a rational prime p (0 to finish): 
+ap for P29: [ 9 49 22 22 ]
+Enter a rational prime p (0 to finish): 
+ap for P61: [ 122 58 122 122 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): 

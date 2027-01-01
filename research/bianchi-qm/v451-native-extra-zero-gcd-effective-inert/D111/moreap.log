@@ -1,0 +1,64 @@
+Program moreap1: for given field and level, assumes that the newforms file exists, and computes more individual Hecke eigenvalues.
+---------------
+
+Enter field: Verbose? Enter level (ideal label or generator): >>>> Level 144.1 = (12+3a,-24+6a), norm = 144 <<<<
+
+2 newform(s) at level 144.1 = (12+3a,-24+6a) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=f79c6938b77906a7fc7332e442374144fde405907c490de2c48c5dc6f877d572 ABS_SHA256=0fe7ef82b56c43bd2eb1f2f0879878ef367525a669253f8dd3785ede421b6a44
+Sign of F.E. = -1
+2:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=fc78f1061ff381f7ed52043774589ee9938eceadeb5a902ae9fa6f17cc6806bd ABS_SHA256=8ed644d394be235c50656e58fbb4f5bec7e6958bf67c6b7a0a7f2b34a7723332
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P211a: [ 4 13 ]
+ap for P211b: [ -4 -13 ]
+Enter a rational prime p (0 to finish): 
+ap for P223a: [ 8 -19 ]
+ap for P223b: [ -8 19 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): >>>> Level 144.5 = (-15+3a,-33-3a), norm = 144 <<<<
+
+2 newform(s) at level 144.5 = (-15+3a,-33-3a) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=e5136e8b7f32b07778c642f7b107f6eddccf6a2d0e0e7cc971c845ffeec0d4c4 ABS_SHA256=93732c4075ad043c01603e5c3b356be80736c6ce6a39859281eab36abff0856d
+Sign of F.E. = -1
+2:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=83f4e2c059bb281840fb0c2ca0923c6acdb5d1544fe04a17ec49b4a9c01328f9 ABS_SHA256=116632a3c74d57ad4bd809d81fc42cc8d79e1624c15fee6e82a41877037491a7
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P211a: [ -4 -13 ]
+ap for P211b: [ 4 13 ]
+Enter a rational prime p (0 to finish): 
+ap for P223a: [ -8 19 ]
+ap for P223b: [ 8 -19 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): >>>> Level 441.1 = (-21+6a,-63-3a), norm = 441 <<<<
+
+2 newform(s) at level 441.1 = (-21+6a,-63-3a) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=11b2fb586a6b7b8ec05e25969df39fd6b15cb0a6948536942c375902006256cb ABS_SHA256=7f11f12ee06eb0eae1da5d30908101203a8318053b43a52b23110e839c20f70e
+Sign of F.E. = -1
+2:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=9b7c9b2a90c97d40a6845963da171c3ea42b893583bcf9fb03ff343f5dc17b17 ABS_SHA256=632cfd542283a2327218cc5e4c7840405e2b9040f2515911a15be0b09f8ecced
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P211a: [ -4 -13 ]
+ap for P211b: [ -4 -13 ]
+Enter a rational prime p (0 to finish): 
+ap for P223a: [ 8 -19 ]
+ap for P223b: [ -8 19 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): >>>> Level 441.3 = (15+6a,-51+9a), norm = 441 <<<<
+
+2 newform(s) at level 441.3 = (15+6a,-51+9a) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=dd63e8f9f0b9e256da0a6ccdeee50db3661de3a44105cb3c8d1312218d107e41 ABS_SHA256=7f11f12ee06eb0eae1da5d30908101203a8318053b43a52b23110e839c20f70e
+Sign of F.E. = -1
+2:	basis = [];	aqlist = [ -1 -1 ];	aplist SHA256=56a84e30ef2faebe32c78785f5e7851e24b8158ee284c3636f77673bfb92ea2b ABS_SHA256=ae39e79bb0a92fd3cf6f651bfe606e64491f9a8dca99483d5565f66162a74626
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P211a: [ -4 -13 ]
+ap for P211b: [ -4 -13 ]
+Enter a rational prime p (0 to finish): 
+ap for P223a: [ -8 19 ]
+ap for P223b: [ 8 -19 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): 

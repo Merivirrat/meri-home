@@ -1,0 +1,10 @@
+2.0.111.1-144.1-b column 1 q 211 native traces 4 -4 square local 3 discriminants [-828, -828]
+2.0.111.1-144.1-c column 1 q 211 native traces 4 -4 square local 3 discriminants [-828, -828]
+2.0.111.1-144.5-b column 1 q 211 native traces -4 4 square local 3 discriminants [-828, -828]
+2.0.111.1-144.5-c column 1 q 211 native traces -4 4 square local 3 discriminants [-828, -828]
+2.0.111.1-441.1-b column 1 q 211 native traces -4 -4 square local 3 discriminants [-828, -828]
+2.0.111.1-441.1-c column 1 q 211 native traces -4 -4 square local 3 discriminants [-828, -828]
+2.0.111.1-441.3-b column 1 q 211 native traces -4 -4 square local 3 discriminants [-828, -828]
+2.0.111.1-441.3-c column 1 q 211 native traces -4 -4 square local 3 discriminants [-828, -828]
+Native nflist labels and signed vectors = original source all 16 rows
+ALL EIGHT native exact Schur exclusions PASS

@@ -1,0 +1,22 @@
+newform-data/2.0.2084.1/8.1 38350827b243e3bbc7d71c8a77146c917fdf0f2a
+Program moreap1: for given field and level, assumes that the newforms file exists, and computes more individual Hecke eigenvalues.
+---------------
+
+Enter field: Verbose? Enter level (ideal label or generator): >>>> Level 8.1 = (4,-2+2a), norm = 8 <<<<
+
+1 newform(s) at level 8.1 = (4,-2+2a) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ -1 ];	aplist SHA256=ef657cb6216dce9f93bd74820316d811af507348fbeb061347e47045fec6aa66 ABS_SHA256=07c9d631112f3c55431c37ac9f3889b4f9c4a78b1d650df239f5e70f2537fcbf
+Sign of F.E. = 1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P11: [ -13 ]
+Enter a rational prime p (0 to finish): 
+ap for P17: [ -2 ]
+Enter a rational prime p (0 to finish): 
+ap for P31: [ -62 ]
+Enter a rational prime p (0 to finish): 
+ap for P41: [ -18 ]
+Enter a rational prime p (0 to finish): 
+ap for P47: [ 50 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): 

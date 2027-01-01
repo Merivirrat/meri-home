@@ -1,0 +1,41 @@
+Program moreap1: for given field and level, assumes that the newforms file exists, and computes more individual Hecke eigenvalues.
+---------------
+
+Enter field: Verbose? Enter level (ideal label or generator): >>>> Level 8.1 = (4,-2+2a), norm = 8 <<<<
+
+1 newform(s) at level 8.1 = (4,-2+2a) (up to twist by unramified character):
+1:	basis = [];	aqlist = [ 1 ];	aplist SHA256=14a88aa8e5236e0cb2fff2f0c53f1302dedbbd6fd652bc8d24069bc855126118 ABS_SHA256=bd544dca8d2eb3f9b183b37d2f5b365896aee179ed95348d8c161e789297a5ca
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P149a: [ 10 ]
+ap for P149b: [ 10 ]
+Enter a rational prime p (0 to finish): 
+ap for P151a: [ 4 ]
+ap for P151b: [ -4 ]
+Enter a rational prime p (0 to finish): 
+ap for P193a: [ -14 ]
+ap for P193b: [ -14 ]
+Enter a rational prime p (0 to finish): 
+ap for P199a: [ 20 ]
+ap for P199b: [ -20 ]
+Enter a rational prime p (0 to finish): 
+ap for P229a: [ 6 ]
+ap for P229b: [ 6 ]
+Enter a rational prime p (0 to finish): 
+ap for P359a: [ -12 ]
+ap for P359b: [ 12 ]
+Enter a rational prime p (0 to finish): 
+ap for P17: [ 34 ]
+Enter a rational prime p (0 to finish): 
+ap for P31: [ -46 ]
+Enter a rational prime p (0 to finish): 
+ap for P37: [ 10 ]
+Enter a rational prime p (0 to finish): 
+ap for P41: [ 66 ]
+Enter a rational prime p (0 to finish): 
+ap for P53: [ 90 ]
+Enter a rational prime p (0 to finish): 
+ap for P61: [ 58 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): 
