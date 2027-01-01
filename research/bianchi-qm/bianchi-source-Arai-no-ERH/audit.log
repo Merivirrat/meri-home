@@ -1,0 +1,4 @@
+PASS D20 exact ideals and independent Frobenius powers 12 max gcd 17280 distribution [640, 4; 1280, 4; 17280, 4] extra []
+PASS D23 exact ideals and independent Frobenius powers 238 max gcd 147744 distribution [1, 4; 32, 124; 64, 76; 448, 4; 7776, 16; 23328, 6; 46656, 6; 147744, 2] extra []
+PASS D31 exact ideals and independent Frobenius powers 174 max gcd 23328 distribution [1, 8; 32, 100; 64, 50; 224, 6; 7776, 6; 23328, 4] extra []
+PASS D47 exact ideals and independent Frobenius powers 50 max gcd 864 distribution [11, 2; 32, 26; 64, 14; 352, 4; 864, 4] extra []

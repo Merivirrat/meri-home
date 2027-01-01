@@ -1,0 +1,16 @@
+unconditional prior finite set (A1/A2, small, ramified) -20 [2, 5, 11, 13, 17, 19, 31, 71]
+unconditional prior finite set (A1/A2, small, ramified) -23 [5, 7, 11, 23]
+unconditional prior finite set (A1/A2, small, ramified) -31 [3, 11, 13, 23, 31]
+unconditional prior finite set (A1/A2, small, ramified) -47 [5, 11, 23, 47]
+-20 rows 12 gcd max 17280 distinct gcds 3 additional candidate primes [] excluded 12 unresolved []
+gcd distribution [(640, 4), (1280, 4), (17280, 4)]
+certificate digest c8b6a28bafca9afc89a96d7fd66d0ae8d414ca379e26b8ca9bc5bcf210b38369
+-23 rows 238 gcd max 147744 distinct gcds 8 additional candidate primes [] excluded 238 unresolved []
+gcd distribution [(1, 4), (32, 124), (64, 76), (448, 4), (7776, 16), (23328, 6), (46656, 6), (147744, 2)]
+certificate digest 9a67b2fe209b9c6c254aedab990e2b1e1ec14b7ae333ce1c15c5b27cbec000b8
+-31 rows 174 gcd max 23328 distinct gcds 6 additional candidate primes [] excluded 174 unresolved []
+gcd distribution [(1, 8), (32, 100), (64, 50), (224, 6), (7776, 6), (23328, 4)]
+certificate digest 7c255087f59cdb329445c6bdcda2fff1cc89dc44ff226c164bcadd801fb069e3
+-47 rows 50 gcd max 864 distinct gcds 5 additional candidate primes [] excluded 50 unresolved []
+gcd distribution [(11, 2), (32, 26), (64, 14), (352, 4), (864, 4)]
+certificate digest baeaac8951ae8f55a89469ade9844a3baf8cb3596db024bd82afed5c257b7fb0
