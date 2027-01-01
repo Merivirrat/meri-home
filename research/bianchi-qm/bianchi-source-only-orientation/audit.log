@@ -1,0 +1,3 @@
+PASS 5 2 1 11 all trace/det matrices 500 scalar-positive-depth 0 fully scalar 0 incompatible 0
+PASS 5 2 7 31 all trace/det matrices 725 scalar-positive-depth 125 fully scalar 1 incompatible 105
+PASS 5 2 11 499 all trace/det matrices 725 scalar-positive-depth 125 fully scalar 1 incompatible 100

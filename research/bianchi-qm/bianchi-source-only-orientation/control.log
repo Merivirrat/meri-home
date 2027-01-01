@@ -1,0 +1,3 @@
+trace/det coincide for M and Mbad mod343; good normalized square [Mod(42, 49), Mod(0, 49); Mod(0, 49), Mod(42, 49)] bad [Mod(0, 49), Mod(0, 49); Mod(0, 49), Mod(0, 49)] expected Mod(42, 49)
+E/F128 trace13, scalar depth exactly1, normalized Weil exponent 4 sign 1 source signs 1 -1 allowed orientations 1 -1
+PASS exact finite lift test and local nilpotent sign readout in a scalar-mod-seven control
