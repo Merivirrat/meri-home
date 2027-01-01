@@ -1,0 +1,26 @@
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5022.1-a
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5022.1-c
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5022.2-a
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5022.2-c
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5050.3-c
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5050.10-c
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5054.4-b
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5054.6-a
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5054.7-a
+PASS exact original-to-short curve identity, origin-preserving degree 5 D31 5054.9-c
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5058.1-a
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5058.4-a
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.10-i
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.10-l
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.13-l
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.13-n
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.14-h
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.14-k
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.9-f
+PASS exact original-to-short curve identity, origin-preserving degree 3 D31 5120.9-i
+D31 exact degree3 12 degree5 8
+PASS exact original-to-short curve identity, origin-preserving degree 3 D59 1044.1-a
+PASS exact original-to-short curve identity, origin-preserving degree 3 D59 1044.6-a
+PASS exact original-to-short curve identity, origin-preserving degree 5 D59 1125.3-b
+PASS exact original-to-short curve identity, origin-preserving degree 5 D59 1125.10-b
+D59 exact degree3 2 degree5 2

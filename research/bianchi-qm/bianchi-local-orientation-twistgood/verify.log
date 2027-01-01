@@ -1,0 +1,10 @@
+PASS 31 5120.10-d d=y + 2 trace 1
+PASS 31 5120.10-m d=6*y - 2 trace 1
+PASS 31 5120.13-b d=y + 1 trace 1
+PASS 31 5120.13-o d=4*y - 6 trace 1
+PASS 31 5120.14-n d=y + 3 trace -1
+PASS 31 5120.14-r d=y + 3 trace 1
+PASS 31 5120.9-k d=y + 2 trace -1
+PASS 31 5120.9-s d=y + 2 trace 1
+D31 selected twist-good witness count 8
+D59 selected twist-good witness count 0

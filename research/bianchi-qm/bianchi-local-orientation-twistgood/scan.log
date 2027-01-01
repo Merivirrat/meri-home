@@ -1,0 +1,4 @@
+D31 additive pot.good places tested 20 twists 36 actual good twists 12 criterion positives 8 union depths [180, 188, 194, 198, 198]
+new selected [["5120.10-d", 1, [1, 2, 1, 0, 1, 1, y + 2]], ["5120.10-m", 1, [1, 2, 1, 0, 1, 1, 6*y - 2]], ["5120.13-b", 1, [1, 2, 1, 1, 1, 1, y + 1]], ["5120.13-o", 1, [1, 2, 1, 1, 1, 1, 4*y - 6]], ["5120.14-n", 1, [1, 2, 1, 0, -1, 1, y + 3]], ["5120.14-r", 1, [1, 2, 1, 0, 1, 1, y + 3]], ["5120.9-k", 1, [1, 2, 1, 1, -1, 1, y + 2]], ["5120.9-s", 1, [1, 2, 1, 1, 1, 1, y + 2]]]
+D59 additive pot.good places tested 16 twists 146 actual good twists 2 criterion positives 0 union depths [26, 72, 86, 90, 90]
+new selected []
