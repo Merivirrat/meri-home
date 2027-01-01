@@ -1,0 +1,12 @@
+b norm 7 ray exponents [2, 0] parity 1 candidates 9 -> 6
+b norm 11 ray exponents [0, 2] parity 0 candidates 6 -> 2
+b norm 19 ray exponents [2, 1] parity 0 candidates 2 -> 0
+c norm 7 ray exponents [2, 0] parity 1 candidates 9 -> 6
+c norm 11 ray exponents [0, 2] parity 0 candidates 6 -> 2
+c norm 19 ray exponents [2, 1] parity 0 candidates 2 -> 0
+d norm 7 ray exponents [2, 0] parity 1 candidates 9 -> 6
+d norm 11 ray exponents [0, 2] parity 0 candidates 6 -> 2
+d norm 19 ray exponents [2, 1] parity 0 candidates 2 -> 0
+e norm 7 ray exponents [2, 0] parity 1 candidates 9 -> 6
+e norm 11 ray exponents [0, 2] parity 0 candidates 6 -> 2
+e norm 19 ray exponents [2, 1] parity 0 candidates 2 -> 0

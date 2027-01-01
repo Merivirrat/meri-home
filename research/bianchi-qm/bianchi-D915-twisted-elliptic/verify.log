@@ -1,0 +1,4 @@
+twist -3*a - 29 trace unordered matches ["b", "e"] signed match b trace [0, 3, 0, -3, 3, -2, 2, -6, -6, 5, -5, 0, 0, -9, 9, -12, -12, -10, 10, -10, -3, 3, 2, -2, -9, -9]
+twist 9*a + 87 trace unordered matches ["c", "d"] signed match c trace [0, 3, 0, -3, 3, 2, -2, -6, -6, -5, 5, 0, 0, -9, 9, 12, 12, 10, -10, -10, -3, 3, -2, 2, 9, 9]
+twist -15*a - 145 trace unordered matches ["c", "d"] signed match d trace [0, 3, 0, 3, -3, -2, 2, -6, -6, 5, -5, 0, 0, 9, -9, 12, 12, -10, 10, -10, 3, -3, 2, -2, 9, 9]
+twist 45*a + 435 trace unordered matches ["b", "e"] signed match e trace [0, 3, 0, 3, -3, 2, -2, -6, -6, -5, 5, 0, 0, 9, -9, -12, -12, 10, -10, -10, 3, -3, -2, 2, -9, -9]

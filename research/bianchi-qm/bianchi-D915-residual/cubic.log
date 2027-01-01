@@ -1,0 +1,22 @@
+absolute x^4 + 2*x^3 + 469*x^2 + 468*x + 50181 discr 13395600 class [16, [4, 4], [[3, 1, 2, 1; 0, 1, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1], [7, 3, 2, 5; 0, 1, 0, 0; 0, 0, 1, 0; 0, 0, 0, 1]]]
+modulus prime [2, 2, 2, 1]
+modulus prime [3, 2, 1, 4]
+modulus prime [3, 2, 1, 4]
+ray modulus norm 26244 invariants [36, 36, 6, 3, 3]
+nontrivial cubic characters 242
+5 parity [0] cubic candidates 242 -> 242
+7 parity [1, 1] cubic candidates 242 -> 48
+11 parity [0, 0] cubic candidates 48 -> 48
+19 parity [0, 0] cubic candidates 48 -> 48
+29 parity [1, 1] cubic candidates 48 -> 18
+37 parity [0, 0] cubic candidates 18 -> 18
+43 parity [1, 1] cubic candidates 18 -> 8
+47 parity [0, 0] cubic candidates 8 -> 4
+59 parity [0, 0] cubic candidates 4 -> 4
+61 parity [0] cubic candidates 4 -> 4
+67 parity [1, 1] cubic candidates 4 -> 4
+71 parity [0, 0] cubic candidates 4 -> 4
+83 parity [1, 1] cubic candidates 4 -> 4
+surviving exponents before anti-invariance [[1, 0, 2, 0, 0], [1, 2, 0, 0, 0], [2, 0, 1, 0, 0], [2, 1, 0, 0, 0]]
+involution on ray group [27, 22, 0, 0, 12; 10, 33, 0, 0, 24; 5, 4, 1, 0, 0; 2, 0, 0, 2, 1; 2, 1, 0, 0, 1]
+surviving anti-invariant exponents [[1, 2, 0, 0, 0], [2, 1, 0, 0, 0]]

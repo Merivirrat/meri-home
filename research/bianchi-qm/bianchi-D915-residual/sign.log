@@ -1,0 +1,5 @@
+7 parity [1, 1] sign candidates 15 -> 7
+29 parity [1, 1] sign candidates 7 -> 3
+43 parity [1, 1] sign candidates 3 -> 1
+sign candidates [[0, 1, 1, 0]]
+[0, 1, 1, 0] relative polynomial x^2 + 5
