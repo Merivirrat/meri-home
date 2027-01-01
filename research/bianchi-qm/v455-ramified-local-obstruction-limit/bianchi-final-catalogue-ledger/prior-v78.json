@@ -1,0 +1,146 @@
+[
+  {
+    "label": "2.0.1187.1-9.1-a",
+    "status": "strict",
+    "release": "v64",
+    "comparison": "QM14: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.1187.1-9.3-a",
+    "status": "strict",
+    "release": "v64",
+    "comparison": "QM14: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.1767.1-9.1-a",
+    "status": "strict",
+    "release": "v68",
+    "comparison": "QM15: strict ordinary Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.1767.1-9.1-b",
+    "status": "strict",
+    "release": "v68",
+    "comparison": "QM15: strict ordinary Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.1767.1-9.1-c",
+    "status": "strict",
+    "release": "v68",
+    "comparison": "QM15: strict ordinary Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.1767.1-9.1-d",
+    "status": "strict",
+    "release": "v68",
+    "comparison": "QM15: strict ordinary Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.212.1-9.1-a",
+    "status": "strict",
+    "release": "v63",
+    "comparison": "QM14: strict cubic-restriction Livne"
+  },
+  {
+    "label": "2.0.212.1-9.1-b",
+    "status": "strict",
+    "release": "v63",
+    "comparison": "QM14: strict cubic-restriction Livne"
+  },
+  {
+    "label": "2.0.212.1-9.3-a",
+    "status": "strict",
+    "release": "v63",
+    "comparison": "QM14: strict cubic-restriction Livne"
+  },
+  {
+    "label": "2.0.212.1-9.3-b",
+    "status": "strict",
+    "release": "v63",
+    "comparison": "QM14: strict cubic-restriction Livne"
+  },
+  {
+    "label": "2.0.516.1-64.1-b",
+    "status": "strict",
+    "release": "v61",
+    "comparison": "QM6: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.516.1-64.1-c",
+    "status": "strict",
+    "release": "v61",
+    "comparison": "QM6: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.516.1-64.1-d",
+    "status": "strict",
+    "release": "v61",
+    "comparison": "QM6: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.516.1-64.1-e",
+    "status": "strict",
+    "release": "v61",
+    "comparison": "QM6: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.680.1-9.1-a",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.1-b",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.1-c",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.1-d",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.3-a",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.3-b",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.3-c",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.680.1-9.3-d",
+    "status": "strict",
+    "release": "v62",
+    "comparison": "QM10: strict ordinary Livne"
+  },
+  {
+    "label": "2.0.91.1-784.1-b",
+    "status": "strict",
+    "release": "v60",
+    "comparison": "QM6: strict cubic-restriction Livne; actual Hecke augmentation"
+  },
+  {
+    "label": "2.0.91.1-784.1-c",
+    "status": "strict",
+    "release": "v60",
+    "comparison": "QM6: strict cubic-restriction Livne; actual Hecke augmentation"
+  }
+]

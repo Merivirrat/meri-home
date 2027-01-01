@@ -1,0 +1,10 @@
+p 2 unramified generator square 5 phi² -2 graph rank 2 nonstable True filtered commutant dimension 4
+p 3 unramified generator square 2 phi² -3 graph rank 2 nonstable True filtered commutant dimension 4
+p 5 unramified generator square 2 phi² -5 graph rank 2 nonstable True filtered commutant dimension 4
+p 7 unramified generator square 3 phi² -7 graph rank 2 nonstable True filtered commutant dimension 4
+Exact local filtered-isocrystal algebra check PASS
+p 2 positive sqrt local base 5 nonstable line True filtered commutant dimension 4
+p 3 positive sqrt local base 2 nonstable line True filtered commutant dimension 4
+p 5 positive sqrt local base 2 nonstable line True filtered commutant dimension 4
+p 7 positive sqrt local base 5 nonstable line True filtered commutant dimension 4
+Second explicit ramified squareclass check PASS
