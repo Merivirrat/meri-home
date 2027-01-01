@@ -1,0 +1,3 @@
+co1 candidate dimension 3 actual local ram image modulo unram rank 3 inertia char bound 1 conditional rank upper 1
+co2 candidate dimension 4 actual local ram image modulo unram rank 1 inertia char bound 2 conditional rank upper 4
+PASS conditional local image-dimension upper bound

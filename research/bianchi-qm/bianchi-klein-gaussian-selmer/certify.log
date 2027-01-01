@@ -1,0 +1,2 @@
+class prior [1, [], []]
+  *** bnfcertify: Warning: Zimmert's bound is large (409648372134495355232), certification will take a long time.

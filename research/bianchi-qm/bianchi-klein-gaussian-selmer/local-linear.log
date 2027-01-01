@@ -1,0 +1,5 @@
+odd local test matrix rows 10
+dyadic complete local squareclass dimensions [4, 10]
+odd-place survivors 256
+partial dyadic local upper space sizes 32 16
+PASS exact local squareclass matrices, global basis completeness remains conditional

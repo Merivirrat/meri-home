@@ -1,0 +1,17 @@
+co1 conductor test local basis 9 global basis 5
+row 1 rank 1
+row 2 rank 2
+row 3 rank 2
+row 4 rank 2
+row 5 rank 2
+row 6 rank 2
+row 7 rank 2
+row 8 rank 2
+row 9 rank 2
+co1 surviving conditional rank upper dim 3 classes 8
+co2 conductor test local basis 3 global basis 4
+row 1 rank 0
+row 2 rank 0
+row 3 rank 0
+co2 surviving conditional rank upper dim 4 classes 16
+PASS exact necessary wild conductor constraints, conditional S-class completeness

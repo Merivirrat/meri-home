@@ -1,0 +1,3 @@
+field disc factors [2, 52; 7, 30; 41, 12]
+certified split ideals count 9375 max norm 4750104241
+PASS verified ideal generators (no unconditional 2-class bound asserted)

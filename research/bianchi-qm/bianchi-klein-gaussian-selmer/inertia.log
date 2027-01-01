@@ -1,0 +1,9 @@
+PSL nonzero orbits [7, 7, 21, 28] Lagrangians [23, 46, 57, 75, 92, 101, 114] [29, 39, 58, 78, 83, 105, 116]
+matching labels [[58, 78, 39, 116, 83, 29, 105], [57, 75, 46, 101, 114, 92, 23]]
+Fano incidence [[0, 1, 0, 1, 0, 1, 0], [0, 0, 1, 1, 0, 0, 1], [1, 0, 0, 1, 1, 0, 0], [1, 0, 0, 0, 0, 1, 1], [0, 0, 1, 0, 1, 1, 0], [0, 1, 0, 0, 1, 0, 1], [1, 1, 1, 0, 0, 0, 0]]
+PASS exact induced J[2], equivariant Fano sibling labels and incidence exact sequence
+order7 generator traces in the Fano blocks V,U 1 0
+PASS both Fano integral projectors from deck endomorphism span rank 18
+quartic co 1 component V etale at dyadic place 1
+quartic co 2 component V etale at dyadic place 2
+PASS A4 and V4 inertia orbits, codimensions 5,3, no intermediate normal wild subgroup
