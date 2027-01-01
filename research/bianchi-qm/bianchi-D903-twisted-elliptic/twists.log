@@ -1,0 +1,10 @@
+j 110592 twist -2*a + 22 model [0, 0, 0, 256*a + 1280, 5120/3*a + 287744/3] match ["i"]
+j 110592 twist -10*a - 562 model [0, 0, 0, -34560*a - 893696, 57410560/3*a + 848303104/3] match ["a"]
+j 110592 twist 6*a - 66 model [0, 0, 0, 2304*a + 11520, -46080*a - 2589696] match ["b"]
+j 110592 twist 30*a + 1686 model [0, 0, 0, -311040*a - 8043264, -516695040*a - 7634727936] match ["j"]
+conductor (9) count 110592 4
+j 27 twist -a + 11 model [0, 0, 0, -a - 5, -10/3*a - 562/3] match ["c"]
+j 27 twist -5*a - 281 model [0, 0, 0, 135*a + 3491, -112130/3*a - 1656842/3] match ["g"]
+j 27 twist 3*a - 33 model [0, 0, 0, -9*a - 45, 90*a + 5058] match ["h"]
+j 27 twist 15*a + 843 model [0, 0, 0, 1215*a + 31419, 1009170*a + 14911578] match ["d"]
+conductor (9) count 27 4
