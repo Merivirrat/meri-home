@@ -1,0 +1,14 @@
+Native nflist full signed equality 516 72.1 12
+2.0.516.1-72.1-a column 3 extra inert [(17, -2), (31, -46), (37, 58), (41, -18), (53, 6), (61, 106)] g 172800 prime list [2, 3] square witnesses [(2, (19, -4)), (3, (11, -6))] remainder []
+2.0.516.1-72.1-b column 2 extra inert [(17, 25), (31, -37), (37, 58), (41, 33), (53, 105), (61, 118)] g 34560 prime list [2, 3] square witnesses [(2, (47, 0)), (3, (11, 3))] remainder []
+2.0.516.1-72.1-c column 2 extra inert [(17, 25), (31, -37), (37, 58), (41, 33), (53, 105), (61, 118)] g 34560 prime list [2, 3] square witnesses [(2, (47, 0)), (3, (11, -3))] remainder []
+2.0.516.1-72.1-d column 3 extra inert [(17, -2), (31, -46), (37, 58), (41, -18), (53, 6), (61, 106)] g 172800 prime list [2, 3] square witnesses [(2, (19, 4)), (3, (11, 6))] remainder []
+2.0.516.1-72.1-e column 1 extra inert [(17, -15), (31, -53), (37, 58), (41, 1), (53, 81), (61, 58)] g 1693440 prime list [2, 3] square witnesses [(2, (19, 4)), (3, (5, 0))] remainder []
+2.0.516.1-72.1-f column 1 extra inert [(17, -15), (31, -53), (37, 58), (41, 1), (53, 81), (61, 58)] g 1693440 prime list [2, 3] square witnesses [(2, (19, 4)), (3, (5, 0))] remainder []
+2.0.516.1-72.1-g column 1 extra inert [(17, -15), (31, -53), (37, 58), (41, 1), (53, 81), (61, 58)] g 1693440 prime list [2, 3] square witnesses [(2, (19, -4)), (3, (5, 0))] remainder []
+2.0.516.1-72.1-h column 1 extra inert [(17, -15), (31, -53), (37, 58), (41, 1), (53, 81), (61, 58)] g 1693440 prime list [2, 3] square witnesses [(2, (19, -4)), (3, (5, 0))] remainder []
+2.0.516.1-72.1-i column 3 extra inert [(17, -2), (31, -46), (37, 58), (41, -18), (53, 6), (61, 106)] g 172800 prime list [2, 3] square witnesses [(2, (19, -4)), (3, (11, 6))] remainder []
+2.0.516.1-72.1-j column 2 extra inert [(17, 25), (31, -37), (37, 58), (41, 33), (53, 105), (61, 118)] g 34560 prime list [2, 3] square witnesses [(2, (47, 0)), (3, (11, -3))] remainder []
+2.0.516.1-72.1-k column 2 extra inert [(17, 25), (31, -37), (37, 58), (41, 33), (53, 105), (61, 118)] g 34560 prime list [2, 3] square witnesses [(2, (47, 0)), (3, (11, 3))] remainder []
+2.0.516.1-72.1-l column 3 extra inert [(17, -2), (31, -46), (37, 58), (41, -18), (53, 6), (61, 106)] g 172800 prime list [2, 3] square witnesses [(2, (19, 4)), (3, (11, -6))] remainder []
+ALL TWELVE D516 72.1 zero-gcd source Schur exclusions PASS
