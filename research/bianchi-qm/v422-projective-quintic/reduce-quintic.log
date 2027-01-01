@@ -1,0 +1,2 @@
+P5=x^5 + Mod(-5*y - 40, y^2 - y + 1)*x + Mod(-41*y - 36, y^2 - y + 1) disc ideal [88744503125, 70199790625; 0, 3125] norm 277326572265625 polynomial disc/5 root Mod(-140175*y + 44775, y^2 - y + 1)
+PASS reduced projective quintic and exact discriminant
