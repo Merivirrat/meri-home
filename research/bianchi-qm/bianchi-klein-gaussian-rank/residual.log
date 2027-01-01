@@ -1,0 +1,5 @@
+affine intersection resultant degree 9
+Gaussian residual x polynomial Mod(1, w^2 + 1)*x^3 + Mod(1/5*w + 2/5, w^2 + 1)*x + Mod(4/5*w + 4/5, w^2 + 1)
+residual gcd y degree 1
+Gaussian residual y s^2
+PASS exact Gaussian noncollinear residual degree-three divisor R

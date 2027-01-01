@@ -1,0 +1,4 @@
+hit 1 w + 1 x^2 - x + (-w - 1) other degree 2
+hit 1 w + 1 x^2 + 2*x + w other degree 2
+hit -1/2 1/2 x^2 + 5*x + (3*w + 1) other degree 2
+exact irreducible quadratic factors hits 3 lines 140041

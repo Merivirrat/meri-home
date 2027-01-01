@@ -1,0 +1,4 @@
+PASS exact cyclic flex triangle
+PASS unique triangle cubic
+PASS exactly 2 at each flex and 3 at rational P0
+PASS moved divisor evaluation exact
