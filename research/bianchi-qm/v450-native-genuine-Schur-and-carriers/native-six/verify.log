@@ -1,0 +1,7 @@
+2.0.547.1-64.1-a column 1 q 139 native traces 20 12 square local 2 discriminants [-156, -412]
+2.0.547.1-64.1-b column 2 q 139 native traces 12 20 square local 2 discriminants [-412, -156]
+2.0.643.1-1.1-a column 1 q 191 native traces 0 -24 square local 2 discriminants [-764, -188]
+2.0.643.1-1.1-b column 2 q 191 native traces -24 0 square local 2 discriminants [-188, -764]
+2.0.643.1-81.1-a column 1 q 191 native traces 0 24 square local 2 discriminants [-764, -188]
+2.0.643.1-81.1-b column 2 q 191 native traces 24 0 square local 2 discriminants [-188, -764]
+ALL SIX native exact Schur exclusions PASS

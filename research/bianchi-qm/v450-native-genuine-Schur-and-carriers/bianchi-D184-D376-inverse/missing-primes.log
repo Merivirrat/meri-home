@@ -1,0 +1,5 @@
+missing [[0, 1, 0, 0], [0, 0, 0, 1], [0, 0, 1, 1], [0, 1, 1, 1]]
+new class [0, 1, 0, 0] norm 89 rational p 89 HNF b 23
+new class [0, 1, 1, 1] norm 103 rational p 103 HNF b 3
+new class [0, 0, 1, 1] norm 191 rational p 191 HNF b 80
+new class [0, 0, 0, 1] norm 241 rational p 241 HNF b 90

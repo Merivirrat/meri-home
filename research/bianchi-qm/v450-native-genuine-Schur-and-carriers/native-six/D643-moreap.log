@@ -1,0 +1,98 @@
+Program moreap1: for given field and level, assumes that the newforms file exists, and computes more individual Hecke eigenvalues.
+---------------
+
+Enter field: Verbose? Enter level (ideal label or generator): >>>> Level 1.1 = (1), norm = 1 <<<<
+
+2 newform(s) at level 1.1 = (1):
+1:	basis = [];	aqlist = [ ];	aplist SHA256=fc953816635bdd235abd594949365b826c92a874fefe16c82b5809795eb3c7de
+Sign of F.E. = -1
+2:	basis = [];	aqlist = [ ];	aplist SHA256=4e73ee546e7eb7cc3a15599314b882652ccdebaeadf9d1dc773ddc50075d8cae
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P163a: [ -16 8 ]
+ap for P163b: [ 8 -16 ]
+Enter a rational prime p (0 to finish): 
+ap for P167a: [ -16 -8 ]
+ap for P167b: [ -8 -16 ]
+Enter a rational prime p (0 to finish): 
+ap for P13: [ 6 6 ]
+Enter a rational prime p (0 to finish): 
+ap for P173a: [ -14 -22 ]
+ap for P173b: [ -22 -14 ]
+Enter a rational prime p (0 to finish): 
+ap for P181a: [ 2 -22 ]
+ap for P181b: [ -22 2 ]
+Enter a rational prime p (0 to finish): 
+ap for P191a: [ 0 -24 ]
+ap for P191b: [ -24 0 ]
+Enter a rational prime p (0 to finish): 
+ap for P233a: [ -26 14 ]
+ap for P233b: [ 14 -26 ]
+Enter a rational prime p (0 to finish): 
+ap for P251a: [ 20 4 ]
+ap for P251b: [ 4 20 ]
+Enter a rational prime p (0 to finish): 
+ap for P271a: [ 0 -24 ]
+ap for P271b: [ -24 0 ]
+Enter a rational prime p (0 to finish): 
+ap for P293a: [ 22 -10 ]
+ap for P293b: [ -10 22 ]
+Enter a rational prime p (0 to finish): 
+ap for P317a: [ 18 18 ]
+ap for P317b: [ 18 18 ]
+Enter a rational prime p (0 to finish): 
+ap for P149a: [ 3 -9 ]
+ap for P149b: [ -9 3 ]
+Enter a rational prime p (0 to finish): 
+ap for P193a: [ -1 -25 ]
+ap for P193b: [ -25 -1 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): >>>> Level 81.1 = (9), norm = 81 <<<<
+
+2 newform(s) at level 81.1 = (9):
+1:	basis = [];	aqlist = [ 1 ];	aplist SHA256=4fdaad8186af2dadd435a95a041332399fa89b541b4cfff16b7fa3b1b254218e
+Sign of F.E. = -1
+2:	basis = [];	aqlist = [ 1 ];	aplist SHA256=d07273ec67272a6fdfc75122ed9b123e1c6add6d68a1743188059edcbdb620e4
+Sign of F.E. = -1
+Making homspace and bases...done.
+Enter a rational prime p (0 to finish): 
+ap for P163a: [ -16 8 ]
+ap for P163b: [ 8 -16 ]
+Enter a rational prime p (0 to finish): 
+ap for P167a: [ 16 8 ]
+ap for P167b: [ 8 16 ]
+Enter a rational prime p (0 to finish): 
+ap for P13: [ 6 6 ]
+Enter a rational prime p (0 to finish): 
+ap for P173a: [ 14 22 ]
+ap for P173b: [ 22 14 ]
+Enter a rational prime p (0 to finish): 
+ap for P181a: [ 2 -22 ]
+ap for P181b: [ -22 2 ]
+Enter a rational prime p (0 to finish): 
+ap for P191a: [ 0 24 ]
+ap for P191b: [ 24 0 ]
+Enter a rational prime p (0 to finish): 
+ap for P233a: [ 26 -14 ]
+ap for P233b: [ -14 26 ]
+Enter a rational prime p (0 to finish): 
+ap for P251a: [ -20 -4 ]
+ap for P251b: [ -4 -20 ]
+Enter a rational prime p (0 to finish): 
+ap for P271a: [ 0 -24 ]
+ap for P271b: [ -24 0 ]
+Enter a rational prime p (0 to finish): 
+ap for P293a: [ -22 10 ]
+ap for P293b: [ 10 -22 ]
+Enter a rational prime p (0 to finish): 
+ap for P317a: [ -18 -18 ]
+ap for P317b: [ -18 -18 ]
+Enter a rational prime p (0 to finish): 
+ap for P149a: [ -3 9 ]
+ap for P149b: [ 9 -3 ]
+Enter a rational prime p (0 to finish): 
+ap for P193a: [ -1 -25 ]
+ap for P193b: [ -25 -1 ]
+Enter a rational prime p (0 to finish): 
+Enter level (ideal label or generator): 

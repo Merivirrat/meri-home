@@ -1,0 +1,10 @@
+e/eclib/libec-dev_20250122-2_amd64.deb
+e/eclib/libec14_20250122-2_amd64.deb
+p/pari/libpari-dev_2.17.2-1_amd64.deb
+p/pari/libpari-gmp-tls9_2.17.2-1_amd64.deb
+n/ntl/libntl-dev_11.5.1-1+b3_amd64.deb
+n/ntl/libntl44_11.5.1-1+b3_amd64.deb
+f/flint/libflint-dev_3.1.3-2_amd64.deb
+f/flint/libflint19_3.1.3-2_amd64.deb
+g/gf2x/libgf2x3_1.3.0-3+b2_amd64.deb
+m/mpfr4/libmpfr-dev_4.2.2-1_amd64.deb

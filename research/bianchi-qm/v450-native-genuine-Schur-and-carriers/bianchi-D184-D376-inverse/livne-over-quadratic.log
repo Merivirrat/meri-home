@@ -1,0 +1,15 @@
+sign [0, 0, 0, 1] rel x^2 + (y - 2) cl [8, 2] Scl [4, 2] d 6 distinct 25 rank 25/41
+sign [0, 0, 1, 0] rel x^2 + 1 cl [8] Scl [4] d 6 distinct 20 rank 19/41
+sign [0, 0, 1, 1] rel x^2 + (-y + 2) cl [8] Scl [4] d 5 distinct 13 rank 12/25
+sign [0, 1, 0, 0] rel x^2 - 6 cl [8, 2, 2] Scl [8, 2] d 6 distinct 22 rank 22/41
+sign [0, 1, 0, 1] rel x^2 + (-3*y - 6) cl [8, 2, 2] Scl [4, 2] d 6 distinct 19 rank 19/41
+sign [0, 1, 1, 0] rel x^2 + 6 cl [8] Scl [8] d 5 distinct 20 rank 19/25
+sign [0, 1, 1, 1] rel x^2 + (3*y + 6) cl [8, 2] Scl [4] d 5 distinct 18 rank 17/25
+sign [1, 0, 0, 0] rel x^2 - 2 cl [20] Scl [2] d 7 distinct 26 rank 26/63
+sign [1, 0, 0, 1] rel x^2 + (-y - 2) cl [8, 2] Scl [4, 2] d 6 distinct 25 rank 25/41
+sign [1, 0, 1, 0] rel x^2 + 2 cl [8] Scl [4] d 6 distinct 26 rank 25/41
+sign [1, 0, 1, 1] rel x^2 + (y + 2) cl [8] Scl [4] d 5 distinct 13 rank 12/25
+sign [1, 1, 0, 0] rel x^2 - 3 cl [8, 2, 2] Scl [8, 2] d 6 distinct 16 rank 16/41
+sign [1, 1, 0, 1] rel x^2 + (3*y - 6) cl [8, 2, 2] Scl [4, 2] d 6 distinct 19 rank 19/41
+sign [1, 1, 1, 0] rel x^2 + 3 cl [8] Scl [8] d 5 distinct 17 rank 16/25
+sign [1, 1, 1, 1] rel x^2 + (-3*y + 6) cl [8, 2] Scl [4] d 5 distinct 18 rank 17/25

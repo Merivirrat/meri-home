@@ -1,0 +1,9 @@
+q 89 HNF b 66 actual base trace -10 genus twist trace -10 class [0, 1, 0, 0]
+q 89 HNF b 23 actual base trace -10 genus twist trace -10 class [0, 1, 0, 0]
+q 103 HNF b 100 actual base trace -6 genus twist trace -6 class [0, 1, 1, 1]
+q 103 HNF b 3 actual base trace -6 genus twist trace -6 class [0, 1, 1, 1]
+q 191 HNF b 111 actual base trace -8 genus twist trace -8 class [0, 0, 1, 1]
+q 191 HNF b 80 actual base trace -8 genus twist trace -8 class [0, 0, 1, 1]
+q 241 HNF b 151 actual base trace -2 genus twist trace -2 class [0, 0, 0, 1]
+q 241 HNF b 90 actual base trace -2 genus twist trace -2 class [0, 0, 0, 1]
+extended exact noncubic rank 14/14; distinct frobs 15

@@ -1,0 +1,18 @@
+Enter field: Verbose? Enter level (ideal label or generator): >>>> Level 81.1 = (9), norm = 81 <<<<
+ read data for 1 newforms at level 9[1,a], total new dimension = 24, nap = 25
+Entering form_finder, depth = 0, dimension 175
+restarting at depth = 0, dimension 175
+Eigenvalue 1 has multiplicity 49
+ eig 1 gives new subspace at depth 1 of dimension 49
+Eigenvalue 2 has multiplicity 1
+ eig 2 gives new subspace at depth 2 of dimension 1
+Finished recovering newform bases, resorting back into lmfdb order...
+Finished makebases()
+ap for P89a: [ -10 ]
+ap for P89b: [ -10 ]
+ap for P103a: [ -6 ]
+ap for P103b: [ -6 ]
+ap for P191a: [ -8 ]
+ap for P191b: [ -8 ]
+ap for P241a: [ -2 ]
+ap for P241b: [ -2 ]
