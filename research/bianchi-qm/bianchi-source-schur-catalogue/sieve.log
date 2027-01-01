@@ -1,0 +1,19 @@
+-15 rows [560, 124] candidate-count distributions [[(0, 560)], [(0, 124)]] singleton primes [[], []] zero gcd [0, 0] digest c24db8dd897b68afebb09b36e493c1908bd40163fef49a2a9030063c83d24c8e
+-20 rows [496, 150] candidate-count distributions [[(0, 496)], [(0, 150)]] singleton primes [[], []] zero gcd [0, 0] digest d7443473ccd20e2cb04403ce051db6f175ee69948ae2c99c5e77e4ec35e5b72e
+-23 rows [3540, 195] candidate-count distributions [[(0, 3540)], [(0, 195)]] singleton primes [[], []] zero gcd [0, 0] digest 158f7476c6ac723707b99ab4186b6c99d81f0a4246af88d29be67d890ee6f555
+-24 rows [376, 128] candidate-count distributions [[(0, 376)], [(0, 128)]] singleton primes [[], []] zero gcd [0, 0] digest b3032f413d0a3742ec5e9b28eaf880521ecb117283cb4eb408404c6f70e02c74
+-31 rows [5136, 250] candidate-count distributions [[(0, 5136)], [(0, 250)]] singleton primes [[], []] zero gcd [0, 0] digest 4107d4018e55d4ff58723c1c4e48b66c70cbf01bfccc11c500108888998f490b
+-35 rows [288, 138] candidate-count distributions [[(0, 288)], [(0, 130)]] singleton primes [[], []] zero gcd [0, 8] digest 3513e804e863a9a1f83c9725dd8a8ad28f0fcbe5e0ab8c440f7faf6011d48703
+-39 rows [944, 230] candidate-count distributions [[(0, 944)], [(0, 230)]] singleton primes [[], []] zero gcd [0, 0] digest 3c7410c9e38e3b46d073d49bc92d245bd073544ad4e50c1a45aeed52451f99c0
+-40 rows [192, 132] candidate-count distributions [[(0, 192)], [(0, 132)]] singleton primes [[], []] zero gcd [0, 0] digest 17e4c97682f8979dc129fb1219df337d93a0d85489693db55909736fe8f6823a
+-47 rows [1188, 97] candidate-count distributions [[(0, 1188)], [(0, 97)]] singleton primes [[], []] zero gcd [0, 0] digest a2eebd0ba7baacdd99dff91f05928cb1c51e443ccf6d18c26ccc2c036a50aa0f
+-51 rows [216, 84] candidate-count distributions [[(0, 216)], [(0, 80)]] singleton primes [[], []] zero gcd [0, 4] digest 5e3428e4b83032bd8348fcab954dbecf17be9c503a331f793dc09a304f6e4382
+-19 rows [3640, 332] candidate-count distributions [[(0, 3638), (2, 2)], [(0, 324)]] singleton primes [[], []] zero gcd [0, 8] digest e11921425f793dfecc807e78fa477268390944658db08d64908af4bba74153fc
+-43 rows [810, 247] candidate-count distributions [[(0, 810)], [(0, 212), (2, 35)]] singleton primes [[], []] zero gcd [0, 0] digest 0f1da45dfd4908a769c2f4a014dfb9d825f423ae91676d21fd59189f0e3a6044
+-67 rows [304, 142] candidate-count distributions [[(0, 304)], [(0, 142)]] singleton primes [[], []] zero gcd [0, 0] digest 2a7be9a9160b7cc35d6ee994f393dc7df03a0d37416ab4b098ed0d0e4edcddb6
+-163 rows [44, 62] candidate-count distributions [[(0, 44)], [(0, 62)]] singleton primes [[], []] zero gcd [0, 0] digest 0f9ebe285c76d0ada086ff32453be78824c5385de77bc03951441d88ded864ab
+-4 rows [38832, 1168] candidate-count distributions [[(0, 38790), (1, 38), (2, 4)], [(0, 1149), (1, 16)]] singleton primes [[(2, 38)], [(2, 16)]] zero gcd [0, 3] digest dd2904146ddc8647b99452d750cd7d9d2c864c071e5f295333bca92d5e21e0fe
+-8 rows [35486, 1282] candidate-count distributions [[(0, 35486)], [(0, 1269), (1, 4), (2, 6)]] singleton primes [[], [(2, 4)]] zero gcd [0, 3] digest 978b3ae2dc815a331cab0d50fface6c4ecc1521d79980feff0e29ba1a4ac4e73
+-3 rows [40954, 1366] candidate-count distributions [[(0, 40942), (2, 12)], [(0, 1354), (2, 4)]] singleton primes [[], []] zero gcd [0, 8] digest 2c823d5f6f767bfc6288f7e0c92282708fb64235d95074641e1f1345aaf88891
+-7 rows [34718, 1064] candidate-count distributions [[(0, 34718)], [(0, 1062), (2, 2)]] singleton primes [[], []] zero gcd [0, 0] digest f1460f8e1794f47aa2d21bd855cbabf1e3c719a39c50e02bfc4ecfc7fa3deee0
+-11 rows [29286, 1204] candidate-count distributions [[(0, 29286)], [(0, 1202)]] singleton primes [[], []] zero gcd [0, 2] digest 438437d7736059e8d86faa0f2716f4955f4abefdb0de3c1d2b1791e18e0e88ff

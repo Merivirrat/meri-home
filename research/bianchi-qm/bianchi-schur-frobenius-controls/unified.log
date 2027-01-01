@@ -1,0 +1,5 @@
+QM15-CDPSV-D7 cuts 44 first nonzero [13, -1, [14, 14]] gcd 120960 factors [2, 7; 3, 3; 5, 1; 7, 1] after K/split witnesses [3, 5]
+QM15-v13-D183 cuts 44 first nonzero [7, -1, [-1, -1]] gcd 17280 factors [2, 7; 3, 3; 5, 1] after K/split witnesses [3, 5]
+QM15-v68-D1767 cuts 41 first nonzero [29, -1, [2, 2]] gcd 17280 factors [2, 7; 3, 3; 5, 1] after K/split witnesses [3, 5]
+QM10-v307-D3 cuts 42 first nonzero [11, -1, [-13, -13]] gcd 4320 factors [2, 5; 3, 3; 5, 1] after K/split witnesses [2, 5]
+Gaussian E cuts 45 first nonzero [5, 1, [2, 0]] gcd 64 factors Mat([2, 6]) after K/split witnesses []

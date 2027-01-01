@@ -1,0 +1,8 @@
+PASS d q=673 positions=[126, 127] traces=[14, 14] discriminants=[-2496, -2496] v2=[6, 6] units=[-39, -39]
+PASS d q=881 positions=[151, 152] traces=[2, 2] discriminants=[-3520, -3520] v2=[6, 6] units=[-55, -55]
+PASS e q=673 positions=[126, 127] traces=[-14, -14] discriminants=[-2496, -2496] v2=[6, 6] units=[-39, -39]
+PASS e q=881 positions=[151, 152] traces=[2, 2] discriminants=[-3520, -3520] v2=[6, 6] units=[-55, -55]
+PASS i q=673 positions=[126, 127] traces=[-14, -14] discriminants=[-2496, -2496] v2=[6, 6] units=[-39, -39]
+PASS i q=881 positions=[151, 152] traces=[2, 2] discriminants=[-3520, -3520] v2=[6, 6] units=[-55, -55]
+PASS j q=673 positions=[126, 127] traces=[14, 14] discriminants=[-2496, -2496] v2=[6, 6] units=[-39, -39]
+PASS j q=881 positions=[151, 152] traces=[2, 2] discriminants=[-3520, -3520] v2=[6, 6] units=[-55, -55]
