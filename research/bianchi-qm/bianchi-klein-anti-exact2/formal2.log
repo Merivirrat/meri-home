@@ -1,0 +1,10 @@
+tangent lifts at precision125 [(0, 1, 68), (1, 1, 124), (1, 2, 60)]
+formal generator coords mod25 (4, 10, 24) (10, 12, 20)
+annihilator mod25 (12, 10, 23)
+P0 parameter digit 0 lift (1, 1, 124) formal coords (0, 0, 0) annihilator mod25 0
+P0 parameter digit 1 lift (1, 6, 99) formal coords (0, 6, 0) annihilator mod25 10
+P0 parameter digit 2 lift (1, 11, 49) formal coords (15, 2, 15) annihilator mod25 20
+P0 parameter digit 3 lift (1, 16, 99) formal coords (20, 13, 20) annihilator mod25 5
+P0 parameter digit 4 lift (1, 21, 124) formal coords (15, 14, 15) annihilator mod25 15
+P0 second-order coefficients (after dividing 5) 2 0 digits [0]
+PASS exact second-order anti P0 disk analytic coefficients
