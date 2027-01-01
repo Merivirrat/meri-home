@@ -1,0 +1,3 @@
+absolute polynomial=x^14 + x^12 - 138*x^11 + 697*x^10 - 1518*x^9 + 6687*x^8 - 49082*x^7 + 229342*x^6 - 675234*x^5 + 1337504*x^4 - 1813504*x^3 + 1667680*x^2 - 953120*x + 296576
+polynomial disc factorization [2, 48; 7, 11; 13, 2; 17, 2; 23, 12; 67, 2; 149, 2; 221941, 2; 637781, 2; 311881307, 2] maximal disc factorization [2, 8; 7, 11; 23, 12]
+PASS exact relative and absolute degree14 field, maximal discriminant

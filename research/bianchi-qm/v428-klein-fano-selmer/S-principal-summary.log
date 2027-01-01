@@ -1,0 +1,9 @@
+field disc factorization [2, 8; 7, 11; 23, 12]
+selected S-ideal norm 2
+PASS exact S-principal ideals and S primes for hypothetical S-Hilbert class field
+ab895e115ace8cb9e54ba38e29b4e80137190de727cc8cec731e778f4ef9b157  S-principal-big.log
+fb4334e0555d53685b7eee6408a3eef77bdfbcf3a9666cd6e184144311921dd6  S-principal-norms-big.txt
+2b261a8dd2c263f94955aa6a47744c8f7b5feab6946fcefe9be3ca223de572c4  qfield-data.gp
+5ed5c6bc1016f4914a6715308af0871db2f5f88b7ea55ea0fcf1ecef9d702e28  qnorm-kernel.gp
+f26d2087038c3860adf775c38631db9c8c7508e8e7f131c804fba2e2fe4d1f7e  qleft.gp
+6f033eb9c7b48d324a13221db7738c4b5c654a358dabab33af08a37b9d51b2b2  local-both.log

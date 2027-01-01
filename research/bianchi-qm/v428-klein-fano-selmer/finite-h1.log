@@ -1,0 +1,6 @@
+PSL nonzero orbits [7, 7, 21, 28] Lagrangians [23, 46, 57, 75, 92, 101, 114] [29, 39, 58, 78, 83, 105, 116]
+matching labels [[58, 78, 39, 116, 83, 29, 105], [57, 75, 46, 101, 114, 92, 23]]
+Fano incidence [[0, 1, 0, 1, 0, 1, 0], [0, 0, 1, 1, 0, 0, 1], [1, 0, 0, 1, 1, 0, 0], [1, 0, 0, 0, 0, 1, 1], [0, 0, 1, 0, 1, 1, 0], [0, 1, 0, 0, 1, 0, 1], [1, 1, 1, 0, 0, 0, 0]]
+PASS exact induced J[2], equivariant Fano sibling labels and incidence exact sequence
+Z1 16 B1 8 H1 2
+Z1 16 B1 8 H1 2
