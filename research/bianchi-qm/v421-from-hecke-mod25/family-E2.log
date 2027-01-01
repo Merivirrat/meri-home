@@ -1,0 +1,2 @@
+PASS source-only direct family E2 syzygy and cusp factors [2,5,5]
+E2 short coefficients Mod(411/16*y - 39/2, y^2 - y + 1), Mod(-3589/72*y + 2975/288, y^2 - y + 1)

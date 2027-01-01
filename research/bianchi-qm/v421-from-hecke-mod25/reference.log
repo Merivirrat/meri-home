@@ -1,0 +1,11 @@
+candidate 1 orientation 2 t=Mod(y, y^2 - y + 1) j=Mod(9927/73*y + 20960/73, y^2 - y + 1) base norm 476449215126913 factors [7, 2; 31, 2; 61, 2; 73, 1; 193, 2]
+quadratic twist basis dim 18 S rational [2, 5, 7, 11, 31, 61, 73, 193, 17599, 936259]
+twist vector [0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0] d=Mod(1845*y - 881, y^2 - y + 1) first p 157 tests 21 total 319 final norm 73
+genuine witness p=7 traces [2, -4]
+minimal model [Mod(y + 1, y^2 - y + 1), Mod(1, y^2 - y + 1), Mod(1, y^2 - y + 1), Mod(0, y^2 - y + 1), Mod(0, y^2 - y + 1)]
+candidate 2 orientation 2 t=Mod(-1/2*y + 1/2, y^2 - y + 1) j=Mod(66812215990887/10731616339*y - 164658429165798/10731616339, y^2 - y + 1) base norm 9122821319655721303147611 factors [3, 2; 43, 1; 73, 1; 313, 2; 57412087, 2]
+quadratic twist basis dim 17 S rational [2, 3, 5, 11, 43, 73, 313, 17599, 936259, 57412087]
+twist vector [1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0] d=Mod(-90668*y - 173171, y^2 - y + 1) first p 109 tests 18 total 322 final norm 3139
+genuine witness p=7 traces [2, 1]
+minimal model [Mod(y, y^2 - y + 1), Mod(2, y^2 - y + 1), Mod(y + 1, y^2 - y + 1), Mod(25*y - 18, y^2 - y + 1), Mod(-35*y - 3, y^2 - y + 1)]
+PASS two actual source-only modular reference models (rank certified scalar twists)
