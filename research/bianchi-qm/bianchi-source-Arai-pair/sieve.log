@@ -1,0 +1,42 @@
+-15 rows 560 level 532 additional paired 28 unresolved 0 arith alone 560 zero gcd 0 maxg 2592 prime union [3, 5]
+survivors []
+gcd counts [(1, 16), (32, 220), (64, 104), (81, 4), (128, 40), (160, 12), (256, 12), (864, 120), (2592, 32)] digest e4a3f1c02e10691d3ec54479a70e181f1fec7429c10730c9b2506a689b2514f6
+-20 rows 496 level 484 additional paired 12 unresolved 0 arith alone 496 zero gcd 0 maxg 18144 prime union [2, 5]
+survivors []
+gcd counts [(32, 200), (64, 68), (128, 24), (160, 12), (224, 4), (256, 8), (288, 16), (864, 104), (2592, 52), (6048, 4), (18144, 4)] digest f431a2cbfebc263b9437b81beb24d6d92a007e556d637df2e9d4d381a2acec11
+-23 rows 3540 level 3302 additional paired 238 unresolved 0 arith alone 3540 zero gcd 0 maxg 5184 prime union [5, 7]
+survivors []
+gcd counts [(1, 76), (27, 22), (32, 1876), (64, 638), (128, 158), (160, 6), (224, 4), (256, 46), (288, 60), (416, 16), (448, 28), (864, 450), (1728, 26), (2592, 122), (5184, 12)] digest 6f078f0a3921ecb435e45c117aa39ceb77ebefeebd7cad4360e822cec1b532c9
+-24 rows 376 level 368 additional paired 8 unresolved 0 arith alone 376 zero gcd 0 maxg 6912 prime union [2, 3]
+survivors []
+gcd counts [(32, 168), (64, 52), (128, 12), (160, 16), (224, 4), (256, 4), (864, 64), (1728, 4), (2592, 44), (4320, 4), (6912, 4)] digest a1f522308a41b94bd056bfbca8459dd098ed0d20c708ef74ef492354cf04b17d
+-31 rows 5136 level 4962 additional paired 174 unresolved 0 arith alone 5136 zero gcd 0 maxg 6048 prime union [3, 13]
+survivors []
+gcd counts [(1, 100), (32, 3038), (64, 730), (81, 16), (128, 156), (160, 134), (224, 78), (256, 70), (416, 8), (448, 2), (800, 4), (864, 632), (1728, 32), (2592, 132), (3456, 2), (6048, 2)] digest 64868d5b3c35f8cb052869b1ee03ffafa94aa4ed33e4f2b80e98148af2e24adb
+-35 rows 288 level 284 additional paired 4 unresolved 0 arith alone 288 zero gcd 0 maxg 2592 prime union [2, 5, 7]
+survivors []
+gcd counts [(32, 104), (64, 36), (128, 36), (160, 8), (224, 4), (288, 8), (864, 36), (2592, 56)] digest f6e5526d87e3a7f64670e2898c1c478a06bebfe749430d5fdcf759e2420befe0
+-39 rows 944 level 908 additional paired 36 unresolved 0 arith alone 944 zero gcd 0 maxg 5184 prime union [3]
+survivors []
+gcd counts [(1, 16), (27, 4), (32, 312), (64, 196), (81, 8), (128, 80), (160, 64), (256, 8), (864, 104), (1728, 28), (2592, 108), (4320, 4), (5184, 12)] digest f6a7a5ec1ce63a2993855a2de5dd13dc75864de32fd2bf29e186484989819b5b
+-40 rows 192 level 176 additional paired 16 unresolved 0 arith alone 192 zero gcd 0 maxg 6048 prime union [2, 3, 5]
+survivors []
+gcd counts [(32, 76), (64, 20), (128, 4), (160, 4), (224, 8), (256, 8), (864, 40), (1728, 4), (2592, 20), (3456, 4), (6048, 4)] digest 0bd8256fb02c34cdbf1fb62beb01e55818b0ffd5c98a719f7a6d830ba14b13ea
+-47 rows 1188 level 1138 additional paired 50 unresolved 0 arith alone 1188 zero gcd 0 maxg 5184 prime union []
+survivors []
+gcd counts [(1, 14), (27, 2), (32, 604), (64, 200), (128, 74), (224, 8), (288, 30), (864, 182), (1728, 24), (2592, 46), (5184, 4)] digest be230a31507dbca557cb3cb2f3c0abb1a7e82ec5881022c1085bd002973b55f8
+-51 rows 216 level 212 additional paired 4 unresolved 0 arith alone 216 zero gcd 0 maxg 64800 prime union [2, 3, 7]
+survivors []
+gcd counts [(32, 68), (64, 52), (128, 16), (160, 16), (224, 8), (864, 24), (1728, 4), (2592, 24), (64800, 4)] digest 1fcf81b7aea8c6992b6baf46e73f54197f0bdfbd5d5d3218abd45e75bac0c051
+-19 rows 3640 level 3572 additional paired 66 unresolved 2 arith alone 3638 zero gcd 0 maxg 2592 prime union [2, 3]
+survivors [('2.0.19.1-1849.1-a', [2, 3], 864), ('2.0.19.1-1849.3-a', [2, 3], 864)]
+gcd counts [(32, 2392), (64, 418), (128, 74), (160, 108), (224, 40), (256, 32), (320, 2), (448, 2), (864, 394), (1728, 20), (2592, 158)] digest cf8b16578372dbdef16b18d600a7c00d9ceda175c371ddea76ccf8d4ac426725
+-43 rows 810 level 804 additional paired 6 unresolved 0 arith alone 810 zero gcd 0 maxg 3456 prime union [2, 3, 5, 7]
+survivors []
+gcd counts [(32, 540), (64, 98), (128, 16), (160, 6), (224, 8), (448, 4), (864, 96), (1728, 10), (2592, 30), (3456, 2)] digest 7991524e529503be4af9c282960cddf7454571f626eb304c7a10df9f265e5e2c
+-67 rows 304 level 304 additional paired 0 unresolved 0 arith alone 304 zero gcd 0 maxg 2592 prime union [2, 3, 5]
+survivors []
+gcd counts [(32, 200), (64, 62), (160, 6), (864, 24), (1728, 2), (2592, 10)] digest c94c61268342e52a15427527931108a198fb5dc91bb08a596689cac94d53c349
+-163 rows 44 level 44 additional paired 0 unresolved 0 arith alone 44 zero gcd 0 maxg 864 prime union [2, 3, 5]
+survivors []
+gcd counts [(32, 32), (64, 4), (160, 2), (864, 6)] digest 5eeafbc45030e14a5345feef419dee2b662c10b54a5f0d94ec602c5408b5203c

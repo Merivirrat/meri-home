@@ -1,0 +1,42 @@
+-15 rows genuine/non-genuine [560, 124] arith alone [560, 124] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [2592, 590544780883200]
+survivors []
+digest f7768adf5cd79351858f5b57ded184475df4bc6c7bf29610c9bfe7c26765b9e1
+-20 rows genuine/non-genuine [496, 150] arith alone [496, 150] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [18144, 163088640]
+survivors []
+digest ce4bbd56897edbbfc09858cbde1d6816226aceea19aafefbd1821fda2bb85e06
+-23 rows genuine/non-genuine [3540, 195] arith alone [3540, 195] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [5184, 162133009066828800]
+survivors []
+digest df01b48d5d0ba330da619df04b73d069f9e2fe38216c42ae0b082b54433b6cf4
+-24 rows genuine/non-genuine [376, 128] arith alone [376, 128] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [2592, 815443200]
+survivors []
+digest 253587a3613f4e9d7eb5ad7e5f021988d56cda35d68b9c5c6c80ae20be6ad976
+-31 rows genuine/non-genuine [5136, 250] arith alone [5136, 250] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [2592, 65643177600]
+survivors []
+digest 4986d998879897e3a0247864271689d5622231e6003539f424c1cfaf2881d857
+-35 rows genuine/non-genuine [288, 138] arith alone [288, 130] extra level [0, 8] unresolved [0, 0] zero gcd [0, 8] maxg [2592, 168089629533638400]
+survivors []
+digest df34cf5033ef38fa34e7be09e580ce4c49bc1f537faee6510ccb9bdd81b5ceef
+-39 rows genuine/non-genuine [944, 230] arith alone [944, 230] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [5184, 10600761600]
+survivors []
+digest 4b41bc5829f1a8ee5e08f2c0eb996eebfae27908d296350b9be6eb5ee158aece
+-40 rows genuine/non-genuine [192, 132] arith alone [192, 132] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [672, 39565272982809600]
+survivors []
+digest 3685569441cd47c0529afa2789c58606da53a718ed1fd0ba225a910a09943d6e
+-47 rows genuine/non-genuine [1188, 97] arith alone [1188, 97] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [5184, 5702400]
+survivors []
+digest ae08ebb4ac8346fd4fc32cce991f6693ec7402b770488a60ed244ca9276e64c3
+-51 rows genuine/non-genuine [216, 84] arith alone [216, 80] extra level [0, 4] unresolved [0, 0] zero gcd [0, 4] maxg [4050, 1592361601459200]
+survivors []
+digest 29d18a53aa6902a8cf738ec5c4a08055be059064b3d9b287497f74b9ea3e4a77
+-19 rows genuine/non-genuine [3640, 332] arith alone [3638, 324] extra level [0, 8] unresolved [2, 0] zero gcd [0, 8] maxg [2592, 162133009066828800]
+survivors [('2.0.19.1-1849.1-a', [2, 3], 864, 0), ('2.0.19.1-1849.3-a', [2, 3], 864, 0)]
+digest 9a1712a68338fe6be32d09034710c8406bacbd021b724ab09bb5a8bf5bc29428
+-43 rows genuine/non-genuine [810, 247] arith alone [810, 212] extra level [0, 0] unresolved [0, 35] zero gcd [0, 0] maxg [2592, 2049283735627056364800]
+survivors [('2.0.43.1-121.1-a', [2, 3], 60480, 1), ('2.0.43.1-121.3-a', [2, 3], 60480, 1), ('2.0.43.1-256.1-c', [2, 3], 60480, 1), ('2.0.43.1-256.1-d', [2, 3], 60480, 1), ('2.0.43.1-256.1-e', [2, 5], 6720, 1), ('2.0.43.1-256.1-f', [2, 5], 6720, 1), ('2.0.43.1-529.1-a', [2, 3], 60480, 1), ('2.0.43.1-529.3-a', [2, 3], 60480, 1), ('2.0.43.1-961.1-a', [2, 3], 60480, 1), ('2.0.43.1-961.3-a', [2, 3], 60480, 1), ('2.0.43.1-1849.1-b', [2, 3], 60480, 1), ('2.0.43.1-1936.1-a', [2, 5], 6720, 1), ('2.0.43.1-1936.3-a', [2, 5], 6720, 1), ('2.0.43.1-2209.1-a', [2, 3], 60480, 1), ('2.0.43.1-2209.3-a', [2, 3], 60480, 1), ('2.0.43.1-3481.1-a', [2, 3], 60480, 1), ('2.0.43.1-3481.3-a', [2, 3], 60480, 1), ('2.0.43.1-4096.1-d', [2, 3], 60480, 1), ('2.0.43.1-4096.1-e', [2, 3], 60480, 1), ('2.0.43.1-4096.1-f', [2, 5], 6720, 1), ('2.0.43.1-4096.1-g', [2, 5], 6720, 1), ('2.0.43.1-4489.1-a', [2, 3], 60480, 1), ('2.0.43.1-4489.3-a', [2, 3], 60480, 1), ('2.0.43.1-6241.1-a', [2, 3], 60480, 1), ('2.0.43.1-6241.3-a', [2, 3], 60480, 1), ('2.0.43.1-6889.1-a', [2, 3], 60480, 1), ('2.0.43.1-6889.3-a', [2, 3], 60480, 1), ('2.0.43.1-8464.1-a', [2, 5], 6720, 1), ('2.0.43.1-8464.3-a', [2, 5], 6720, 1), ('2.0.43.1-9801.1-a', [2, 3], 60480, 1), ('2.0.43.1-9801.3-a', [2, 3], 60480, 1), ('2.0.43.1-10609.1-a', [2, 3], 60480, 1), ('2.0.43.1-10609.3-a', [2, 3], 60480, 1), ('2.0.43.1-11449.1-a', [2, 3], 60480, 1), ('2.0.43.1-11449.3-a', [2, 3], 60480, 1)]
+digest d47d9e12cd307b13794f5a6ea905b8b0f289c62d77f2453afd8ab28a05809a9c
+-67 rows genuine/non-genuine [304, 142] arith alone [304, 142] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [1728, 163088640]
+survivors []
+digest 681af0a6069bad95a205b724542b5da68b090e430db5c98734005ebf975ccbdf
+-163 rows genuine/non-genuine [44, 62] arith alone [44, 62] extra level [0, 0] unresolved [0, 0] zero gcd [0, 0] maxg [864, 1900800]
+survivors []
+digest e7c783b82e06e68c357f46f9405d0f284a5c9935a9ba451e713e7e931f76ef64

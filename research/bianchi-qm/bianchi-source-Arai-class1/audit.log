@@ -1,0 +1,4 @@
+PASS D19 scope 3640 level 3572 arithmetic 66 max gcds [864, 9, 2592] candidate union [2, 3, 19] residual [["1849.1-a", [2, 3], [864, 9, 32]], ["1849.3-a", [2, 3], [864, 9, 32]]]
+PASS D43 scope 810 level 804 arithmetic 6 max gcds [32, 1, 32] candidate union [2, 3, 5, 7, 43] residual []
+PASS D67 scope 304 level 304 arithmetic 0 max gcds [0, 0, 0] candidate union [] residual []
+PASS D163 scope 44 level 44 arithmetic 0 max gcds [0, 0, 0] candidate union [] residual []

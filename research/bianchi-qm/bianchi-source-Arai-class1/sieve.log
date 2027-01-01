@@ -1,0 +1,16 @@
+field -19 split principal test primes 48
+-19 total genuine 3640 level excluded 3572 arithmetic excluded 66 unresolved 2 max gcds [864, 9, 2592] candidate prime union [2, 3, 19]
+survivors [('2.0.19.1-1849.1-a', [2, 3], [864, 9, 32]), ('2.0.19.1-1849.3-a', [2, 3], [864, 9, 32])]
+cert digest 47e8d9d04e50f11ca0d0f08cda9b563bf7e1de000b1e912c7c313288dfffcd6e
+field -43 split principal test primes 47
+-43 total genuine 810 level excluded 804 arithmetic excluded 6 unresolved 0 max gcds [32, 1, 32] candidate prime union [2, 3, 5, 7, 43]
+survivors []
+cert digest 4a9b09e639889e520e8d6c3445f2aa4dea7fd84a79f9fe92f27a1462fe2f162b
+field -67 split principal test primes 47
+-67 total genuine 304 level excluded 304 arithmetic excluded 0 unresolved 0 max gcds [0, 0, 0] candidate prime union []
+survivors []
+cert digest 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+field -163 split principal test primes 45
+-163 total genuine 44 level excluded 44 arithmetic excluded 0 unresolved 0 max gcds [0, 0, 0] candidate prime union []
+survivors []
+cert digest 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
