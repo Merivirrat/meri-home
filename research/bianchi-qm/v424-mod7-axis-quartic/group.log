@@ -1,0 +1,6 @@
+projectors rank 6 denominator checks True True
+faithful canonical chars verified on all 168 PSL elements
+Q4= 4*x**4/343 + x**3*y*(-4/343 - 4*sqrt(7)*I/343) - 8*x**3*z/343 - 12*x**2*y**2/343 + 12*sqrt(7)*I*x**2*y*z/343 + 12*x**2*z**2/343 + x*y**3*(-4/343 + 4*sqrt(7)*I/343) + 36*x*y**2*z/343 - 12*sqrt(7)*I*x*y*z**2/343 - 8*x*z**3/343 + 4*y**4/343 + y**3*z*(-4/343 - 4*sqrt(7)*I/343) - 12*y**2*z**2/343 + y*z**3*(-4/343 + 4*sqrt(7)*I/343) + 4*z**4/343
+invariant quartic dimension 1
+PASS smooth trace-fourth quartic, both conjugate canonical modules
+PASS signed 42 conjugate order-eight cycle labels

@@ -1,0 +1,2 @@
+P8=x^8 - 4116*x^6 + 518616*x^5 - 4537890*x^4 + 152473104*x^3 - 2566159988*x^2 + 4802902776*x - 3268642167
+PASS actual degree8 line polynomial of full-projective reference
