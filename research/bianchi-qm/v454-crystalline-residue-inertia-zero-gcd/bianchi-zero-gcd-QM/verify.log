@@ -1,0 +1,25 @@
+NATIVE SOURCE ROWS 1259 9.1 1 4ba1de0cc1b6f307812d3b05c121aa007c10212ba8a9ac3f8b34ad7da17306dd
+2.0.1259.1-9.1-a column 1 gcd 336960 candidate [2, 13] witnesses [] remaining [2, 13]
+NATIVE SOURCE ROWS 1259 9.3 1 803833f4264c712df1be21d7377fe8e6446ecc405b04c67c3982a1e0cab7b149
+2.0.1259.1-9.3-a column 1 gcd 336960 candidate [2, 13] witnesses [] remaining [2, 13]
+NATIVE SOURCE ROWS 2315 9.1 2 ca9bffac09995b1cabdae569ed4f8ca3b22e362123e273f0c2e2dafb93ad686f
+2.0.2315.1-9.1-a column 1 gcd 164160 candidate [2, 5, 19] witnesses [(5, 7, 2)] remaining [2, 19]
+2.0.2315.1-9.1-b column 1 gcd 164160 candidate [2, 5, 19] witnesses [(5, 7, -2)] remaining [2, 19]
+NATIVE SOURCE ROWS 2315 9.3 2 bae396f9a7426cf10202f34cbefe96df988626dced2cd60111d541346af2a4dd
+2.0.2315.1-9.3-a column 1 gcd 164160 candidate [2, 5, 19] witnesses [(5, 7, 2)] remaining [2, 19]
+2.0.2315.1-9.3-b column 1 gcd 164160 candidate [2, 5, 19] witnesses [(5, 7, -2)] remaining [2, 19]
+NATIVE SOURCE ROWS 356 9.1 2 c554e2e940addb047b3a46e85a108ce279ae5db000b266e6d228b05a11b811b3
+2.0.356.1-9.1-a column 1 gcd 112320 candidate [2, 13] witnesses [] remaining [2, 13]
+2.0.356.1-9.1-b column 1 gcd 112320 candidate [2, 13] witnesses [] remaining [2, 13]
+NATIVE SOURCE ROWS 356 9.3 2 eaae54147d019b49a9b31bd5d4e701d7b1087d2bd28213342da36cf2139ef289
+2.0.356.1-9.3-a column 1 gcd 112320 candidate [2, 13] witnesses [] remaining [2, 13]
+2.0.356.1-9.3-b column 1 gcd 112320 candidate [2, 13] witnesses [] remaining [2, 13]
+NATIVE SOURCE ROWS 431 16.1 2 d123906c44df675fa5e0d42e07c5397913b74e3ffdd5bd530997fcd865e4a9b3
+2.0.431.1-16.1-a column 1 gcd 570240 candidate [] witnesses [] remaining []
+NATIVE SOURCE ROWS 431 16.5 2 e00077471c51baa1d48740177f710d9369012c28812c6dbc8774eb968b19ab6b
+2.0.431.1-16.5-a column 1 gcd 570240 candidate [] witnesses [] remaining []
+NATIVE SOURCE ROWS 431 9.1 1 f91e122ddae16b4a0fb3af3696e238a01d543d74b3a6c450bb9126e0a780e64c
+2.0.431.1-9.1-a column 1 gcd 570240 candidate [] witnesses [] remaining []
+NATIVE SOURCE ROWS 431 9.3 1 75235aa00e29c1927fd3451d40c87da73f757707770fc019c43ee7a2732056ae
+2.0.431.1-9.3-a column 1 gcd 570240 candidate [] witnesses [] remaining []
+TOTAL rows 14 all-p closed 4 finite nonempty 10

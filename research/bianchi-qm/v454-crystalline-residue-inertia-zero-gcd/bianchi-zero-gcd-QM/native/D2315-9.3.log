@@ -1,0 +1,9 @@
+newform-data/2.0.2315.1/9.3 74bf67b9ae7db7c1996bbd68fce5d1ca2efe7bd1
+1:	basis = [];	aqlist = [ -1 ];	aplist SHA256=2be23524e10bda0fee40197b628a0219eac8f895de8be9a45ad6127888a0b7cd ABS_SHA256=6020a742acde8d72c477fe4b2ecb4400d3458d5a221fbf76dfc9aed8e5384bba
+Making homspace and bases...done.
+ap for P11: [ 16 ]
+ap for P17: [ 4 ]
+ap for P19: [ 0 ]
+ap for P41: [ -44 ]
+ap for P43: [ 48 ]
+ap for P47: [ -94 ]

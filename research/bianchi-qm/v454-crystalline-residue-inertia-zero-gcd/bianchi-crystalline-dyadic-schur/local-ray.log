@@ -1,0 +1,3 @@
+level 1 modulus norm 4 class [3] ray [9]; every element of order <=3 is killed by all characters to F4*
+level 81 modulus norm 36 class [3] ray [36]; every element of order <=3 is killed by all characters to F4*
+Exact ray class and inertia exponent checks PASS
