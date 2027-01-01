@@ -1,0 +1,16 @@
+newforms/newforms.622.1-11 cce0fe7cc2687d39165bcfa32327b9154827670f
+dims/dimtabnew.622.1-11 e673dab52c253d02bc7793abbab641eb24d38e2d
+field D 2488 dimension 2 rational rows ['2.0.2488.1-9.1-a', '2.0.2488.1-9.1-b'] targets 2
+newforms/newforms.574.1-11 ff061f4e8d611424fa78eda0f989c6e77b869846
+dims/dimtabnew.574.1-11 57728d5368b20f2be996940aeb3655a7edefaac4
+field D 2296 dimension 4 rational rows ['2.0.2296.1-9.1-a', '2.0.2296.1-9.1-b', '2.0.2296.1-9.1-c', '2.0.2296.1-9.1-d'] targets 4
+newforms/newforms.382.1-15 d0e04225b7faf1963fa55978e13e9af8acbffc43
+dims/dimtabnew.382.1-15 f0bd815707339d101a50089e2da23273b16d5f7a
+field D 1528 dimension 2 rational rows ['2.0.1528.1-9.1-a', '2.0.1528.1-9.1-b'] targets 2
+newforms/newforms.334.1-15 23f77653e3f4763319e03a948337f6a4e217dedd
+dims/dimtabnew.334.1-15 bd8d024149178e58645e9bd549f2af19e50f5cef
+field D 1336 dimension 6 rational rows ['2.0.1336.1-9.1-a', '2.0.1336.1-9.1-b', '2.0.1336.1-9.1-c', '2.0.1336.1-9.1-d', '2.0.1336.1-9.1-e', '2.0.1336.1-9.1-f'] targets 2
+newforms/newforms.142.1-100 862af84ac69395eb15ac5408e16c1d1e4ad8aa9a
+dims/dimtabnew.142.1-15 120052a934a5cdd35c7aec2bcf8919df1baf778c
+dims/dimtabnew.142.1-100 c3d19af68881b12f12e266b09df6bb652600b836
+field D 568 dimension 2 rational rows ['2.0.568.1-9.1-a', '2.0.568.1-9.1-b'] targets 2
