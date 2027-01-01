@@ -1,0 +1,8 @@
+reference j=Mod(186624/41*w - 162432/41, w^2 + 1)
+orientation 1 start affine resultant
+resultant degree 168 start rational roots
+rational target-j fiber points 1 []
+orientation 2 start affine resultant
+resultant degree 168 start rational roots
+rational target-j fiber points 2 [[Mod(-17738/5*w - 35476/5, w^2 + 1), Mod(-1176/85*w - 3528/85, w^2 + 1), 1]]
+PASS exact complete rational j-reference fiber (posthoc)

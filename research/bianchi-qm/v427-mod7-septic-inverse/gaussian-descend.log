@@ -1,0 +1,4 @@
+absolute degree 32
+automorphism count 2
+source-only descended relative octic x^8 + Mod(2*y, y^2 + 1)*x^7 + 14*x^6 + Mod(28*y - 42, y^2 + 1)*x^5 + Mod(-63*y + 7, y^2 + 1)*x^4 + Mod(14*y + 84, y^2 + 1)*x^3 + Mod(42*y + 56, y^2 + 1)*x^2 + Mod(40*y - 54, y^2 + 1)*x + Mod(-3*y - 52, y^2 + 1)
+PASS descent to Q(i) without original octic or full splitting field

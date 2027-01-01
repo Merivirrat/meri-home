@@ -1,0 +1,6 @@
+Fano designs 30 PSL 168 oriented Sylow-7 labels 8
+septic root bound 8 Fano invariant absolute bound 3584
+first split prime candidate count 1
+unique Fano invariant in O_Q(sqrt(-7)) basis [1,tau] (13, -3)
+CRT primes 4 heldout 16 relative P8 x**8 + 36*x**7*y + 828*x**7 + 20700*x**6*y + 369896*x**6 + 7969084*x**5*y + 100342100*x**5 + 1246184252*x**4*y + 19858920594*x**4 + 101129544188*x**3*y + 2837515014276*x**3 - 29562211758284*x**2*y + 297840158723424*x**2 - 2521655829603100*x*y + 21992188878788652*x - 677724041158004364*y + 1291648535613081573
+PASS source-only septic to octic over the determinant-sign field
