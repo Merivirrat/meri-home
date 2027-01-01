@@ -1,0 +1,23 @@
+Discriminant -915 class [8, [4, 2], [[7, 5; 0, 1], [3, 1; 0, 1]]]
+Ray invariants [12, 6] modulus HNF [6, 0; 0, 6]
+all char exponents [0, 0; 0, 1; 0, 2; 1, 0; 1, 1; 1, 2; 2, 0; 2, 1; 2, 2]
+2.0.915.1-81.1-b
+5 ray exponent coords [[0, 0]] actual parity [0] survivor count 9 -> 9 chars [[0, 0]~, [0, 1]~, [0, 2]~, [1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+7 ray exponent coords [[1, 0], [2, 0]] actual parity [1, 1] survivor count 9 -> 6 chars [[1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+11 ray exponent coords [[0, 1], [0, 2]] actual parity [0, 0] survivor count 6 -> 2 chars [[1, 0]~, [2, 0]~]
+19 ray exponent coords [[1, 2], [2, 1]] actual parity [0, 0] survivor count 2 -> 0 chars []
+2.0.915.1-81.1-c
+5 ray exponent coords [[0, 0]] actual parity [0] survivor count 9 -> 9 chars [[0, 0]~, [0, 1]~, [0, 2]~, [1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+7 ray exponent coords [[1, 0], [2, 0]] actual parity [1, 1] survivor count 9 -> 6 chars [[1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+11 ray exponent coords [[0, 1], [0, 2]] actual parity [0, 0] survivor count 6 -> 2 chars [[1, 0]~, [2, 0]~]
+19 ray exponent coords [[1, 2], [2, 1]] actual parity [0, 0] survivor count 2 -> 0 chars []
+2.0.915.1-81.1-d
+5 ray exponent coords [[0, 0]] actual parity [0] survivor count 9 -> 9 chars [[0, 0]~, [0, 1]~, [0, 2]~, [1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+7 ray exponent coords [[1, 0], [2, 0]] actual parity [1, 1] survivor count 9 -> 6 chars [[1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+11 ray exponent coords [[0, 1], [0, 2]] actual parity [0, 0] survivor count 6 -> 2 chars [[1, 0]~, [2, 0]~]
+19 ray exponent coords [[1, 2], [2, 1]] actual parity [0, 0] survivor count 2 -> 0 chars []
+2.0.915.1-81.1-e
+5 ray exponent coords [[0, 0]] actual parity [0] survivor count 9 -> 9 chars [[0, 0]~, [0, 1]~, [0, 2]~, [1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+7 ray exponent coords [[1, 0], [2, 0]] actual parity [1, 1] survivor count 9 -> 6 chars [[1, 0]~, [1, 1]~, [1, 2]~, [2, 0]~, [2, 1]~, [2, 2]~]
+11 ray exponent coords [[0, 1], [0, 2]] actual parity [0, 0] survivor count 6 -> 2 chars [[1, 0]~, [2, 0]~]
+19 ray exponent coords [[1, 2], [2, 1]] actual parity [0, 0] survivor count 2 -> 0 chars []
