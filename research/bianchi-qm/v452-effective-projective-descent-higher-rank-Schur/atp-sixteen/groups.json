@@ -1,0 +1,93 @@
+[
+  {
+    "D": 471,
+    "d": 471,
+    "field": "2.0.471.1",
+    "level": "1.1",
+    "p": 3,
+    "labels": [
+      "2.0.471.1-1.1-a",
+      "2.0.471.1-1.1-b"
+    ],
+    "rel": "newform-data/2.0.471.1/1.1",
+    "rawsha": "a902fa8b6daec04ba7a4c31e8796ef9810227948",
+    "source": "newforms/newforms.471.1-100",
+    "sourcesha": "3a8d10f2cd937c32417182ef5f55c97e6ec5b5b4",
+    "witness_q": 331,
+    "nap": 25
+  },
+  {
+    "D": 516,
+    "d": 129,
+    "field": "2.0.516.1",
+    "level": "2.1",
+    "p": 2,
+    "labels": [
+      "2.0.516.1-2.1-a",
+      "2.0.516.1-2.1-b",
+      "2.0.516.1-2.1-g",
+      "2.0.516.1-2.1-h"
+    ],
+    "rel": "newform-data/2.0.516.1/2.1",
+    "rawsha": "5565a9e22e04e46b3f87a28ae62b3d082c5fb448",
+    "source": "newforms/newforms.129.1-100",
+    "sourcesha": "73c5e7253afca1e891ea70b96651ad872d254c2a",
+    "witness_q": 193,
+    "nap": 25
+  },
+  {
+    "D": 579,
+    "d": 579,
+    "field": "2.0.579.1",
+    "level": "3.1",
+    "p": 3,
+    "labels": [
+      "2.0.579.1-3.1-a",
+      "2.0.579.1-3.1-b"
+    ],
+    "rel": "newform-data/2.0.579.1/3.1",
+    "rawsha": "d47dbcaacade5b95c7b98848c739e530be825521",
+    "source": "newforms/newforms.579.1-100",
+    "sourcesha": "184b231c4137a95c7b827efccac58acb726b82a4",
+    "witness_q": 139,
+    "nap": 26
+  },
+  {
+    "D": 804,
+    "d": 201,
+    "field": "2.0.804.1",
+    "level": "2.1",
+    "p": 2,
+    "labels": [
+      "2.0.804.1-2.1-a",
+      "2.0.804.1-2.1-b",
+      "2.0.804.1-2.1-c",
+      "2.0.804.1-2.1-d"
+    ],
+    "rel": "newform-data/2.0.804.1/2.1",
+    "rawsha": "ec9b8221bd4ee7195cc89b566016fa515d9ac061",
+    "source": "newforms/newforms.201.1-100",
+    "sourcesha": "153227cf71c6e563faa20ce6625cfec0a690e289",
+    "witness_q": 101,
+    "nap": 25
+  },
+  {
+    "D": 996,
+    "d": 249,
+    "field": "2.0.996.1",
+    "level": "2.1",
+    "p": 2,
+    "labels": [
+      "2.0.996.1-2.1-a",
+      "2.0.996.1-2.1-b",
+      "2.0.996.1-2.1-c",
+      "2.0.996.1-2.1-d"
+    ],
+    "rel": "newform-data/2.0.996.1/2.1",
+    "rawsha": "46e173dfc849e7f221a35ad7917e0e74c3f19800",
+    "source": "newforms/newforms.249.1-100",
+    "sourcesha": "9d9098aa48733618fbfcbae3f9dd534fd43dd66c",
+    "witness_q": 137,
+    "nap": 25
+  }
+]

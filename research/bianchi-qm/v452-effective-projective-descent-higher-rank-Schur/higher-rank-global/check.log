@@ -1,0 +1,5 @@
+B_2 12 B_4 120 P X**4 + X**3 + 8*X**2 + 5*X + 25
+d=2 exterior square (X - 5)**2*(X**4 + 2*X**3 - 25*X**2 + 50*X + 625)
+d 2 gcd degree 1 cut bits 0 SHA256 5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9
+d 4 gcd degree 0 cut bits 2235 SHA256 1e33aad57d05c386620e297e27d182080dfcc591273941bc7e4532e11474446b
+Synthetic algebraic check PASS
