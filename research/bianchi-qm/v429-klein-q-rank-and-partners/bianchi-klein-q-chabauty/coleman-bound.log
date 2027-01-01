@@ -1,0 +1,5 @@
+orientation 1 smooth at 11 points 12 Coleman upper 16
+[(0, 7, 1), (1, 3, 1), (2, 0, 1), (2, 8, 1), (4, 1, 1), (4, 7, 1), (5, 3, 1), (5, 10, 1), (7, 2, 1), (7, 7, 1), (8, 4, 1), (9, 2, 1)]
+orientation 2 smooth at 11 points 12 Coleman upper 16
+[(0, 7, 1), (1, 0, 1), (1, 7, 1), (1, 9, 1), (5, 3, 1), (5, 5, 1), (6, 7, 1), (7, 3, 1), (7, 9, 1), (9, 1, 1), (9, 2, 1), (10, 1, 1)]
+PASS exact finite-field Chabauty-Coleman point bounds (ranks <=2 from v428 + p7 refinement)

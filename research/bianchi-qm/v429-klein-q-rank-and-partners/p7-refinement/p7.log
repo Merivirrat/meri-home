@@ -1,0 +1,15 @@
+7 places [[6, 1], [2, 1], [6, 1]]
+PASS CM dyadic connected root e+ at tau=0 and e- at tau=1
+PASS elliptic CM local Kummer T gives q,-q in two coordinates
+class index 1 dyadic pass [1, 1] p7 type indices [1, 1, 1]
+class index 3 dyadic pass [1, 0] p7 type indices [1, 1, 1]
+class index 14 dyadic pass [1, 0] p7 type indices [1, 1, 1]
+class index 16 dyadic pass [1, 1] p7 type indices [1, 1, 1]
+class index 67 dyadic pass [0, 1] p7 type indices [1, 3, 3]
+class index 70 dyadic pass [1, 0] p7 type indices [1, 3, 3]
+class index 72 dyadic pass [1, 0] p7 type indices [1, 3, 3]
+class index 73 dyadic pass [1, 0] p7 type indices [1, 3, 3]
+class index 75 dyadic pass [1, 0] p7 type indices [1, 3, 3]
+class index 78 dyadic pass [0, 1] p7 type indices [1, 3, 3]
+7-adic necessary filtered classes co1=[1, 3, 14, 16] co2=[1, 16, 67, 78]
+PASS both orientations rank upper space size four

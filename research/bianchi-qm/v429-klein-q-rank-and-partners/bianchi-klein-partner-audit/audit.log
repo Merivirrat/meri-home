@@ -1,0 +1,19 @@
+source coordinate [-184926, 832, 39]~ exact j -69732557692782627974666772964985058147700788848675923698705505437741410997072/15676083762934634124952696314607806800370706107768609847011124985825888201
+minimal discriminant factorization [2, 8; 23, 3; 409, 7; 18244903, 7]
+local p 2 conductor exp 2 type -4
+local p 23 conductor exp 1 type 7
+local p 409 conductor exp 1 type 11
+local p 18244903 conductor exp 1 type 11
+exact conductor 686519210084
+p 5 a,b=[-2, -2] twist candidates 32
+p 11 a,b=[2, 2] twist candidates 16
+p 13 a,b=[2, -5] twist candidates 8
+p 17 a,b=[-3, 4] twist candidates 4
+p 19 a,b=[5, -2] twist candidates 2
+p 29 a,b=[7, -7] twist candidates 2
+p 31 a,b=[4, -3] twist candidates 2
+p 37 a,b=[2, 2] twist candidates 2
+p 41 a,b=[12, -9] twist candidates 2
+p 43 a,b=[-8, -8] twist candidates 2
+p 47 a,b=[-12, 9] twist candidates 1
+PASS exact v424-source j, minimal conductor, isolated linear lift by anti modular geometry

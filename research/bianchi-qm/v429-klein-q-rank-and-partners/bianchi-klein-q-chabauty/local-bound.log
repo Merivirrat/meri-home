@@ -1,0 +1,8 @@
+orientation 1 smooth 5 point count 6
+orientation 1 smooth 11 point count 12
+orientation 1 smooth 17 point count 18
+orientation 2 smooth 5 point count 6
+orientation 2 smooth 11 point count 12
+orientation 2 smooth 17 point count 18
+small prime index bound per zero order [1, 2, 3, 5, 5]
+PASS both curves #C(Q)<=11 from rank<=2 and p5 Strassmann

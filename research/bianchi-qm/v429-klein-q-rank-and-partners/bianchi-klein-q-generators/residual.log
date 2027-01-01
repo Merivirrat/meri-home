@@ -1,0 +1,5 @@
+affine intersection resultant degree 9
+rational residual x polynomial x^3 + 1/5*x - 4/5 irreducible 1
+residual gcd y degree 1
+rational residual y t^2
+PASS exact rational noncollinear residual degree-three divisor R

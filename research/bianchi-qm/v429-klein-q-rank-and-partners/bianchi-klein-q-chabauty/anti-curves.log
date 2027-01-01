@@ -1,0 +1,9 @@
+anti point [-1, -1, 1] candidate twist prime factors [-1, 2, 3, 7, 17, 23]
+scalar character isolated by p=43 d=-1
+curve 1 ainvs=[0, 1, 0, -1888229, 994814775] conductor=4692 disc=2795211703657757952
+signed mod7 trace checks 2257
+anti point [12, -21, 20] candidate twist prime factors [-1, 2, 7, 23, 409, 18244903]
+scalar character isolated by p=47 d=1
+curve 2 ainvs=[0, 0, 0, -5444825294699072604486991, -5762230698120181942688679676469651930] conductor=686519210084 disc=-4013077443311266335987890256539598540894900763588764120834847996371427379456
+signed mod7 trace checks 2257
+PASS exact anti-congruent curve reconstruction and scalar character isolation

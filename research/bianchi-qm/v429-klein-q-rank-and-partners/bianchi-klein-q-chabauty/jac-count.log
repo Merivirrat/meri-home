@@ -1,0 +1,15 @@
+p 5 m 1 field 0 monic
+p 5 m 2 field 2 0 monic
+p 5 m 3 field 1 1 0 monic
+orient 1 p 5 #C 6 36 126 e 0 5 0 #J 156
+orient 2 p 5 #C 6 36 126 e 0 5 0 #J 156
+p 11 m 1 field 0 monic
+p 11 m 2 field 1 0 monic
+p 11 m 3 field 4 1 0 monic
+orient 1 p 11 #C 12 122 1536 e 0 0 -68 #J 1400
+orient 2 p 11 #C 12 122 1536 e 0 0 -68 #J 1400
+p 17 m 1 field 0 monic
+p 17 m 2 field 3 0 monic
+p 17 m 3 field 3 1 0 monic
+orient 1 p 17 #C 18 290 4914 e 0 0 0 #J 4914
+orient 2 p 17 #C 18 290 4914 e 0 0 0 #J 4914

@@ -1,0 +1,5 @@
+affine intersection resultant degree 12
+rational residual x polynomial x^3 + 484946242697/288561066221*x^2 + 83760067651/288561066221*x - 170547037925/288561066221 irreducible 1
+residual gcd y degree 1
+rational residual y 288561066221/113270756965*t^2 + 273890579556/113270756965*t - 38309305359/22654151393
+PASS exact rational noncollinear residual degree-three divisor R

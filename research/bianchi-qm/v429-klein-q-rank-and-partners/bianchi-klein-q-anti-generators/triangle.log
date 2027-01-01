@@ -1,0 +1,5 @@
+PASS exact cyclic flex triangle
+PASS unique triangle cubic
+PASS exactly 2 at each flex and 3 at rational P0
+line cubic residuals y^3 + 5/4*y^2 + y - 1/2 x^3 + 21/2*x^2 + 363/8*x + 140841/4000
+PASS moved divisor evaluation exact

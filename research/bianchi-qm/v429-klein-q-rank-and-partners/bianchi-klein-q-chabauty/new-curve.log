@@ -1,0 +1,4 @@
+reconstructed model ainvs=[0, 1, 0, -7709, -295233] conductor=13524 disc=-7677081877248
+all scalar twist candidates isolated at p=19 to [1]
+signed mod7 trace checks 2258 at good primes <=20000
+PASS reference congruence control, exact j and signed trace validation
