@@ -1,0 +1,4 @@
+chart 1 primitive normalized pairs 256 zeros 0
+chart 2 primitive normalized pairs 128 zeros 0
+chart 3 primitive normalized pairs 64 zeros 0
+PASS no primitive projective solution modulo (1+i)^4=(4)

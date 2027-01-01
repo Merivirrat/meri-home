@@ -1,0 +1,19 @@
+hit deg 2 y=(-w - 1)*x^2 + (-2*w - 1)*x + 2 factor x^2 + 2*x + w
+hit deg 2 y=-x^2 - x + 1 factor x^2 + 2*x + w
+hit deg 3 y=-x^2 - x + 1 factor x^3 - 3*x^2 + (-5*w - 4)*x + (-2*w - 3)
+hit deg 2 y=-x^2 + 2*x + (2*w + 2) factor x^2 - x + (-w - 1)
+hit deg 2 y=(w - 1)*x^2 + (2*w - 1)*x factor x^2 + 2*x + w
+hit deg 2 y=-w*x^2 + (-2*w + 1)*x + (w + 2) factor x^2 + 2*x + w
+hit deg 2 y=-w*x^2 + (w + 1)*x + 2*w factor x^2 - x + (-w - 1)
+hit deg 2 y=w*x^2 + (-w + 1)*x + 2 factor x^2 - x + (-w - 1)
+hit deg 2 y=w*x^2 + (2*w + 1)*x + w factor x^2 + 2*x + w
+hit deg 2 y=(-2*w + 1)*x^2 + 2*w*x + (2*w - 2) factor x^2 - x + (-w - 1)
+hit deg 2 y=(-w + 1)*x^2 + w*x + (w - 1) factor x^2 - x + (-w - 1)
+hit deg 2 y=x^2 factor x^2 - x + (-w - 1)
+hit deg 3 y=x^2 factor x^3 + (1/5*w + 2/5)*x + (4/5*w + 4/5)
+hit deg 2 y=(w + 1)*x^2 - w*x + (-w + 1) factor x^2 - x + (-w - 1)
+hit deg 2 y=(2*w + 1)*x^2 - 2*w*x + (-2*w + 2) factor x^2 - x + (-w - 1)
+hit deg 2 y=(-w + 2)*x^2 + (w - 1)*x - 2 factor x^2 - x + (-w - 1)
+hit deg 2 y=2*x^2 - x + (-w - 1) factor x^2 - x + (-w - 1)
+hit deg 2 y=(w + 2)*x^2 + (-w - 1)*x - 2*w factor x^2 - x + (-w - 1)
+tested 15000 exact degree 2 or3 factors 18
